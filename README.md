@@ -12,7 +12,7 @@ AMP unifies three complementary systems for intelligent, adaptive games and inte
 
 ### ARK | Agentic Reality Kit
 <p align="center">
-  <img src="assets/branding/ark.png" alt="ARK banner" width="100%">
+  <img src="assets/branding/ark.PNG" alt="ARK banner" width="100%">
 </p>
 
 **Context · What exists, what happened, and what is known.**
