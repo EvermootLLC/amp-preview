@@ -1,14 +1,62 @@
-# AMP | Technical preview
+<p align="center">
+  <img src="assets/branding/amp-banner.png" alt="AMP | ARK, MYNDSET, POE" width="100%">
+</p>
 
-AMP is evermoot’s intelligence architecture for simulation games and interactive experiences. A host supplies the world, its rules and what each actor can know. AMP uses that context and the actor’s identity to explore what might happen next. The host decides what actually happens.
+# AMP
 
-| System | Responsibility | Start here |
-| --- | --- | --- |
-| ARK | Context: what exists, what happened, and what this observer knows | [World and observer state](ark/README.md) |
-| MYNDSET | Identity: how traits, motivations and conditional policies shape a character’s preferences | [Profile and learning](myndset/README.md) |
-| POE | Narrative: how possible actions and reactions lead to different futures | [Planning and traces](poe/README.md) |
-| MYNDGAMES | Integration: deliver a proposed action to the host and reconcile its receipt | [Host boundary](myndgames/README.md) |
+**The Evermoot Intelligence Ecosystem | Technical Preview**
 
-**Read one real input.** In the [bridge request](integrations/bridge-scene/request.json), the observer knows a crossing is unsafe. The character favors warning the caravan. An authored rule describes what a warning could change; the goal is that the caravan be warned. Nothing in the request says the warning was delivered. A host-confirmed event establishes that fact.
+AMP unifies three complementary systems for intelligent, adaptive games and interactive applications: **ARK provides context, MYNDSET provides identity, and POE provides narrative.**
 
-**Scope.** This private edition contains system summaries, two original request fixtures, and an excerpt of a source assertion. The engine, private profiles and upstream Git history are excluded. [Evidence and source revision](docs/evidence.md) identifies what can be checked here and what requires a full build.
+## Core technologies
+
+### ARK | Agentic Reality Kit
+<p align="center">
+  <img src="assets/branding/ark.png" alt="ARK banner" width="100%">
+</p>
+
+**Context · What exists, what happened, and what is known.**
+
+ARK models world state, entities, relationships, factions, cultures, simulation time, and objective and observer-specific knowledge. It processes host-confirmed events while the game or application remains authoritative over state changes.
+
+[Explore ARK →](ark/)
+
+### MYNDSET
+<p align="center">
+  <img src="assets/branding/myndset.png" alt="MYNDSET banner" width="100%">
+</p>
+
+**Identity · How agents act, and why.**
+
+MYNDSET models behavioral identity for humans and AI agents through traits, values, motivations, observations, and context-dependent decision policies. Its action preferences represent modeled tendencies, not guaranteed behavior or calibrated outcome probabilities.
+
+[Explore MYNDSET →](myndset/)
+
+### POE | Predictive Outcome Engine
+<p align="center">
+  <img src="assets/branding/poe.png" alt="POE banner" width="100%">
+</p>
+
+**Narrative · What could happen next, and why.**
+
+POE explores hypothetical causal outcomes and branching narratives informed by ARK's world context and MYNDSET's behavioral projections. Its current modules include multi-step scenarios, stochastic sampling, and offline forecast evaluation. Authored probabilities are assumptions unless independently validated.
+
+[Explore POE →](poe/)
+
+## How AMP works
+
+The host supplies confirmed events, rules, and the facts an actor can observe. ARK organizes this context; MYNDSET supplies the actor’s preferences; POE explores possible consequences. The host validates a proposed action and records what actually happened.
+
+In the [bridge request](integrations/bridge-scene/request.json), a courier knows the crossing is unsafe and favors warning the caravan. POE can evaluate what the warning would achieve. Only the host can confirm it was delivered.
+
+## POE decision intelligence
+
+The [gate request](poe/fixtures/goal-directed.v0.1.0.json) shows how a designer can specify operations and a goal without writing the entire plan. With no stock on hand and two units required to build, the planner can compose two gathering actions followed by construction. The fixture contains the inputs; running the private engine produces the decision trace.
+
+## Supporting infrastructure
+
+[MYNDGAMES](myndgames/) connects AMP to the host and reconciles action receipts. The [evidence guide](docs/evidence.md) identifies the source revision, the included fixtures, and the checks that require an upstream build.
+
+---
+
+**evermoot | Rooted in Reality.**
