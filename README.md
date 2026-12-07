@@ -8,6 +8,12 @@
 
 AMP unifies three complementary systems for intelligent, adaptive games and interactive applications: **ARK provides context, MYNDSET provides identity, and POE provides narrative.**
 
+## Try the AMP Observatory
+
+**[Open the live Observatory HUD](https://evermootllc.github.io/investor-deck/colonai-hud/)** to explore Everhome, a simulated colony. Select a settler, change a MYNDSET trait or coin balance, and compare their Tool budget vote, the council tally, and the outcomes POE predicts. Open a council dispute to see how support breaks down by race, culture, and faith.
+
+[View the Evermoot investor pitch deck](https://evermootllc.github.io/investor-deck/) · [Play the Colonai mock prototype](https://colonai.gaims.ai/)
+
 ## Core technologies
 
 ### ARK | Agentic Reality Kit
