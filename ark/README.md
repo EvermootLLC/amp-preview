@@ -2,6 +2,10 @@
 
 The Agentic Reality Kit builds projections from host-confirmed events. GAIA represents world facts and entities. MOIRAI represents social context and observer-specific beliefs. AION tracks simulation time, ordered events and links between confirmed memories.
 
+<p align="center">
+  <img src="../assets/branding/2FF19362-E81E-4CAB-B83B-45DF46699C86.png" alt="ARKAI: GAIA, MOIRAI and AION" width="100%">
+</p>
+
 ## Design philosophy: first principles for AI
 
 The name ARK evokes the Greek *archai* (ἀρχαί), meaning beginnings or first principles. Its three modules draw on Greek mythology as metaphors for the foundations of contextual intelligence: reality, social existence, and continuity through time.
