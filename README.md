@@ -14,6 +14,16 @@ AMP unifies three complementary systems for intelligent, adaptive games and inte
 
 [View the Evermoot investor pitch deck](https://evermootllc.github.io/investor-deck/) · [Play the Colonai mock prototype](https://colonai.gaims.ai/)
 
+### Everhome walkthrough: Sela’s firewood purchase
+
+Sela Wren bought firewood after work. What price would make her buy a ration or keep her coins instead?
+
+1. In the [live HUD](https://evermootllc.github.io/investor-deck/colonai-hud/), expand **Economy**. Under **Wages & purchases**, tap **Replay Sela’s firewood purchase**. The recorded transaction shows her hunger, need for warmth, and preferred coin reserve. Her MYNDSET traits and values help set that reserve.
+2. Leave **Ration price** fixed and raise **Firewood price** one coin at a time. Watch **Choice** and **Balance** in the **Recorded** and **Replay** columns. Even while Sela still chooses firewood, each extra coin leaves her with less. Once it costs more than she has, she must buy a ration or save.
+3. Follow **Tool vote** as you move the slider. If her remaining balance crosses her voting threshold, Sela switches between **Buy tools** and **Save coin**. Watch her seat move in the **Buy : save** tally, then compare the POE percentages for **New tools**, **Savings**, and **Idle shop**. A different purchase can leave her on the same side of the vote. In that case, the tally and forecast stay the same.
+
+The replay uses the original transaction and holds the other settlers’ votes fixed, so you can trace any shift in the forecast back to Sela.
+
 ## The signet at the ferry
 
 As Eda boards a ferry, Mara spots Ilen’s signet. Mara owes Ilen a debt. The boat is about to leave. Who should she tell?
