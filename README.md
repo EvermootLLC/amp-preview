@@ -14,6 +14,16 @@ AMP unifies three complementary systems for intelligent, adaptive games and inte
 
 [View the Evermoot investor pitch deck](https://evermootllc.github.io/investor-deck/) · [Play the Colonai mock prototype](https://colonai.gaims.ai/)
 
+## The signet at the ferry
+
+As Eda boards a ferry, Mara spots Ilen’s signet. Mara owes Ilen a debt. The boat is about to leave. Who should she tell?
+
+1. **ARK tracks who knows what.** Ilen is injured at the tollhouse. Eda knows because she visited him. Mara recognizes the ring, but she has yet to learn where Ilen is. She can point someone to Eda.
+2. **MYNDSET explains Mara’s choice.** Gratitude gives Mara a reason to act. Fear of exposing Ilen makes her reluctant to call out in public. She chooses to speak privately to Sen, a healer she trusts.
+3. **POE compares what could follow.** Alerting Ren could bring the watch to Eda quickly and draw attention to the family. Telling Sen could keep the inquiry private if Sen reaches Eda in time and Eda agrees to talk. Staying silent could let the lead sail away, though Eda might seek help herself.
+
+**What happens in the example?** The game host confirms that Mara reaches Sen. Sen asks Eda privately, and Eda chooses to share the location. Sen takes a healer’s kit and sets out for the tollhouse. The recorded events end at departure, so Ilen’s treatment is still an open outcome.
+
 ## World Databases
 
 These six workbooks show how designers can give AMP the facts, relationships, and rules behind a character’s decision.
