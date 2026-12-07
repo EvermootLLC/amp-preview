@@ -6,58 +6,13 @@
 
 **The Evermoot Intelligence Ecosystem | Technical Preview**
 
-AMP unifies three complementary systems for intelligent, adaptive games and interactive applications: **ARK provides context, MYNDSET provides identity, and POE provides narrative.**
+AMP unifies three complementary systems for intelligent, adaptive games and interactive applications: **ARK provides context, MYNDSET provides character, and POE provides causality.**
 
 ## Try the AMP Observatory
 
 **[Open the live Observatory HUD](https://evermootllc.github.io/investor-deck/colonai-hud/)** to explore Everhome, a simulated colony. Select a settler, change a MYNDSET trait or coin balance, and compare their Tool budget vote, the council tally, and the outcomes POE predicts. Open a council dispute to see how support breaks down by race, culture, and faith.
 
 [View the Evermoot investor pitch deck](https://evermootllc.github.io/investor-deck/) · [Play the Colonai mock prototype](https://colonai.gaims.ai/)
-
-### Everhome walkthrough: Sela’s firewood purchase
-
-Sela Wren bought firewood after work. What price would make her buy a ration or keep her coins instead?
-
-1. In the [live HUD](https://evermootllc.github.io/investor-deck/colonai-hud/), expand **Economy**. Under **Wages & purchases**, tap **Replay Sela’s firewood purchase**. The recorded transaction shows her hunger, need for warmth, and preferred coin reserve. Her MYNDSET traits and values help set that reserve.
-2. Leave **Ration price** fixed and raise **Firewood price** one coin at a time. Watch **Choice** and **Balance** in the **Recorded** and **Replay** columns. Even while Sela still chooses firewood, each extra coin leaves her with less. Once it costs more than she has, she must buy a ration or save.
-3. Follow **Tool vote** as you move the slider. If her remaining balance crosses her voting threshold, Sela switches between **Buy tools** and **Save coin**. Watch her seat move in the **Buy : save** tally, then compare the POE percentages for **New tools**, **Savings**, and **Idle shop**. A different purchase can leave her on the same side of the vote. In that case, the tally and forecast stay the same.
-
-The replay uses the original transaction and holds the other settlers’ votes fixed, so you can trace any shift in the forecast back to Sela.
-
-## The signet at the ferry
-
-As Eda boards a ferry, Mara spots Ilen’s signet. Mara owes Ilen a debt. The boat is about to leave. Who should she tell?
-
-1. **ARK tracks who knows what.** Ilen is injured at the tollhouse. Eda knows because she visited him. Mara recognizes the ring, but she has yet to learn where Ilen is. She can point someone to Eda.
-2. **MYNDSET explains Mara’s choice.** Gratitude gives Mara a reason to act. Fear of exposing Ilen makes her reluctant to call out in public. She chooses to speak privately to Sen, a healer she trusts.
-3. **POE compares what could follow.** Alerting Ren could bring the watch to Eda quickly and draw attention to the family. Telling Sen could keep the inquiry private if Sen reaches Eda in time and Eda agrees to talk. Staying silent could let the lead sail away, though Eda might seek help herself.
-
-**What happens in the example?** The game host confirms that Mara reaches Sen. Sen asks Eda privately, and Eda chooses to share the location. Sen takes a healer’s kit and sets out for the tollhouse. The recorded events end at departure, so Ilen’s treatment is still an open outcome.
-
-## Lord of the Kings
-
-Three factions inhabit a shared world: Humans, Elves, and Orcs. Humans and Orcs are at war, while the Elves remain neutral. A Human leader seeks Elven support. Knowing that the Elves regard a nearby forest as sacred, the leader considers destroying it and falsely attributing responsibility to the Orcs.
-
-- **ARK | Context:** Represents faction relationships, cultural beliefs, historical events, and the distinction between confirmed facts and what each actor knows or believes.
-- **MYNDSET | Identity:** Shapes the strategies each leader would consider through values, motivations, loyalty, risk tolerance, and willingness to deceive. Different behavioral profiles can favor different approaches under the same circumstances.
-- **POE | Narrative and consequence:** Explores candidate strategies and their potential consequences, including Elven intervention, investigation, refusal, exposure of the deception, internal dissent, and shifting alliances.
-
-The scenario illustrates how competing incentives, cultural values, asymmetric knowledge, and individual behavior can influence collective decisions. The host remains authoritative over actions and confirmed outcomes; forecasts are hypothetical.
-
-**Status:** Conceptual design scenario illustrating AMP's broader strategic reasoning objectives, not a recorded runtime execution or empirically validated forecast.
-
-## World Databases
-
-These six workbooks show how designers can give AMP the facts, relationships, and rules behind a character’s decision.
-
-| Workbook | What it demonstrates for AMP |
-| --- | --- |
-| [Dungeons & Dragons](world-databases/Dungeons%20%26%20Dragons/AMP-DnD-Ontology.xlsx) | Mara recognizes a signet as a ferry departs. Follow what she knows through ARK, how loyalty and discretion shape her choice in MYNDSET, and what telling the watch could set in motion in POE. |
-| [Westeros](world-databases/Game%20of%20Thrones/AMP-Westeros-Ontology.xlsx) | Dated records distinguish where a site lies from who controls it. Routes, trade obligations, and reports give AMP the context to evaluate a shipment. |
-| [Middle-earth](world-databases/Lord%20of%20the%20Rings/AMP-Middle-earth-Ontology.xlsx) | A host recognizes the seal on a traveler’s letter after dusk. Hospitality and concern for the household shape whether the host offers shelter, seeks a guarantor, or turns the traveler away. |
-| [Earth](world-databases/Earth/AMP-Earth-Ontology.xlsx) | A researcher has checked a country’s regional classification, but the editor has yet to receive it. AMP can track who knows the result as the editor decides whether to publish or wait. |
-| [Roman Empire, AD 69](world-databases/Roman%20Empire/AMP-Roman-Empire-AD69.xlsx) | A market-stall petition reaches the wrong office in Cologne. A clerk can consult a dated register to determine which authority can hear it. |
-| [Star Wars](world-databases/Star%20Wars/AMP-Star-Wars.xlsx) | When an empire forms, the host defines where its offices have authority. Residents learn of the new government at different times through announcements and local reports. |
 
 ## Core technologies
 
@@ -77,7 +32,7 @@ ARK models world state, entities, relationships, factions, cultures, simulation 
   <img src="assets/branding/myndset.png" alt="MYNDSET banner" width="100%">
 </p>
 
-**Identity · How agents act, and why.**
+**Character · How agents act, and why.**
 
 MYNDSET models behavioral identity for humans and AI agents through traits, values, motivations, observations, and context-dependent decision policies. Its action preferences represent modeled tendencies, not guaranteed behavior or calibrated outcome probabilities.
 
@@ -88,7 +43,7 @@ MYNDSET models behavioral identity for humans and AI agents through traits, valu
   <img src="assets/branding/poe.png" alt="POE banner" width="100%">
 </p>
 
-**Narrative · What could happen next, and why.**
+**Causality · What could happen next, and why.**
 
 POE explores hypothetical causal outcomes and branching narratives informed by ARK's world context and MYNDSET's behavioral projections. Its current modules include multi-step scenarios, stochastic sampling, and offline forecast evaluation. Authored probabilities are assumptions unless independently validated.
 
@@ -107,6 +62,53 @@ The [gate request](poe/fixtures/goal-directed.v0.1.0.json) shows how a designer 
 ## Supporting infrastructure
 
 [MYNDGAMES](myndgames/) connects AMP to the host and reconciles action receipts. The [evidence guide](docs/evidence.md) identifies the source revision, the included fixtures, and the checks that require an upstream build.
+
+## Scenarios
+
+### Everhome walkthrough: Sela’s firewood purchase
+
+Sela Wren bought firewood after work. What price would make her buy a ration or keep her coins instead?
+
+1. In the [live HUD](https://evermootllc.github.io/investor-deck/colonai-hud/), expand **Economy**. Under **Wages & purchases**, tap **Replay Sela’s firewood purchase**. The recorded transaction shows her hunger, need for warmth, and preferred coin reserve. Her MYNDSET traits and values help set that reserve.
+2. Leave **Ration price** fixed and raise **Firewood price** one coin at a time. Watch **Choice** and **Balance** in the **Recorded** and **Replay** columns. Even while Sela still chooses firewood, each extra coin leaves her with less. Once it costs more than she has, she must buy a ration or save.
+3. Follow **Tool vote** as you move the slider. If her remaining balance crosses her voting threshold, Sela switches between **Buy tools** and **Save coin**. Watch her seat move in the **Buy : save** tally, then compare the POE percentages for **New tools**, **Savings**, and **Idle shop**. A different purchase can leave her on the same side of the vote. In that case, the tally and forecast stay the same.
+
+The replay uses the original transaction and holds the other settlers’ votes fixed, so you can trace any shift in the forecast back to Sela.
+
+### The signet at the ferry
+
+As Eda boards a ferry, Mara spots Ilen’s signet. Mara owes Ilen a debt. The boat is about to leave. Who should she tell?
+
+1. **ARK tracks who knows what.** Ilen is injured at the tollhouse. Eda knows because she visited him. Mara recognizes the ring, but she has yet to learn where Ilen is. She can point someone to Eda.
+2. **MYNDSET explains Mara’s choice.** Gratitude gives Mara a reason to act. Fear of exposing Ilen makes her reluctant to call out in public. She chooses to speak privately to Sen, a healer she trusts.
+3. **POE compares what could follow.** Alerting Ren could bring the watch to Eda quickly and draw attention to the family. Telling Sen could keep the inquiry private if Sen reaches Eda in time and Eda agrees to talk. Staying silent could let the lead sail away, though Eda might seek help herself.
+
+**What happens in the example?** The game host confirms that Mara reaches Sen. Sen asks Eda privately, and Eda chooses to share the location. Sen takes a healer’s kit and sets out for the tollhouse. The recorded events end at departure, so Ilen’s treatment is still an open outcome.
+
+### Lord of the Kings
+
+Three factions inhabit a shared world: Humans, Elves, and Orcs. Humans and Orcs are at war, while the Elves remain neutral. A Human leader seeks Elven support. Knowing that the Elves regard a nearby forest as sacred, the leader considers destroying it and falsely attributing responsibility to the Orcs.
+
+- **ARK | Context:** Represents faction relationships, cultural beliefs, historical events, and the distinction between confirmed facts and what each actor knows or believes.
+- **MYNDSET | Character:** Shapes the strategies each leader would consider through values, motivations, loyalty, risk tolerance, and willingness to deceive. Different behavioral profiles can favor different approaches under the same circumstances.
+- **POE | Causality:** Explores candidate strategies and their potential consequences, including Elven intervention, investigation, refusal, exposure of the deception, internal dissent, and shifting alliances.
+
+The scenario illustrates how competing incentives, cultural values, asymmetric knowledge, and individual behavior can influence collective decisions. The host remains authoritative over actions and confirmed outcomes; forecasts are hypothetical.
+
+**Status:** Conceptual design scenario illustrating AMP's broader strategic reasoning objectives, not a recorded runtime execution or empirically validated forecast.
+
+## World Databases
+
+These six workbooks show how designers can give AMP the facts, relationships, and rules behind a character’s decision.
+
+| Workbook | What it demonstrates for AMP |
+| --- | --- |
+| [Dungeons & Dragons](world-databases/Dungeons%20%26%20Dragons/AMP-DnD-Ontology.xlsx) | Mara recognizes a signet as a ferry departs. Follow what she knows through ARK, how loyalty and discretion shape her choice in MYNDSET, and what telling the watch could set in motion in POE. |
+| [Westeros](world-databases/Game%20of%20Thrones/AMP-Westeros-Ontology.xlsx) | Dated records distinguish where a site lies from who controls it. Routes, trade obligations, and reports give AMP the context to evaluate a shipment. |
+| [Middle-earth](world-databases/Lord%20of%20the%20Rings/AMP-Middle-earth-Ontology.xlsx) | A host recognizes the seal on a traveler’s letter after dusk. Hospitality and concern for the household shape whether the host offers shelter, seeks a guarantor, or turns the traveler away. |
+| [Earth](world-databases/Earth/AMP-Earth-Ontology.xlsx) | A researcher has checked a country’s regional classification, but the editor has yet to receive it. AMP can track who knows the result as the editor decides whether to publish or wait. |
+| [Roman Empire, AD 69](world-databases/Roman%20Empire/AMP-Roman-Empire-AD69.xlsx) | A market-stall petition reaches the wrong office in Cologne. A clerk can consult a dated register to determine which authority can hear it. |
+| [Star Wars](world-databases/Star%20Wars/AMP-Star-Wars.xlsx) | When an empire forms, the host defines where its offices have authority. Residents learn of the new government at different times through announcements and local reports. |
 
 ---
 
