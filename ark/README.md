@@ -1,56 +1,144 @@
-# ARK | Context
+# ARK | Agentic Reality Kit
 
-The Agentic Reality Kit builds projections from host-confirmed events. GAIA represents world facts and entities. MOIRAI represents social context and observer-specific beliefs. AION tracks simulation time, ordered events and links between confirmed memories.
+**Context | The foundations of a living world.**
+
+ARK provides structured context for autonomous agents to inhabit shared, evolving realities. Meaningful agentic simulations require persistent world state, individual knowledge and relationships, economic and institutional structures, and continuity across time.
+
+ARK builds contextual projections from host-confirmed events, separating objective reality from what individual agents know or believe.
 
 <p align="center">
-  <img src="../assets/branding/2FF19362-E81E-4CAB-B83B-45DF46699C86.png" alt="ARKAI: GAIA, MOIRAI and AION" width="100%">
+  <img src="../assets/branding/2FF19362-E81E-4CAB-B83B-45DF46699C86.png" alt="ARK: GAIA, MOIRAI and AION" width="100%">
 </p>
 
-## Design philosophy: first principles for AI
+## Architecture
 
-The name ARK evokes the Greek *archai* (ἀρχαί), meaning beginnings or first principles. Its three modules draw on Greek mythology as metaphors for the foundations of contextual intelligence: reality, social existence, and continuity through time.
+| Module | Domain | Foundational question |
+| --- | --- | --- |
+| GAIA | World State | What exists? |
+| MOIRAI | Social State | Who exists within the world, how are they connected, and what do they know? |
+| AION | Temporal State | What happened, when, and in what sequence? |
 
-### GAIA | The Living World
+ARK evokes the Greek *archai* (ἀρχαί), meaning beginnings or first principles. Its modules draw on mythology as metaphors for reality, social existence, and temporal continuity.
 
-In Greek mythology, Gaia personifies the Earth and is a primordial source of life. GAIA applies that metaphor to the shared reality in which agents exist.
+The categories below describe architectural scope and world-authoring vocabulary, rather than a claim that every category has a dedicated runtime subsystem.
 
-GAIA provides a typed ontology for agents, organizations, factions, subfactions, cultures, belief systems, institutions and resources, together with directed relationships such as membership, governance, affiliation and opposition. Designers supply world-specific entities, attributes and rules; GAIA supplies the structural vocabulary. Host-confirmed events establish authoritative changes. Referential integrity and hierarchy validation help maintain coherent world state.
+## GAIA | World State
 
-The design philosophy is to separate the structure of reality from any individual observer's interpretation of it.
+*Named after Gaia, the Greek personification of Earth.*
 
-### MOIRAI | The Fates
+GAIA represents objective reality through typed entities, attributes, structural relationships, and host-confirmed state changes.
 
-The Moirai are the three Greek Fates: Clotho spins the thread of life, Lachesis measures or apportions it, and Atropos cuts it. Their interconnected threads provide a metaphor for characters whose lives are situated within a network of relationships, roles and circumstances. The metaphor does not imply predetermined decisions.
+| Category | Context |
+| --- | --- |
+| Entity and environmental | Worlds, locations, settlements, species, populations, characters, objects, resources, conditions |
+| Cultural and ideological | Cultures, languages, traditions, faiths, belief systems, ideologies, customs |
+| Political and institutional | Governments, factions, subfactions, organizations, offices, authority, jurisdiction, membership |
+| Economic and material | Ownership, wealth, commodities, production, consumption, occupations, trade, agreements, resource dependencies |
+| Structural integrity | Typed relationships, referential integrity, hierarchy validation, world-specific attributes and rules |
 
-MOIRAI is ARK's agent-context boundary. It represents world-specific agent instances, assigned roles, directed relationships and observer-specific beliefs. A character can have a MYNDSET profile reference while retaining a distinct agent ID and social position. Host-authorized projections determine which relationships and beliefs are available to the observer.
+Designers supply world-specific entities, attributes and rules; GAIA supplies the structural vocabulary. The host remains authoritative over confirmed changes. GAIA separates objective reality from individual interpretations of it.
 
-#### MOIRAI character agents versus MYNDSET
+## MOIRAI | Social State
+
+*Named after the Greek Fates, whose threads symbolize interconnected lives.*
+
+MOIRAI situates agents within the world defined by GAIA. It represents world-specific agent instances, roles, directed relationships and observer-specific beliefs.
+
+| Category | Context |
+| --- | --- |
+| Agent context | Unique agent IDs, roles, responsibilities, circumstances, MYNDSET profile references |
+| Interpersonal context | Kinship, friendship, rivalry, loyalty, trust, reputation, obligations |
+| Institutional and collective context | Membership, hierarchy, allegiance, professional relationships, authority, collective interests |
+| Knowledge and perception | Subjective beliefs, available facts, observations, reports, asymmetric information, authorized projections |
+
+Agents can inhabit the same objective reality while possessing different knowledge, relationships and responsibilities. These differences provide contextual foundations for cooperation, competition, negotiation and conflict.
+
+### MOIRAI character agents and MYNDSET
 
 | MOIRAI | MYNDSET |
 | --- | --- |
-| Who the character is within this world | How the character tends to think, decide and behave |
-| Agent instance, roles and social relationships | Personality, values, motivations and decision policies |
-| Subjective knowledge and situated social context | Behavioral preferences and evidence-based learning |
-| World-specific context | Character profile that can be referenced across contexts |
+| Situated character context | Behavioral identity |
+| Who the agent is within a particular world | How the agent tends to think, decide and behave |
+| Agent instance, roles and relationships | Personality, values, motivations and decision policies |
+| Subjective knowledge and beliefs | Behavioral preferences and evidence-based learning |
+| World-specific context | Profile that can be referenced across contexts |
 
-For example, the same MYNDSET profile could inform a merchant in one simulation and a military officer in another. Each MOIRAI instance has its own role, relationships and available knowledge. Different circumstances can produce different decisions even when the underlying behavioral profile is identical. Conversely, two agents with similar roles and information can make different choices because their MYNDSET profiles differ.
+The same MYNDSET profile could inform a merchant in one simulation and a military officer in another. Each MOIRAI instance has distinct roles, relationships and available knowledge. Conversely, two agents with similar circumstances may make different choices because their MYNDSET profiles differ.
 
-MOIRAI does not duplicate the personality model or independently choose actions. It supplies situated context to MYNDSET and POE. The host remains authoritative over roles, relationships and confirmed events. The current projection requires caller authorization and explicit permitted relationship IDs; comprehensive access control and cross-module referential validation remain integration work.
+MOIRAI supplies situated context; it does not duplicate the personality model or independently choose actions. Current projections require caller authorization and explicit permitted relationship IDs.
 
-### AION | Eternal Time
+## AION | Temporal State
 
-Aion is a Greek personification of enduring or cyclical time. AION applies this metaphor to the continuity of a simulated reality.
+*Named after Aion, the Greek personification of enduring or cyclical time.*
 
-AION tracks simulation time, ordered host-confirmed events, generations and revisions, and explicit links between events. Its observer-memory projection exposes authorized event metadata learned by a particular observer as of a requested revision, along with links between visible events. Hidden payloads are not automatically disclosed.
+AION organizes simulation time, confirmed events, historical relationships and observer-specific memory.
 
-The design philosophy is that what happened, when it happened, and when an actor learned about it are distinct. A character may learn about an earlier event much later, changing its available context without rewriting history. Event links preserve explicit historical relationships; they do not independently prove causation.
+| Category | Context |
+| --- | --- |
+| Simulation time | Clocks, generations, revisions, temporal ordering, snapshot identification |
+| Events and history | Ordered host-confirmed events, state transitions, explicit links between events |
+| Knowledge and memory | Authorized event metadata, time of occurrence, time of discovery, links between visible memories |
+| Continuity and integrity | Revision-specific projections, reconstruction from contiguous confirmed event streams, distinction between history and hypothetical outcomes |
 
-### The three modules together
+What happened, when it happened, and when an agent learned about it are distinct. An agent may discover an earlier event much later without rewriting history. Hidden event payloads are not automatically disclosed. Explicit event links preserve historical relationships; they do not independently prove causation.
 
-GAIA establishes the world, MOIRAI situates characters within it, and AION preserves its temporal continuity. MYNDSET supplies Character and POE evaluates Causality using authorized context. These are foundational contracts and projections, not a claim of a complete persistent simulation runtime.
+## How ARK works
+
+1. **Establish reality:** GAIA represents entities, structures, attributes and relationships.
+2. **Situate agents:** MOIRAI represents individual roles, relationships and available knowledge.
+3. **Preserve continuity:** AION organizes confirmed events, time and observer-specific memories.
+4. **Project context:** ARK supplies an authorized, observer-specific snapshot.
+5. **Evaluate decisions:** MYNDSET supplies behavioral preferences; POE explores possible actions and consequences.
+6. **Reconcile outcomes:** The host validates actions and confirms actual events, which inform subsequent ARK projections.
+
+## Emergent social behavior
+
+Consider a settlement experiencing a food shortage.
+
+- **GAIA** represents resources, merchants, households, prices, ownership and governing institutions.
+- **MOIRAI** represents economic responsibilities, relationships, obligations and differences in what characters know.
+- **AION** preserves the events leading to the shortage, previous transactions and the sequence in which information becomes available.
+- **MYNDSET** informs responses through individual values, motivations and behavioral tendencies.
+- **POE** evaluates potential consequences of trade, rationing, cooperation and conflict.
+
+A merchant may raise prices, a household may reduce consumption, a council may introduce rationing, and neighboring settlements may negotiate trade agreements. These are illustrative possibilities, not a recorded execution of this scenario.
+
+The interaction of persistent context, individual identity and causal evaluation is intended to support emergent social behavior and functioning simulated economies.
+
+For a bounded interactive example, explore the firewood purchase and council vote in the [AMP Observatory](https://evermootllc.github.io/investor-deck/colonai-hud/).
+
+## Applications
+
+| Application | Contextual requirements |
+| --- | --- |
+| Colony simulations | Resources, occupations, households, relationships and economies |
+| Role-playing games | Characters, factions, knowledge, reputation and history |
+| Grand strategy | Governments, institutions, diplomacy, cultures and territorial relationships |
+| Virtual societies | Autonomous participants, social structures, economies and evolving relationships |
+| Agentic environments | Shared state, individual knowledge, authority and coordination |
+
+Explore the [World Databases](../world-databases/) for examples of world-authoring ontologies across fantasy, science fiction, historical and contemporary settings.
+
+## ARK within AMP
+
+| System | Responsibility |
+| --- | --- |
+| ARK | Context: What exists, what happened, and what is known |
+| [MYNDSET](../myndset/) | Character: How agents tend to think, decide and behave |
+| [POE](../poe/) | Causality: What could happen next, and why |
 
 ## Technical integration
 
-Inspect `context` in the [bridge request](../integrations/bridge-scene/request.json): world, generation, revision, time and observer identify the snapshot. The two visible facts are the input to this decision. A different observer may know less or believe something different. The host must authorize the projection before giving it to an agent.
+Inspect the [bridge request](../integrations/bridge-scene/request.json). Its contextual scope identifies the world, generation, revision, simulation time, observer and snapshot. The facts and known keys describe the available decision context. A different observer may know less or believe something different.
 
-ARK can reconstruct state from a contiguous confirmed event stream retained by the host. Durable world storage and access control remain host integration responsibilities.
+ARK can reconstruct state from a contiguous confirmed event stream retained by the host. The host remains responsible for durable storage, authorization, action validation and authoritative state changes.
+
+### Implementation scope
+
+The technical preview documents foundational contracts, typed ontologies, event projections and observer-specific context. Comprehensive access control and cross-module referential validation remain integration work. The architectural categories above do not establish a complete persistent simulation runtime or independently validated emergent society.
+
+See the [Evidence and Provenance Guide](../docs/evidence.md) for source revision, fixtures and validation requirements.
+
+---
+
+**evermoot | Rooted in Reality.**
