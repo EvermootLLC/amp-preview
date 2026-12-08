@@ -4,7 +4,9 @@ A courier sees a report that a bridge is unsafe and warns a caravan. Follow the 
 
 ## MYNDSET | From observation to inference
 
-The fixture reads a receipt emitted by the host integration and seeds a human profile with a synthetic self-report. The role context and available alternatives describe what the player could reasonably have chosen.
+- **Host evidence.** The recovered journal supplies the event ID, actor ID and confirmed action.
+- **Fixture inputs.** The test sets the decision maker to human, seeds openness at 50, and supplies the courier role, alternatives, relevance, freedom, informativeness and action-to-signal rule.
+- **MYNDSET inference.** Applying the rule to this observation yields a +1 change in openness. The resulting profile records 51.
 
 ```typescript
 const receipt=JSON.parse(readFileSync(process.argv[2],"utf8"));
@@ -109,6 +111,14 @@ The scene binds the witness view to the [public request fixture](../integrations
 
 ## MYNDGAMES | Which action actually happened?
 
+POE recommends `warn` using a request with a preset warning weight. The fixture independently submits `warn` as the host intent. The recommendation and confirmed choice agree in this scene. A subsequent decision using the updated profile is outside this test.
+
+```rust
+ gateway.submit(ActionIntent{intent_id:"bridge-choice".into(),session_id:"caravan".into(),actor:EntityRef{system:"ark".into(),kind:"agent".into(),id:witness.to_string()},action_id:"warn".into(),expected_revision:1,parameters:json!({})}).unwrap();
+```
+
+[integrations/bridge-scene/src/main.rs · line 42](https://github.com/KrispyJones/evermoot-ecosystem/blob/49510866aeff4b2ec2020366b0af77a9b2b25b2e/integrations/bridge-scene/src/main.rs#L42)
+
 The fixture host persists its receipt and simulates a lost reply. Recovery reconciles the intent, reads the journal and emits the event ID, chosen action and actor ID consumed by the TypeScript fixture.
 
 ```rust
@@ -140,4 +150,4 @@ The fixture host persists its receipt and simulates a lost reply. Recovery recon
 
 ## Verification scope
 
-Source inspection verifies the excerpts and expected assertions. This audit did not execute the private workflow. With upstream access, rerun the [pinned cross-language workflow](https://github.com/KrispyJones/evermoot-ecosystem/blob/49510866aeff4b2ec2020366b0af77a9b2b25b2e/.github/workflows/bridge-scene.yml) to check execution. The single-choice fixture covers one role and one authored rule. It supplies no population-level calibration or multi-writer concurrency evidence.
+Source inspection verifies the excerpts and expected assertions. This audit did not execute the private workflow. With upstream access, rerun the [pinned cross-language workflow](https://github.com/KrispyJones/evermoot-ecosystem/blob/49510866aeff4b2ec2020366b0af77a9b2b25b2e/.github/workflows/bridge-scene.yml) to check execution. Recovery exercises one pending intent and one stored receipt. The fixture host reads that receipt regardless of the requested intent ID. Matching receipts across multiple pending intents requires a separate test. The single-choice fixture covers one role and one authored rule. It supplies no population-level calibration or multi-writer concurrency evidence.
