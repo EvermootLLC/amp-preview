@@ -157,6 +157,12 @@ The scenario illustrates how competing incentives, cultural values, asymmetric k
 
 **Status:** Conceptual design scenario illustrating AMP's broader strategic reasoning objectives, not a recorded runtime execution or empirically validated forecast.
 
+### Emergent Civilization | Children of the Ember
+
+[Read the Emergent Civilization walkthrough](scenarios/Emergent_Civilization.md). Four illustrative civilizations emerge from shared Dwarven and Orcish ancestry under different geographical, historical and economic circumstances. The scenario explores LLM-assisted generation of persistent cultures, faiths, naming conventions and institutions within host-validated world rules.
+
+**Status:** Conceptual design, not recorded runtime execution.
+
 ## World Databases
 
 These six workbooks show how designers can give AMP the facts, relationships, and rules behind a character’s decision.
