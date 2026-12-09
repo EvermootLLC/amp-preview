@@ -19,7 +19,7 @@ The [Design Guide](AMP-Design-Guide-v0.3-Preview.md) proposes four reasoning rou
 | Level | Route | Intended use |
 | --- | --- | --- |
 | 1 | Traditional AI | Routine rules and established behavior |
-| 2 | Probabilistic judgment | Lightweight contextual choices; proposed Jev integration |
+| 2 | Probabilistic judgment | Lightweight contextual choices |
 | 3 | AMP reasoning | Structured decision evaluation and causal planning |
 | 4 | LLM generation | Complex semantic interpretation, candidate generation and creative expression |
 
