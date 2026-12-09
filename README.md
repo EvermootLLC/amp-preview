@@ -99,7 +99,12 @@ The diagram illustrates the intended feedback loop; the public bridge fixture co
 
 ## Technical evidence
 
-The [technical audit](docs/technical-audit.md) documents selected upstream implementation excerpts and expected assertions for observer isolation, bounded learning, recommendation replay and receipt recovery. The [evidence guide](docs/evidence.md) identifies the pinned revision and checks requiring an upstream build. The two public JSON requests are inputs, not recorded execution traces. No production performance or behavioral benchmark is asserted here.
+[Capability status matrix](docs/capabilities.md) · [Historical CI and validation records](evidence/) · [Behavioral differentiation benchmark](evidence/benchmarks/behavioral-differentiation.md)
+
+Historical upstream CI records establish successful bridge recovery and MYNDSET policy tests, with selected checkpoint measurements. These are bounded fixture results, not production benchmarks or independently reproduced execution.
+
+
+The [technical audit](docs/technical-audit.md) documents selected upstream implementation excerpts and expected assertions for observer isolation, bounded learning, recommendation replay and receipt recovery. The [evidence guide](docs/evidence.md) identifies the pinned revision and checks requiring an upstream build. The two public JSON requests are inputs, not recorded execution traces. No production decision-performance or end-to-end behavioral benchmark is asserted here.
 
 ## Scenarios
 

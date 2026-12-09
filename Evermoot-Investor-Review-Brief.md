@@ -1,7 +1,7 @@
 ---
 document_title: "Evermoot | Investor Review Brief"
 publisher: "Evermoot"
-version: "1.1"
+version: "1.2"
 document_type: "investor_due_diligence_source_index"
 intended_audience: [investors, human_technical_reviewers, LLM_assisted_reviewers]
 disclosure_scope: "public_materials_and_selective_technical_preview"
@@ -39,6 +39,8 @@ This brief is intended to be uploaded into an investor's preferred AI assistant 
 | [Evidence and provenance](https://github.com/EvermootLLC/amp-preview/blob/main/docs/evidence.md) | Verification boundaries |
 | [Bridge request](https://github.com/EvermootLLC/amp-preview/blob/main/integrations/bridge-scene/request.json) | Integration input fixture |
 | [Goal-directed request](https://github.com/EvermootLLC/amp-preview/blob/main/poe/fixtures/goal-directed.v0.1.0.json) | Planning input fixture |
+
+Additional evidence: [Capability status matrix](https://github.com/EvermootLLC/amp-preview/blob/main/docs/capabilities.md), [historical CI records](https://github.com/EvermootLLC/amp-preview/tree/main/evidence), and [behavioral differentiation benchmark](https://github.com/EvermootLLC/amp-preview/blob/main/evidence/benchmarks/behavioral-differentiation.md). Historical CI passes are distinct from independent reproduction; the proposed end-to-end benchmark has not been executed in this publication.
 
 ## Suggested review paths
 

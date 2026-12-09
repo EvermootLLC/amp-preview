@@ -21,3 +21,7 @@ assert.throws(()=>apply(JSON.parse(JSON.stringify(updated))),/already consumed/)
 The first assertion checks the bounded identity update. The second checks duplicate delivery after a JSON round trip. This excerpt depends on the upstream test setup.
 
 To inspect the bridge input locally, run `python3 -m json.tool integrations/bridge-scene/request.json` from the preview root. This checks JSON syntax only. Runtime behavior, performance and test pass status must be evaluated against a build of the pinned ecosystem revision.
+
+## Historical CI update
+
+Subsequent review retrieved successful upstream workflow records and selected checkpoint measurements associated with the pinned revision. See [historical CI records](../evidence/) and [capability status](capabilities.md). The raw bridge trace was not retrieved and the workflow was not independently rerun for this publication.

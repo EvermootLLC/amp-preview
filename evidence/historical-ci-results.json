@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1",
+  "source_revision_filter": "49510866aeff4b2ec2020366b0af77a9b2b25b2e",
+  "evidence_type": "historical_ci",
+  "independently_rerun": false,
+  "bridge": {
+    "run_id": 47006060618,
+    "job_id": 143911386957,
+    "date_utc": "2026-12-03",
+    "conclusion": "success",
+    "recovery_step": "success",
+    "raw_trace_available": false,
+    "checkpoint": {
+      "actions": 1000,
+      "reported_bytes": 502037,
+      "last_action_ms": 524.551588,
+      "reopen_ms": 278.025189,
+      "test_duration_s": 261.44,
+      "passed": 1,
+      "failed": 0
+    }
+  },
+  "myndset": {
+    "run_id": 44011983071,
+    "job_id": 133800904819,
+    "date_utc": "2026-11-17",
+    "conclusion": "success",
+    "test_files_passed": 6,
+    "tests_passed": 79,
+    "conditional_policy_tests": 32,
+    "raw_projection_outputs_available": false
+  },
+  "end_to_end_behavioral_benchmark": {
+    "status": "not_executed",
+    "results": null
+  }
+}
