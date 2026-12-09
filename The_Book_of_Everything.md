@@ -1800,3 +1800,981 @@ A recommendation is safe to discard. Once an intent has been submitted, a lost r
 
 The ecosystem also contains a reference LLM transport, Swift inference adapters, and Unity and Unreal scaffolding. These have different levels of maturity; this preview does not distribute production engine integrations.
 
+
+---
+
+## IV. Scenarios
+
+<a id="source-10"></a>
+
+### Source 10: scenarios/lord-of-the-kings/README.md
+
+[Original source](https://github.com/EvermootLLC/amp-preview/blob/554a02c2e56e76c3c67ef353d2b63eb4141f95c2/scenarios/lord-of-the-kings/README.md) · Blob SHA: `118c136051269c454bbfdc61bb55277aaa92b865`
+
+# Lord of the Kings | Kings War
+
+**AMP conceptual scenario | Strategic intelligence and emergent diplomacy**
+
+Humans and Orcs are at war. Elves remain neutral. A Human leader seeks Elven support and considers exploiting the sacred status of a forest to falsely implicate the Orcs.
+
+[Read the Burning Forest walkthrough](burning-forest.md).
+
+The scenario explores competing motivations, asymmetric knowledge, independent diplomatic decisions, causal forecasts and persistent geopolitical consequences. It expands the premise in the [main README](../../README.md) using illustrative world configurations and hypothetical branches.
+
+**Status:** authored conceptual walkthrough, not a recorded runtime execution, validated forecast or claim of implemented mechanics.
+
+Related architecture: [ARK](../../ark/), [MYNDSET](../../myndset/), [POE](../../poe/), [Mechanics Dictionary](../../mechanics/) and [Design Guide](../../AMP-Design-Guide-v0.3-Preview.md).
+
+
+<a id="source-11"></a>
+
+### Source 11: scenarios/lord-of-the-kings/burning-forest.md
+
+[Original source](https://github.com/EvermootLLC/amp-preview/blob/554a02c2e56e76c3c67ef353d2b63eb4141f95c2/scenarios/lord-of-the-kings/burning-forest.md) · Blob SHA: `a31db709c110792a1440530b486cf1f123c3d9a2`
+
+---
+document_title: "Lord of the Kings | Kings War: Burning Forest"
+document_type: "conceptual_scenario_walkthrough"
+status: "illustrative_design"
+runtime_verified: false
+forecast_calibrated: false
+---
+
+# Kings War | Burning Forest
+
+## 1. Premise and scope
+
+Humans and Orcs are at war; Elves remain neutral. A Human leader seeks Elven intervention. The nearby forest is sacred to the Elves. The leader considers a destructive act and falsely attributing responsibility to the Orcs.
+
+This walkthrough expands the existing public premise. All additional leadership profiles, institutions, events, resources and branches below are illustrative design choices, not established campaign canon or recorded AMP outputs. Destruction and false attribution are abstract fictional scenario events; the walkthrough concerns simulation consequences rather than methods of carrying them out.
+
+## 2. ARK | Initial reality
+
+| GAIA record | Illustrative initial state |
+| --- | --- |
+| Human faction | At war with Orcs; seeks external support |
+| Orc faction | At war with Humans |
+| Elven faction | Neutral; forest has sacred cultural significance |
+| Sacred forest | Intact; culturally protected |
+| Human and Orc forces | Engaged in an ongoing conflict |
+| Elven council | Illustrative institution authorized to decide intervention |
+| Trade and supplies | Existing dependencies; quantities unspecified |
+
+Formal war status, ownership, authority and physical conditions belong to objective world state. The scenario does not assume a particular territorial owner of the forest.
+
+### MOIRAI | Situated relationships and knowledge
+
+| Observer | Available knowledge at the initial decision |
+| --- | --- |
+| Human leader | War, neutrality, forest significance, own strategic objective |
+| Elven leader | War, neutrality, forest significance; no knowledge of the Human leader's private deliberation |
+| Orc leader | War and Elven neutrality; no knowledge of the private deliberation |
+| Elven council members | Individually authorized facts, relationships and reports |
+
+Illustrative directed relationships include Human desire for Elven support, Elven caution toward both belligerents and Human-Orc hostility. Trust, perceived loyalty and reputation are distinct from formal alliances.
+
+### AION | Temporal continuity
+
+Record the existing war and neutrality as initial conditions. Subsequent confirmed events have occurrence time, revision and visibility; discovery of an event is separate from its occurrence. Hypothetical branches do not enter confirmed history.
+
+## 3. MYNDSET | Character and motivation
+
+The following qualitative profiles are synthetic examples, not numeric runtime profiles or empirically inferred personalities.
+
+| Participant | Illustrative values and motivations | Potential tension |
+| --- | --- | --- |
+| Human leader | Victory, ambition, loyalty to faction, willingness to deceive | Military advantage versus legitimacy and moral restraint |
+| Elven leader | Sacred traditions, protection, independence, caution | Anger at harm versus evidentiary caution and neutrality |
+| Orc leader | Survival, faction loyalty, reputation | Defending the faction versus avoiding escalation |
+| Elven council members | Varied duty, compassion, tradition, risk tolerance | Collective security versus competing individual priorities |
+
+The Human leader's alternative profile could prioritize honesty and restraint, favoring diplomacy instead. An Elven leader emphasizing caution could favor investigation even when sacred values are threatened. These are hypotheses about preferences, not guaranteed choices.
+
+## 4. Interaction vocabulary
+
+Representative proposed mechanics from the [public Mechanics Dictionary](../../mechanics/dictionary-preview.md) include request, inform, disclose, investigate, accuse, persuade, negotiate, accept, decline and coordinate. The host must enable and bind each mechanic before execution. Formal intervention requires the applicable institutional authorization; a leader's preference does not automatically become faction policy.
+
+## 5. POE | Evaluate alternatives
+
+| Candidate strategy | Possible benefit | Possible adverse consequence |
+| --- | --- | --- |
+| Request Elven support openly | Legitimate cooperation | Refusal or delay |
+| Negotiate a limited agreement | Mutual benefit without full intervention | Concessions or limited assistance |
+| Wait or pursue independent objectives | Preserves neutrality and avoids new commitments | Continued military pressure |
+| Destructive deception (abstract scenario branch) | Possible Elven intervention | Investigation, exposure, loss of trust, internal dissent or wider conflict |
+
+POE would evaluate enabled candidates using observer-scoped facts, behavioral preferences, goals, constraints and authored causal rules. No numeric odds are supplied because no calibrated forecast or recorded run is available. A candidate can be excluded by host rules, authority or available resources.
+
+```mermaid
+flowchart TD
+ A[Human strategic objective] --> B[Evaluate enabled alternatives]
+ B --> C[Open diplomacy]
+ B --> D[Limited agreement]
+ B --> E[Wait]
+ B --> F[Abstract destructive deception]
+ F --> G[Possible Elven response]
+ G --> H[Investigate]
+ G --> I[Intervene]
+ G --> J[Remain neutral]
+ H --> K[Evidence changes beliefs]
+ K --> L[Reevaluate policy]
+```
+
+All branches are hypothetical until host confirmation.
+
+## 6. Illustrative walkthrough: Burning Forest
+
+The following is one authored possible history, not an execution trace.
+
+| Step | Hypothetical host-confirmed event in this example | Context and decision consequences |
+| --- | --- | --- |
+| 1 | Forest destruction occurs | GAIA records changed physical state; AION records occurrence. Responsibility is visible only to authorized observers. |
+| 2 | A report alleges Orc responsibility | MOIRAI records receipt of an allegation, not proof. The report does not rewrite objective responsibility. |
+| 3 | Elven leadership receives the report | Sacred values and protective motivations become relevant; independent evaluation may favor investigation, neutrality or intervention. |
+| 4 | Council authorizes investigation | Institutional authority and individual preferences are evaluated separately. No military alliance is automatically created. |
+| 5 | New evidence contradicts the allegation | Authorized recipients revise their beliefs; AION records discovery separately from the original event. |
+| 6 | Elven council reconsiders its position | Possible outcomes include continued neutrality, diplomatic condemnation or a revised agreement. |
+| 7 | Human and Orc leaders respond | Changed trust, legitimacy, commitments and strategic circumstances become inputs to subsequent decisions. |
+
+In this illustrative branch, the council investigates and later receives contradictory evidence. Other branches remain possible; the architecture must not guarantee discovery or intervention.
+
+### LLM-assisted interactions throughout the walkthrough
+
+The following describes intended generative contributions to the illustrative scenario, not recorded model outputs. The structured systems retain responsibility for context, identity, causal evaluation and confirmed effects.
+
+| Stage | LLM contribution | Structured boundary |
+| --- | --- | --- |
+| Strategic deliberation | Interpret objectives and suggest supported diplomatic alternatives | MYNDSET preferences, POE rules and authorized candidates |
+| Diplomatic communication | Express a participant's position in character-specific dialogue | ARK observer knowledge and enabled interaction mechanics |
+| Elven response | Interpret an incoming report and articulate a response | Independent identity and authorized facts; allegation remains a belief |
+| Council deliberation | Generate distinct arguments reflecting individual priorities | Eligibility, quorum and host-confirmed votes |
+| Investigation | Summarize authorized reports and articulate competing explanations | No invented evidence or automatic discovery |
+| Political consequences | Express reactions to confirmed changes | Host-confirmed relationships, commitments and institutional state |
+| Emergent narrative | Describe the evolving geopolitical situation | Distinguish confirmed events from hypothetical branches |
+
+For example, an Elven participant who values tradition and evidentiary caution might say: “The forest is sacred, but an accusation is not proof. I favor an inquiry before we commit our people to war.” Another participant might express a different priority. These are authored examples of intended character expression, not actual LLM responses or selected votes.
+
+### Reasoning routes and validation
+
+Routine simulation rules may use traditional AI; lightweight contextual judgments may use probabilistic evaluation (including proposed Jev integration); structured candidate evaluation may use AMP reasoning; complex interpretation and expressive dialogue may use LLM generation. These routes are optional and may be combined where appropriate.
+
+An LLM receives only authorized context and relevant behavioral conditioning. Its proposed action must map to an enabled mechanic and pass host validation. Its dialogue may be presented as expression, but claims within dialogue do not automatically become facts. POE forecasts remain hypothetical. No live model invocation, inference cost or model-quality result is claimed for this walkthrough.
+
+## 7. Independent participation and institutional decisions
+
+The Human leader can propose a diplomatic action but cannot select the Elven response. Each eligible Elven participant receives an authorized context projection and evaluates available responses using their own identity and objectives. The host applies the world's council rules, eligibility, quorum and approval threshold. Silence is not consent. A confirmed decision may change formal faction relations only through authorized execution.
+
+```mermaid
+sequenceDiagram
+ participant H as Human leader
+ participant E as Elven participants
+ participant C as Council
+ participant W as Authoritative host
+ H->>W: Submit diplomatic intent
+ W->>E: Deliver authorized report
+ E->>C: Independently evaluated responses
+ C->>W: Proposed institutional decision
+ W->>W: Validate authority and commit
+ W-->>E: Confirmed outcome and visible context
+ W-->>H: Authorized outcome information
+```
+
+## 8. Persistent consequences and bidirectional causality
+
+| Domain | Possible confirmed consequence |
+| --- | --- |
+| Physical | Forest condition changes |
+| Social | Trust, reputation and perceived loyalty change |
+| Political | Council legitimacy and internal support change |
+| Diplomatic | Neutrality, agreements or alliances change through authorized decisions |
+| Economic | Trade commitments, supply access or costs change if corresponding mechanics execute |
+| Cultural | Grievance and protection priorities become relevant to subsequent interactions |
+| Temporal | Events and later discoveries remain distinct historical records |
+
+No economic or diplomatic effect follows automatically from a narrative assertion. Each requires a world-defined rule and confirmed execution.
+
+Individual choices can alter collective outcomes; collective outcomes can change individual constraints, knowledge, relationships and motivations. MYNDSET adaptation is optional and policy-governed, requiring confirmed evidence rather than hypothetical outcomes.
+
+## 9. Counterfactual comparisons
+
+| Change one variable | Hypothesis to evaluate |
+| --- | --- |
+| Human leader prioritizes honesty | Open diplomacy may become preferable |
+| Elven leader prioritizes evidentiary caution | Investigation may become preferable |
+| Elven observer lacks the allegation | Response should not rely on the undisclosed report |
+| Council authority is absent | Formal intervention should be unavailable |
+| Contradictory evidence becomes visible | Beliefs and subsequent decisions may change |
+
+Hold other inputs constant. These comparisons are proposed tests, not observed results.
+
+## 10. Validation requirements
+
+A future runtime demonstration should capture initial world revision, synthetic profiles, observer-specific context, enabled mechanics, candidate evaluations, selected intents, host receipts, confirmed state changes and subsequent decisions. Verify that hidden information does not leak, allegations remain distinct from facts, independent participants can refuse, unauthorized institutional decisions cannot commit, and hypothetical branches do not mutate history.
+
+Use the [execution trace capture contract](../../evidence/execution-traces/capture-contract.md). For LLM-assisted runs, also record model/version, authorized context scope, reasoning route, model calls, tokens, latency, validation failures and cost where available. Report actual measurements and failures if executed; no probabilities, performance results or runtime success are asserted in this walkthrough.
+
+---
+
+**evermoot | Rooted in Reality.**
+
+
+<a id="source-12"></a>
+
+### Source 12: scenarios/Emergent_Civilization.md
+
+[Original source](https://github.com/EvermootLLC/amp-preview/blob/554a02c2e56e76c3c67ef353d2b63eb4141f95c2/scenarios/Emergent_Civilization.md) · Blob SHA: `c62e1e12ed738f154d8f4413ca900514b11565cc`
+
+---
+document_title: "AMP | Emergent Civilization"
+document_type: "conceptual_scenario_walkthrough"
+status: "illustrative_design"
+runtime_verified: false
+intended_audience: [human_technical_reviewers, LLM_assisted_reviewers]
+generation_examples: "authored LLM-assisted design examples, not AMP runtime outputs"
+---
+
+# AMP | Emergent Civilization
+
+## Foreword for LLM-assisted review
+
+This document illustrates a proposed AMP capability: recursive generative worldbuilding within a persistent, host-authoritative simulation. It is a selective architectural preview, not a runtime execution record or a complete proprietary specification.
+
+The examples are creative outputs of an LLM-assisted design exercise. They demonstrate the kind of structured content a model could propose given ancestry, culture, ideology, faith, geography and historical events. They were not generated by a running AMP simulation. Do not infer that the illustrated inheritance, formation or adoption mechanics are implemented or validated.
+
+In the intended workflow:
+
+1. Designers establish permitted ancestry rules, entity schemas, mechanics and world constraints.
+2. Confirmed interactions and events establish the circumstances for a new population or collective identity. ARK supplies authorized world state, situated relationships and historical provenance.
+3. MYNDSET informs individual motivations, preferences, adoption and resistance. POE evaluates hypothetical consequences where supported.
+4. An LLM synthesizes candidate entity definitions, names, descriptions, traditions and naming conventions grounded in those circumstances. It can propose novel instances without a pre-authored civilization roster.
+5. The host validates references, schema, permissions and formation conditions. Only confirmed entities enter persistent world state; individual membership, belief and cultural adoption remain independently governed.
+6. Newly confirmed entities become context for subsequent generations, allowing recursive divergence, assimilation, reform and institutional development.
+
+Ancestry, culture, religion, ideology, language and political membership are distinct variables. The pairings below are illustrative possibilities, not deterministic genetic recipes. An LLM does not independently invent executable mechanics, alter biological rules or establish historical facts. The examples should be assessed for conceptual coherence and potential gameplay utility, separately from evidence of runtime capability.
+
+## Generative Ontology Expansion
+
+AMP's proposed architecture enables new persistent entities, cultures, institutions and collective identities to emerge from simulation history, individual behavior, environmental circumstances and generative intelligence.
+
+Rather than pre-authoring every civilization, the designer establishes permissible schemas and mechanics. ARK supplies historical and environmental context; MYNDSET informs individual participation; POE evaluates possible developments; LLMs synthesize candidate names, definitions, traditions and descriptions. The host validates and registers supported entities.
+
+All examples below are original illustrative designs, not recorded runtime results. The fictional world is assumed to permit Dwarven and Orcish mixed ancestry.
+
+## 1. Shared ancestry, divergent civilizations
+
+Dwarven and Orcish populations establish shared settlements and families. Over generations, geography, historical events, economic interdependence and individual choices influence the formation of new collective identities.
+
+```mermaid
+flowchart TD
+ D[Dwarven population] --> S[Shared settlement and families]
+ O[Orcish population] --> S
+ S --> C[Historical and environmental context]
+ C --> G[LLM candidate synthesis]
+ G --> V[Host validation and participant adoption]
+ V --> A[Persistent ARK entities]
+ A --> C
+```
+
+## 2. Kharvok | Children of the Ember
+
+A volcanic eruption destroys a Dwarven mining settlement. Orcish clans shelter survivors in a geothermal valley. Shared metalworking and generational development create a distinct identity.
+
+| Attribute | Illustrative generated definition |
+| --- | --- |
+| Civilization | Kharvok Confederacy |
+| Mixed ancestry population | Kharvok |
+| Culture | Emberkin |
+| Religion | The Eternal Forge |
+| Language | Khardruk |
+| Capital | Vargath Hold |
+| Government | Confederation of forge-clans |
+| Economy | Metalworking, geothermal engineering, mineral trade |
+| Cultural values | Resilience, craftsmanship, mutual obligation |
+
+*The Kharvok believe that hardship reveals the strength of both metal and spirit. Their settlements are built around communal furnaces, where families preserve ancestral tools and recite the names of those who survived the Great Eruption.*
+
+The Eternal Forge interprets volcanic fire as destruction and renewal, combining ancestral craftsmanship with communal remembrance. Religious leaders are called Emberkeepers.
+
+| Tradition | Description |
+| --- | --- |
+| The First Forging | Coming-of-age ceremony involving creation of a personal tool |
+| Ash Remembrance | Annual commemoration of the eruption |
+| The Shared Flame | Ceremony establishing household obligations |
+| Returning to the Forge | Funerary tradition symbolizing renewal |
+
+Naming conventions combine Dwarven compound surnames and Orcish phonetic traditions: Durgan Emberhand, Kharza Ironblood, Tharvok Ashmantle, Morgra Stonefang, Brakka Deepflame.
+
+## 3. Vashkari | People of the Open Sky
+
+Dwarven merchants leave mountain settlements after regional trade collapses. They join Orcish pastoral communities along continental trade routes, developing mobile settlements and seasonal gatherings.
+
+| Attribute | Illustrative generated definition |
+| --- | --- |
+| Civilization | Vashkari Free Tribes |
+| Mixed ancestry population | Vashkari |
+| Culture | Windforged |
+| Religion | The Wandering Ancestors |
+| Language | Vashkar |
+| Capital | Seasonal gathering at the Great Crossing |
+| Government | Assembly of caravan elders |
+| Economy | Trade, livestock, portable craftsmanship |
+| Cultural values | Independence, hospitality, reciprocity |
+
+*The Vashkari carry their histories across the plains in traveling halls of wood, leather, and hammered bronze. Their wealth is measured through the relationships they maintain and the distances over which their promises remain honored.*
+
+The Wandering Ancestors teaches that ancestral spirits accompany descendants along familiar migration routes.
+
+| Tradition | Description |
+| --- | --- |
+| The Long Road | First independent trading journey |
+| Gathering of Banners | Seasonal assembly of dispersed tribes |
+| The Open Hearth | Hospitality toward travelers |
+| Roadbinding | Marriage ceremony joining caravan families |
+
+Names: Vashara Longroad, Dromak Windcaller, Keldra Farwalker, Orvak Bronzehoof, Thessa Dawnrider.
+
+## 4. Morgrath | Keepers of the Hollow
+
+Prolonged war forces Dwarven and Orcish refugees into an abandoned underground fortress. Scarcity and isolation encourage cooperative agriculture, communal resource ownership and institutional obligations.
+
+| Attribute | Illustrative generated definition |
+| --- | --- |
+| Civilization | Morgrath Deep Commonwealth |
+| Mixed ancestry population | Morgrath |
+| Culture | Hollowborn |
+| Religion | The Deep Covenant |
+| Language | Morghal |
+| Capital | Hollowgate |
+| Government | Council of communal stewards |
+| Economy | Fungal agriculture, mining, underground engineering |
+| Cultural values | Cooperation, conservation, collective survival |
+
+*The Morgrath trace their identity to the generations that survived beneath the earth during the Long Silence. Their oldest institutions govern the distribution of food, water, and light, and their laws regard the deliberate waste of communal resources as a serious violation of trust.*
+
+The Deep Covenant teaches that each generation has a sacred responsibility to preserve resources for the next.
+
+| Tradition | Description |
+| --- | --- |
+| The First Light | Celebration of restored reliable lighting |
+| The Common Table | Communal meal commemorating the end of famine |
+| Steward's Oath | Acceptance of responsibility for shared resources |
+| Names of the Lost | Remembrance of those who died during isolation |
+
+Names: Morghan Hollowkeeper, Drakka Rootwarden, Thuldra Deepwell, Ghoran Lanternbearer, Kharvek Stonekeeper.
+
+## 5. Thaldrin | Children of the Tide
+
+Dwarven engineers and Orcish sailors establish a coastal settlement. Rising seas separate communities across islands, encouraging maritime institutions and shipbuilding traditions.
+
+| Attribute | Illustrative generated definition |
+| --- | --- |
+| Civilization | Thaldrin Maritime League |
+| Mixed ancestry population | Thaldrin |
+| Culture | Tideforged |
+| Religion | The Eternal Crossing |
+| Language | Thalgruk |
+| Capital | Saltforge Harbor |
+| Government | League of harbor councils |
+| Economy | Shipbuilding, fishing, maritime commerce |
+| Cultural values | Adaptability, exploration, mutual rescue |
+
+*The Thaldrin regard the sea as the great connection between their scattered communities. Their vessels serve as family inheritances, places of remembrance, and symbols of collective achievement. A captain's reputation depends heavily on the lives entrusted to their care.*
+
+Names: Thalgar Tidehammer, Vorga Saltborn, Drenna Stormkeel, Khuldar Waveforge, Morgath Seastone.
+
+## 6. Comparative emergence
+
+| Population | Geography | Defining event | Faith | Government |
+| --- | --- | --- | --- | --- |
+| Kharvok | Volcanic mountains | Great Eruption | Eternal Forge | Forge-clan confederacy |
+| Vashkari | Grasslands | Trade collapse | Wandering Ancestors | Caravan assembly |
+| Morgrath | Underground | War and famine | Deep Covenant | Commonwealth |
+| Thaldrin | Coastal islands | Rising seas | Eternal Crossing | Maritime league |
+
+Ancestry does not automatically determine personality, religion, culture or political affiliation. Mixed ancestry, collective identity, faith and institutional membership remain separate dimensions. A new population need not become a biologically distinct species.
+
+## 7. Generative ontology expansion
+
+| Domain | Candidate entities |
+| --- | --- |
+| Biology | Mixed ancestry populations, inherited characteristics |
+| Culture | Customs, traditions, cultural identities |
+| Religion | Faiths, doctrines, rituals, sacred institutions |
+| Language | Languages, dialects, naming conventions |
+| Politics | Governments, factions, offices, institutions |
+| Geography | Settlements, territories, place names |
+| Economics | Guilds, industries, trade organizations |
+| History | Historical periods, commemorations, collective memories |
+| Society | Dynasties, clans, households, social movements |
+| Technology | Inventions, crafts, technological traditions |
+| Narrative | Legends, folklore, historical accounts |
+
+Generated instances extend the world's entity catalog within approved schemas. They do not automatically create new executable mechanics or biological rules.
+
+## 8. Example: formation of the Eternal Forge
+
+1. **ARK:** supplies the eruption, refugee settlement, ancestral traditions and metalworking history.
+2. **MYNDSET:** informs individual reverence, gratitude, attachment to craftsmanship and desire to preserve memory.
+3. **LLM:** synthesizes a candidate faith with name, description, doctrines, rituals, symbols and origins.
+4. **POE:** evaluates potential adoption, resistance, institutional influence and relationships with existing faiths.
+5. **Host:** validates schema, provenance, enabled mechanics and formation conditions before confirming the new entity.
+6. **ARK:** records the confirmed faith and its history. Individuals may adopt, reject, reinterpret or reform it independently.
+
+## 9. Illustrative structured generative output
+
+```json
+{
+  "entity_type": "religion",
+  "name": "The Eternal Forge",
+  "origin": {
+    "civilization": "Kharvok",
+    "ancestral_faiths": [
+      "Dwarven Ancestor Worship",
+      "Orcish Spirit Traditions"
+    ],
+    "historical_events": [
+      "great_eruption",
+      "refugee_settlement"
+    ]
+  },
+  "doctrines": [
+    "Renewal through hardship",
+    "Ancestral remembrance",
+    "Sacred craftsmanship",
+    "Communal obligation"
+  ],
+  "religious_office": "Emberkeeper",
+  "sacred_symbol": "Flame within an anvil",
+  "rituals": [
+    "The First Forging",
+    "Ash Remembrance",
+    "The Shared Flame"
+  ],
+  "status": "proposed"
+}
+```
+
+This is an illustrative schema, not an existing AMP runtime contract. Historical references must resolve to authorized records. Generated lore must distinguish confirmed history from beliefs, legends and proposals.
+
+## 10. Continuing cultural evolution
+
+| Year | Illustrative development |
+| --- | --- |
+| 0 | Dwarves and Orcs inhabit neighboring territories |
+| 12 | Great Eruption; displaced families establish shared settlement |
+| 35 | Mixed ancestry population develops |
+| 58 | Emberkin cultural identity gains recognition |
+| 74 | Eternal Forge faith emerges |
+| 110 | Forge-clans establish Kharvok Confederacy |
+| 180 | Religious schism produces the Unbound Flame |
+| 240 | Diaspora produces new settlements and regional dialects |
+
+These dates are authored examples, not simulation predictions. Confirmed new entities become context for subsequent generations.
+
+## 11. Gameplay implications
+
+| Conventional authored content | Proposed AMP approach |
+| --- | --- |
+| Fixed civilization roster | Dynamically formed civilizations |
+| Predetermined cultures | Cultures influenced by collective history |
+| Authored religions | Emerging faiths and reform movements |
+| Fixed naming libraries | Contextually generated naming conventions |
+| Predetermined factions | Organizations formed through interactions |
+| Scripted historical lore | Lore grounded in confirmed simulation events |
+| Fixed cultural progression | Divergence, assimilation and reform |
+| Authored political institutions | Institutions formed through collective decisions |
+
+Applications include colony simulation, grand strategy and civilization-building experiences.
+
+## 12. Validation and relationship to other scenarios
+
+This complements [Burning Forest](lord-of-the-kings/burning-forest.md), which illustrates strategic intelligence and diplomacy. Children of the Ember illustrates generative civilization formation and cultural evolution.
+
+A future runtime demonstration should record source events, population and ancestry rules, participant decisions, authorized generation context, model version, structured proposals, validation outcomes, confirmed entity IDs and subsequent adoption. Test for unsupported historical claims, invalid references, unauthorized state changes and cultural determinism. Report actual inference costs and results only when measured.
+
+Related: [ARK](../ark/), [MYNDSET](../myndset/), [POE](../poe/), [Mechanics Dictionary](../mechanics/), [Design Guide](../AMP-Design-Guide-v0.3-Preview.md).
+
+
+## 13. Expanded ancestry and civilization exercise
+
+The following exercise introduces four foundational fantasy populations and all six unordered two-population ancestry pairings. It complements the four Dwarf-Orc civilizations above by varying ancestry as well as cultural and historical circumstances.
+
+### Foundational populations
+
+| Attribute | Human | Orc | Elf | Dwarf |
+| --- | --- | --- | --- | --- |
+| Physiology | Adaptable | Robust | Slender | Compact |
+| Lifespan | Moderate | Moderate | Long | Extended |
+| Ancestral habitat | Plains | Steppes | Forests | Mountains |
+| Cultural heritage | Kingdoms | Clans | Sacred groves | Strongholds |
+| Traditional economy | Agriculture | Pastoralism | Forestry | Mining |
+| Ancestral faith | Divine pantheon | Spirit worship | Nature worship | Ancestor worship |
+| Naming style | Medieval | Guttural | Melodic | Runic compounds |
+
+These are fictional starting configurations. Cultural heritage describes initial traditions rather than innate behavior.
+
+### Mixed ancestry archetypes
+
+| Ancestry | Illustrative archetype | Appearance |
+| --- | --- | --- |
+| Human + Orc | Ogryn | Broad, muscular, pronounced jaws and small tusks |
+| Human + Elf | Aelari | Graceful, pointed ears and adaptable physiology |
+| Human + Dwarf | Halfling | Compact stature and proportionate features |
+| Orc + Elf | Troll | Tall, elongated limbs, pointed ears and prominent tusks |
+| Orc + Dwarf | Kharvok | Stocky, muscular, broad features and tusks |
+| Elf + Dwarf | Gnome | Small stature, delicate features and pointed ears |
+
+The Troll example uses a Warcraft-inspired visual archetype, not Warcraft's canonical ancestry. These pairings are illustrative fantasy design choices, not mandatory outcomes or claims of affiliation with third-party franchises.
+
+### Troll | Zandrak Dominion
+
+**Origin:** Orcish refugees settle within an ancient Elven rainforest following a continental war. Generations of shared habitation produce a distinct population and cultural traditions.
+
+| Attribute | Definition |
+| --- | --- |
+| Race | Troll |
+| Culture | Verdant Clans |
+| Religion | The Living Spirits |
+| Ideology | Sacred territorialism |
+| Government | Council of spirit-kings |
+| Environment | Tropical rainforest |
+| Economy | Herbalism, hunting, agriculture |
+| Language | Zandari |
+| Capital | Zul'Kareth |
+
+The Zandrak regard their ancestral forest as a living community of spirits. Their political institutions combine clan leadership with sacred obligations to the land.
+
+Names: Kaz'jin, Zulvara, Thal'rok, Zareth, Vol'kira.
+
+### Gnome | Aetherwick Republic
+
+**Origin:** Elven scholars and Dwarven artisans establish a settlement around a rare magical mineral deposit. Their descendants develop institutions dedicated to experimentation and knowledge.
+
+| Attribute | Definition |
+| --- | --- |
+| Race | Gnome |
+| Culture | Aetherkin |
+| Religion | The Sacred Equation |
+| Ideology | Rational progressivism |
+| Government | Elected scholarly republic |
+| Environment | Crystalline mountain valleys |
+| Economy | Artifice, engineering, research |
+| Language | Aetheric |
+| Capital | Cogspire |
+
+The Aetherkin regard discovery as a sacred responsibility. Their cities are organized around workshops, academies and public experiments.
+
+Names: Elwick Gearleaf, Thimriel Copperlight, Fenwick Brightspark, Durnel Silverroot.
+
+### Ogryn | Iron Marches
+
+**Origin:** Human frontier settlements and Orcish clans unite to defend themselves against a powerful neighboring empire. Shared military institutions eventually produce an independent civilization.
+
+| Attribute | Definition |
+| --- | --- |
+| Race | Ogryn |
+| Culture | Marchborn |
+| Religion | The Oathbound |
+| Ideology | Civic militarism |
+| Government | Elective military federation |
+| Environment | Frontier plains |
+| Economy | Agriculture, livestock, metallurgy |
+| Language | Marchic |
+| Capital | Ironwatch |
+
+The Marchborn trace citizenship to the mutual defense agreements that founded their settlements. Public service and the fulfillment of sworn obligations hold considerable social importance.
+
+Names: Garruk Stoneward, Brenna Wolfshield, Ordan Blackfield, Mara Ironcrest.
+
+### Halfling | Greenhearth Commonwealth
+
+**Origin:** Displaced Dwarven families establish agricultural communities alongside Human settlers after regional mineral deposits are exhausted.
+
+| Attribute | Definition |
+| --- | --- |
+| Race | Halfling |
+| Culture | Hearthfolk |
+| Religion | The Hearthmother |
+| Ideology | Communal agrarianism |
+| Government | Federation of village assemblies |
+| Environment | Fertile river valleys |
+| Economy | Farming, brewing, craftsmanship |
+| Language | Hearthspeech |
+| Capital | Greenburrow |
+
+The Hearthfolk preserve ancestral craftsmanship through agricultural tools, household traditions and seasonal celebrations. Local institutions emphasize food security and mutual assistance.
+
+Names: Tobin Barleyfoot, Mira Copperkettle, Eldon Greenhill, Pippa Stonebrook.
+
+### Aelari | Silverwood Concord
+
+**Origin:** Human settlers and Elven communities establish a shared sanctuary following the collapse of a neighboring kingdom.
+
+| Attribute | Definition |
+| --- | --- |
+| Race | Aelari |
+| Culture | Silverborn |
+| Religion | The Cycle of Stars |
+| Ideology | Ecological stewardship |
+| Government | Constitutional monarchy |
+| Environment | Temperate woodlands |
+| Economy | Agriculture, medicine, scholarship |
+| Language | Aelarin |
+| Capital | Lunastra |
+
+The Silverborn maintain institutions intended to balance the immediate needs of shorter-lived generations with the long-term preservation of settlements and forests.
+
+Names: Aelwyn, Serathiel, Caelora, Edrien Moonbrook, Lyra Silvervale.
+
+### Kharvok | Ember Confederacy
+
+**Origin:** A volcanic catastrophe displaces neighboring populations, which establish shared settlements around geothermal resources. This is the same Kharvok concept introduced in section 2, with additional ideological framing.
+
+| Attribute | Definition |
+| --- | --- |
+| Race | Kharvok |
+| Culture | Emberkin |
+| Religion | The Eternal Forge |
+| Ideology | Guild collectivism |
+| Government | Confederation of forge-clans |
+| Environment | Volcanic mountains |
+| Economy | Mining, metalworking, engineering |
+| Language | Khardruk |
+| Capital | Vargath Hold |
+
+The Emberkin commemorate survival through communal craftsmanship, ancestral tools and obligations between forge-clans.
+
+Names: Durgan Emberhand, Kharza Ironblood, Tharvok Ashmantle, Morgra Stonefang.
+
+## 14. Civilization configuration space
+
+A generative authoring exercise can independently vary ancestry, cultural influences, ideology, religion, environment and defining historical circumstances.
+
+| Parameter | Representative choices |
+| --- | --- |
+| Ancestry | Human, Orc, Elf, Dwarf; permitted mixed lineages |
+| Cultural influence | Mixed ancestral traditions, Human kingdoms, Orcish clans, Elven traditions, Dwarven guilds, cosmopolitan, nomadic, maritime, scholarly, frontier |
+| Ideology | Collectivism, individualism, militarism, pacifism, traditionalism, progressivism, mercantilism, ecological stewardship, egalitarianism, imperialism |
+| Religion | Ancestor worship, nature worship, spirit worship, divine pantheon, monotheism, elemental worship, mysticism, secular philosophy, syncretic faith |
+| Geography | Rainforest, volcanic mountains, grasslands, caverns, archipelago, tundra, desert, temperate forest, river valley, swampland |
+| Historical circumstance | Forced migration, famine, schism, disaster, economic collapse, revolution, rebellion, golden age, technological discovery, founding treaty, prolonged war |
+
+For each configuration, the LLM can propose civilization name, appearance within inheritance constraints, culture, religion, ideology, government, economy, language, naming conventions, traditions, historical origins and candidate gameplay mechanics. In a runtime integration, historical origins must reference confirmed events rather than invent them; proposed mechanics require designer approval and host implementation.
+
+### Same ancestry, different civilizations
+
+| Civilization | Population | Environment | Religion | Ideology | Government |
+| --- | --- | --- | --- | --- | --- |
+| Zandrak | Troll | Rainforest | Spirit worship | Sacred territorialism | Spirit-kings |
+| Vorthari | Troll | Frozen tundra | Ancestor worship | Collectivism | Tribal federation |
+| Quel'Zari | Troll | Coastal islands | Astral mysticism | Mercantilism | Merchant republic |
+
+### Multigenerational ancestry
+
+```mermaid
+flowchart TD
+ O[Orc] --> T[Troll lineage]
+ E[Elf] --> T
+ H[Human] --> L[Halfling lineage]
+ D[Dwarf] --> L
+ T --> N[Potential four-lineage population]
+ L --> N
+ N --> C[New collective identity shaped by history and environment]
+```
+
+Further ancestry combinations depend on designer-controlled inheritance and compatibility rules. New population names and descriptions can be generated without imposing a fixed culture or religion.
+
+### Illustrative combinatorial potential
+
+Four foundational populations plus six unordered pairings yield ten illustrative ancestry categories. With 12 cultural configurations, 10 ideologies, 10 religious configurations, 8 environments and 10 historical circumstances, the Cartesian product is 960,000 parameter combinations. These counts are illustrative inputs, not an inventory of valid or implemented AMP configurations. Compatibility constraints reduce the valid space; additional generations and historical variation may expand it.
+
+## 15. Recursive generative worldbuilding
+
+| System | Intended responsibility |
+| --- | --- |
+| GAIA | Ancestry, populations, geography, cultures, religions and institutions |
+| MOIRAI | Individual affiliations, beliefs, relationships and collective participation |
+| AION | Generational history, migrations, events and cultural development |
+| MYNDSET | Individual values, motivations, acceptance and resistance |
+| POE | Potential consequences of assimilation, migration, reform and divergence |
+| LLM | Names, descriptions, doctrines, traditions, linguistic conventions and candidate entity definitions |
+| GAIMS | Designer configuration, generation constraints, observation and validation workflows |
+
+Every confirmed new civilization can become contextual input for subsequent cultural exchange, intermarriage, religious reform, political conflict and institutional formation. The intended result is a world whose content can evolve with its history rather than requiring every future collective identity to be pre-authored.
+
+
+---
+
+**evermoot | Rooted in Reality.**
+
+
+<a id="source-13"></a>
+
+### Source 13: world-databases/README.md
+
+[Original source](https://github.com/EvermootLLC/amp-preview/blob/554a02c2e56e76c3c67ef353d2b63eb4141f95c2/world-databases/README.md) · Blob SHA: `5e9d526dfbb68a9fac19157c423aa62eb77a6147`
+
+# World Databases
+
+These six workbooks show how designers can give AMP the facts, relationships, and rules behind a character’s decision.
+
+| Workbook | What it demonstrates for AMP |
+| --- | --- |
+| [Dungeons & Dragons](Dungeons%20%26%20Dragons/AMP-DnD-Ontology.xlsx) | Mara recognizes a signet as a ferry departs. Follow what she knows through ARK, how loyalty and discretion shape her choice in MYNDSET, and what telling the watch could set in motion in POE. |
+| [Westeros](Game%20of%20Thrones/AMP-Westeros-Ontology.xlsx) | Dated records distinguish where a site lies from who controls it. Routes, trade obligations, and reports give AMP the context to evaluate a shipment. |
+| [Middle-earth](Lord%20of%20the%20Rings/AMP-Middle-earth-Ontology.xlsx) | A host recognizes the seal on a traveler’s letter after dusk. Hospitality and concern for the household shape whether the host offers shelter, seeks a guarantor, or turns the traveler away. |
+| [Earth](Earth/AMP-Earth-Ontology.xlsx) | A researcher has checked a country’s regional classification, but the editor has yet to receive it. AMP can track who knows the result as the editor decides whether to publish or wait. |
+| [Roman Empire, AD 69](Roman%20Empire/AMP-Roman-Empire-AD69.xlsx) | A market-stall petition reaches the wrong office in Cologne. A clerk can consult a dated register to determine which authority can hear it. |
+| [Star Wars](Star%20Wars/AMP-Star-Wars.xlsx) | When an empire forms, the host defines where its offices have authority. Residents learn of the new government at different times through announcements and local reports. |
+
+
+---
+
+## V. Evidence
+
+<a id="source-14"></a>
+
+### Source 14: docs/capabilities.md
+
+[Original source](https://github.com/EvermootLLC/amp-preview/blob/554a02c2e56e76c3c67ef353d2b63eb4141f95c2/docs/capabilities.md) · Blob SHA: `9910acdc755cb1b454aaec3ed0a7500d11c316e9`
+
+# AMP | Capability status matrix
+
+This matrix reports public evidence and selected historical upstream CI results. It does not assert complete private implementation status or production readiness.
+
+| Capability | Evidence | Verification boundary |
+| --- | --- | --- |
+| Typed identity signals | Technical audit; MYNDSET CI | Historical suite pass; no empirical trait validation |
+| Conditional policy projection | MYNDSET policy tests | Historical suite pass; expected weights, not logged outputs |
+| Bounded learning and duplicate rejection | Bridge fixture | Historical bridge CI pass; one synthetic observation |
+| Observer-specific beliefs | Bridge fixture | Historical bridge CI pass; limited observer case |
+| Goal-directed planning | Gate request; POE CI job | Public input fixture; specific gate output not retrieved |
+| Warning recommendation and replay | Bridge fixture | Historical bridge CI pass; raw trace unavailable |
+| Host receipt recovery | Bridge fixture | Historical bridge CI pass; single pending intent |
+| Campaign checkpoint cost | CI benchmark log | One recorded test run; not decision latency |
+| Autonomous recommendation execution | Design Guide | Not established by bridge fixture |
+| End-to-end identity-driven decision differentiation | Benchmark specification | Not executed in this publication |
+| Reciprocal and multi-party interactions | Mechanics preview and Design Guide | Proposed scope; no public execution evidence established |
+| Emergent economies and institutions | Design Guide and Observatory references | No sustained runtime benchmark established |
+| GAIMS development infrastructure | GAIMS overview | Intended scope; production integration unverified |
+| Forecast calibration and inference economics | Design Guide | No measured results established |
+
+See [historical evidence](../evidence/) and [technical audit](technical-audit.md). Historical CI was retrieved from upstream records, not independently reproduced. Absence of evidence here does not establish absence from the private implementation.
+
+
+<a id="source-15"></a>
+
+### Source 15: docs/technical-audit.md
+
+[Original source](https://github.com/EvermootLLC/amp-preview/blob/554a02c2e56e76c3c67ef353d2b63eb4141f95c2/docs/technical-audit.md) · Blob SHA: `23f719d802e43614992ee0e7d46fe12d348a9383`
+
+# Technical audit | Learning from a gameplay choice
+
+A courier sees a report that a bridge is unsafe and warns a caravan. Follow the confirmed choice into a MYNDSET profile update. The Rust scene and TypeScript test are integration fixtures. The weighting excerpt comes from the learning engine. All excerpts are verbatim from `49510866aeff4b2ec2020366b0af77a9b2b25b2e`.
+
+## MYNDSET | From observation to inference
+
+- **Host evidence.** The recovered journal supplies the event ID, actor ID and confirmed action.
+- **Fixture inputs.** The test sets the decision maker to human, seeds openness at 50, and supplies the courier role, alternatives, relevance, freedom, informativeness and action-to-signal rule.
+- **MYNDSET inference.** Applying the rule to this observation yields a +1 change in openness. The resulting profile records 51.
+
+```typescript
+const receipt=JSON.parse(readFileSync(process.argv[2],"utf8"));
+const registry=createSignalRegistry();
+const profile=(kind:"human"|"agent")=>({
+  schema_version:"0.3.0" as const,profile_id:"00000000-0000-4000-8000-000000000011",
+  subject_id:receipt.actor_id,subject_type:kind,revision:1,
+  signals:[{key:"personality.big_five.openness",value:50,explanation:"Synthetic self report",confidence:null,basis:"self_report" as const,
+    method:null,updated_at:"2026-10-22T00:00:00Z"}]
+});
+
+const grant={authorized:true,approved:false,scope:"identity" as const};
+const identity=setLearningPolicy(createIdentity(profile("human"),"human",registry),{enabled:true,mode:"automatic",scope:"identity"},{...grant,approved:true});
+const observation:LearningInput={...receipt,source:"gameplay",roleplay:true,decision_maker:"human",role:{id:"courier",portrayal:"character",objectives:["deliver warning"],constraints:["follow route"],relevance:0.5,freedom:1},informativeness:1,
+ context:{schema_version:"0.1.0",context_id:"bridge",scenario_id:"caravan",decision_point_id:"warn",actor_id:receipt.actor_id,captured_at:"2026-10-22T00:00:00Z",available_actions:[{action_id:"warn",description:"Warn the caravan"},{action_id:"continue",description:"Continue"}],observations:[]}};
+const rules=[{id:"fixture",version:"1",action:"warn",target_signal:"personality.big_five.openness",update:{kind:"delta" as const,delta:2},explanation:"Authored test coefficient"}];
+```
+
+[myndset/tests/bridge-scene.ts · lines 6–19](https://github.com/KrispyJones/evermoot-ecosystem/blob/49510866aeff4b2ec2020366b0af77a9b2b25b2e/myndset/tests/bridge-scene.ts#L6-L19)
+
+The engine matches rules to the chosen action and context, then bounds a numeric update using the registered scale. An unknown starting value skips this delta update.
+
+```typescript
+  const matched=rules.filter(rule=>rule.action===input.chosen_action
+    && (rule.source===undefined || rule.source===input.source)
+    && (rule.roleplay===undefined || rule.roleplay===input.roleplay)
+```
+
+[myndset/src/learning/engine.ts · lines 90–92](https://github.com/KrispyJones/evermoot-ecosystem/blob/49510866aeff4b2ec2020366b0af77a9b2b25b2e/myndset/src/learning/engine.ts#L90-L92)
+
+```typescript
+    const current=identity.profile.signals.find(s=>s.key===rule.target_signal);
+    // Confidence is retained, not estimated. This damping is an authored engineering heuristic.
+    const weight=r.relevance*r.freedom*input.informativeness*(1-0.75*(current?.confidence ?? 0));
+    let value: IdentitySignal["value"];
+    if (rule.update.kind==="delta") {
+      const scale=def.scale;
+      if (!scale || !Number.isFinite(scale.minimum) || !Number.isFinite(scale.maximum) || scale.maximum<=scale.minimum
+          || !Number.isFinite(rule.update.delta)) throw new Error("Delta requires a bounded registered numeric scale");
+      // Unknown is not zero. Initial estimates require a separately authorized baseline.
+      if (typeof current?.value!=="number") continue;
+      const cap=(scale.maximum-scale.minimum)*0.02;
+      const delta=Math.max(-cap,Math.min(cap,rule.update.delta))*weight;
+      value=Math.max(scale.minimum,Math.min(scale.maximum,current.value+delta));
+```
+
+[myndset/src/learning/engine.ts · lines 102–114](https://github.com/KrispyJones/evermoot-ecosystem/blob/49510866aeff4b2ec2020366b0af77a9b2b25b2e/myndset/src/learning/engine.ts#L102-L114)
+
+Here, +2 is an authored test coefficient. Role relevance of 0.5, full choice freedom, full informativeness and null prior confidence yield a +1 change. The fixture checks both the resulting value and duplicate rejection after serialization. This illustrates the inference mechanism. Empirical support for mapping a warning to openness requires separate evidence.
+
+```typescript
+const factory={newId:()=>crypto.randomUUID(),now:()=>"2026-10-23T00:00:00Z"};
+const apply=(i:typeof identity)=>applyLearning(i,proposeLearning(i,observation,rules,registry),grant,registry,factory).identity;
+const updated=apply(identity); assert.equal(updated.profile.signals[0].value,51);
+assert.throws(()=>apply(JSON.parse(JSON.stringify(updated))),/already consumed/);
+```
+
+[myndset/tests/bridge-scene.ts · lines 20–23](https://github.com/KrispyJones/evermoot-ecosystem/blob/49510866aeff4b2ec2020366b0af77a9b2b25b2e/myndset/tests/bridge-scene.ts#L20-L23)
+
+## ARK | Who saw the report?
+
+The inspection records a reported belief for the witness. The recovery assertions check the two observers independently.
+
+```rust
+ let event=EngineEvent{world_id:world,generation:0,event_id:Uuid::from_u128(4),engine_revision:1,event_type:"bridge.inspected".into(),event_schema_version:1,sim_time_us:10,actor_id:Some(witness),causation_id:None,payload:json!({"belief_observations":[Belief{knowledge_id:Uuid::from_u128(5),agent_id:witness,subject_id:world,predicate:"unsafe".into(),object:json!(true),epistemic_status:EpistemicStatus::Reported,confidence:1.,learned_at_us:10,source_event_id:None}]})};
+ fs::write(dir.join("event"),serde_json::to_vec(&event).unwrap()).unwrap(); ark.apply_confirmed_event(event).unwrap();
+```
+
+[integrations/bridge-scene/src/main.rs · lines 30–31](https://github.com/KrispyJones/evermoot-ecosystem/blob/49510866aeff4b2ec2020366b0af77a9b2b25b2e/integrations/bridge-scene/src/main.rs#L30-L31)
+
+```rust
+ let mut restored=new_world(); restored.apply_confirmed_event(serde_json::from_slice(&fs::read(dir.join("event")).unwrap()).unwrap()).unwrap();
+ assert_eq!(restored.moirai_context_for(witness,&Default::default()).unwrap().beliefs.len(),1);
+ assert!(restored.moirai_context_for(other,&Default::default()).unwrap().beliefs.is_empty());
+```
+
+[integrations/bridge-scene/src/main.rs · lines 45–47](https://github.com/KrispyJones/evermoot-ecosystem/blob/49510866aeff4b2ec2020366b0af77a9b2b25b2e/integrations/bridge-scene/src/main.rs#L45-L47)
+
+## POE | What action did the request support?
+
+The scene binds the witness view to the [public request fixture](../integrations/bridge-scene/request.json), obtains a warning recommendation and saves the trace. Recovery checks replay equality.
+
+```rust
+ let mut q:Value=serde_json::from_str(include_str!("../request.json")).unwrap();
+ let view=ark.moirai_context_for(witness,&Default::default()).unwrap();
+ q["context"]["facts"]["unsafe"]=view.beliefs[0].object.clone();
+ q["context"]["scope"]=json!({"world_id":world,"generation":0,"revision":ark.revision,"sim_time_us":10,"observer_id":witness,"snapshot_id":"bridge:witness:1"});
+ q["identity"]["projection"]["world_id"]=json!(world); q["identity"]["projection"]["subject_id"]=json!(witness);
+ let req:ReasoningRequest=serde_json::from_value(q).unwrap();
+ let trace=reason(&req).unwrap(); assert_eq!(trace.recommended_action_id.as_deref(),Some("warn"));
+ fs::write(dir.join("trace"),serde_json::to_vec(&trace).unwrap()).unwrap();
+```
+
+[integrations/bridge-scene/src/main.rs · lines 32–39](https://github.com/KrispyJones/evermoot-ecosystem/blob/49510866aeff4b2ec2020366b0af77a9b2b25b2e/integrations/bridge-scene/src/main.rs#L32-L39)
+
+```rust
+ let saved:DecisionTrace=serde_json::from_slice(&fs::read(dir.join("trace")).unwrap()).unwrap();
+ assert_eq!(serde_json::to_value(replay(&saved).unwrap()).unwrap(),serde_json::to_value(saved).unwrap());
+```
+
+[integrations/bridge-scene/src/main.rs · lines 48–49](https://github.com/KrispyJones/evermoot-ecosystem/blob/49510866aeff4b2ec2020366b0af77a9b2b25b2e/integrations/bridge-scene/src/main.rs#L48-L49)
+
+## MYNDGAMES | Which action actually happened?
+
+POE recommends `warn` using a request with a preset warning weight. The fixture independently submits `warn` as the host intent. The recommendation and confirmed choice agree in this scene. A subsequent decision using the updated profile is outside this test.
+
+```rust
+ gateway.submit(ActionIntent{intent_id:"bridge-choice".into(),session_id:"caravan".into(),actor:EntityRef{system:"ark".into(),kind:"agent".into(),id:witness.to_string()},action_id:"warn".into(),expected_revision:1,parameters:json!({})}).unwrap();
+```
+
+[integrations/bridge-scene/src/main.rs · line 42](https://github.com/KrispyJones/evermoot-ecosystem/blob/49510866aeff4b2ec2020366b0af77a9b2b25b2e/integrations/bridge-scene/src/main.rs#L42)
+
+The fixture host persists its receipt and simulates a lost reply. Recovery reconciles the intent, reads the journal and emits the event ID, chosen action and actor ID consumed by the TypeScript fixture.
+
+```rust
+ fn execute(&mut self,i:&ActionIntent,r:u64)->Result<ConfirmedOutcome,HostFailure>{
+    let result=ConfirmedOutcome{intent_id:i.intent_id.clone(),action_id:i.action_id.clone(),event_id:Uuid::from_u128(40).to_string(),engine_revision:r+1,changes:json!({"warned":true}),confirmed_by:"host".into()};
+    // Fixture receipt also serves as the committed effect. A second execution fails the test.
+    use std::io::Write;
+    let mut f=fs::OpenOptions::new().write(true).create_new(true).open(&self.0).unwrap();
+    f.write_all(&serde_json::to_vec(&result).unwrap()).unwrap(); f.sync_all().unwrap();
+    Err(HostFailure::Uncertain("reply lost".into()))
+ }
+ fn lookup(&mut self,_:&ActionIntent)->Result<HostReceipt,String>{
+    Ok(HostReceipt::Committed(serde_json::from_slice(&fs::read(&self.0).unwrap()).unwrap()))
+ }
+```
+
+[integrations/bridge-scene/src/main.rs · lines 13–23](https://github.com/KrispyJones/evermoot-ecosystem/blob/49510866aeff4b2ec2020366b0af77a9b2b25b2e/integrations/bridge-scene/src/main.rs#L13-L23)
+
+```rust
+ let mut recovered=open(); recovered.reconcile("bridge-choice").unwrap(); assert_eq!(recovered.journal().len(),1);
+ let row=&recovered.journal()[0];
+ let warning=EngineEvent{world_id:world,generation:0,event_id:Uuid::parse_str(&row.event_id).unwrap(),engine_revision:row.world_revision,event_type:"caravan.warned".into(),event_schema_version:1,sim_time_us:11,actor_id:Some(witness),causation_id:None,payload:json!({"objective_fact_changes":[{"subject_id":world,"predicate":"warned","value":row.changes["warned"]}]})};
+ restored.apply_confirmed_event(warning.clone()).unwrap(); restored.apply_confirmed_event(warning).unwrap();
+ assert_eq!(restored.revision,2); assert_eq!(restored.export_world_context_v01().facts.len(),1);
+ println!("{}",json!({"observation_id":row.event_id,"chosen_action":row.action_id,"actor_id":row.actor_id}));
+```
+
+[integrations/bridge-scene/src/main.rs · lines 50–55](https://github.com/KrispyJones/evermoot-ecosystem/blob/49510866aeff4b2ec2020366b0af77a9b2b25b2e/integrations/bridge-scene/src/main.rs#L50-L55)
+
+## Verification scope
+
+Source inspection verifies the excerpts and expected assertions. This audit did not execute the private workflow. With upstream access, rerun the [pinned cross-language workflow](https://github.com/KrispyJones/evermoot-ecosystem/blob/49510866aeff4b2ec2020366b0af77a9b2b25b2e/.github/workflows/bridge-scene.yml) to check execution. Recovery exercises one pending intent and one stored receipt. The fixture host reads that receipt regardless of the requested intent ID. Matching receipts across multiple pending intents requires a separate test. The single-choice fixture covers one role and one authored rule. It supplies no population-level calibration or multi-writer concurrency evidence.
+
+
+<a id="source-16"></a>
+
+### Source 16: docs/evidence.md
+
+[Original source](https://github.com/EvermootLLC/amp-preview/blob/554a02c2e56e76c3c67ef353d2b63eb4141f95c2/docs/evidence.md) · Blob SHA: `6a2557a635b1900610fbcfc02406d51565fd6650`
+
+# Evidence and provenance
+
+Based on ecosystem revision `49510866aeff4b2ec2020366b0af77a9b2b25b2e`. The two JSON files retain their upstream paths and contents. The system guides are condensed editorial summaries. Source links below require upstream access.
+
+| Material | What a reviewer can check |
+| --- | --- |
+| [Bridge request](../integrations/bridge-scene/request.json) | Scope, identity projection, rules, objectives and search budget in one actual input |
+| [Gate request](../poe/fixtures/goal-directed.v0.1.0.json) | Preconditions and effects of a three-step plan, with the same request structure |
+| [Upstream scene recovery guide](https://github.com/KrispyJones/evermoot-ecosystem/blob/49510866aeff4b2ec2020366b0af77a9b2b25b2e/docs/SCENE-RECOVERY.md) | Persistence responsibilities across the four modules |
+| [Upstream bridge workflow](https://github.com/KrispyJones/evermoot-ecosystem/blob/49510866aeff4b2ec2020366b0af77a9b2b25b2e/.github/workflows/bridge-scene.yml) | How the Rust scene feeds a recovered observation into the TypeScript learning check |
+| [Upstream POE capability map](https://github.com/KrispyJones/evermoot-ecosystem/blob/49510866aeff4b2ec2020366b0af77a9b2b25b2e/poe/docs/GOAL-DIRECTED-INTELLIGENCE-V0.1.md) | Search bounds, generator restrictions, replay and evaluation |
+| [Upstream identity contract](https://github.com/KrispyJones/evermoot-ecosystem/blob/49510866aeff4b2ec2020366b0af77a9b2b25b2e/myndset/docs/identity-contract-v0.3.md) | Typed signals, evidence basis and confidence |
+
+Excerpt from [the upstream bridge test](https://github.com/KrispyJones/evermoot-ecosystem/blob/49510866aeff4b2ec2020366b0af77a9b2b25b2e/myndset/tests/bridge-scene.ts):
+
+```ts
+const updated=apply(identity); assert.equal(updated.profile.signals[0].value,51);
+assert.throws(()=>apply(JSON.parse(JSON.stringify(updated))),/already consumed/);
+```
+
+The first assertion checks the bounded identity update. The second checks duplicate delivery after a JSON round trip. This excerpt depends on the upstream test setup.
+
+To inspect the bridge input locally, run `python3 -m json.tool integrations/bridge-scene/request.json` from the preview root. This checks JSON syntax only. Runtime behavior, performance and test pass status must be evaluated against a build of the pinned ecosystem revision.
+
+## Historical CI update
+
+Subsequent review retrieved successful upstream workflow records and selected checkpoint measurements associated with the pinned revision. See [historical CI records](../evidence/) and [capability status](capabilities.md). The raw bridge trace was not retrieved and the workflow was not independently rerun for this publication.
+
+
+<a id="source-17"></a>
+
+### Source 17: evidence/README.md
+
+[Original source](https://github.com/EvermootLLC/amp-preview/blob/554a02c2e56e76c3c67ef353d2b63eb4141f95c2/evidence/README.md) · Blob SHA: `4f4d4191e2b170caebd7b21d14087fe835f3a85a`
+
+# AMP | Technical Evidence and Validation
+
+This index separates historical CI execution evidence, source excerpts, input fixtures and proposed benchmarks. No full proprietary runtime, raw private logs or personal behavioral data are distributed here.
+
+- [Capability status matrix](../docs/capabilities.md)
+- [Bridge recovery and checkpoint CI record](execution-traces/bridge-scene/ci-record.md)
+- [MYNDSET policy projection CI record and differentiation benchmark](benchmarks/behavioral-differentiation.md)
+- [Machine-readable historical results](historical-ci-results.json)
+- [Execution trace capture contract](execution-traces/capture-contract.md)
+- [Existing technical audit](../docs/technical-audit.md)
+- [Evidence and provenance](../docs/evidence.md)
+
+Historical CI results were retrieved from upstream workflow records and job logs associated with the pinned revision. They were not independently rerun for this publication. Full raw bridge trace and observation files were not available in the retrieved logs. A passing fixture is not a production readiness claim.
+
