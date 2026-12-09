@@ -1,7 +1,7 @@
 ---
 document_title: "Evermoot | Investor Review Brief"
 publisher: "Evermoot"
-version: "1.0"
+version: "1.1"
 document_type: "investor_due_diligence_source_index"
 intended_audience: [investors, human_technical_reviewers, LLM_assisted_reviewers]
 disclosure_scope: "public_materials_and_selective_technical_preview"
@@ -23,6 +23,32 @@ This brief is intended to be uploaded into an investor's preferred AI assistant 
 | Colonai mock prototype | https://colonai.gaims.ai | Proposed first-party product direction and illustrative gameplay |
 | AMP Observatory | https://evermootllc.github.io/investor-deck/colonai-hud/ | Interactive demonstrations of simulation context, character behavior and potential consequences |
 | AMP technical preview | https://github.com/EvermootLLC/amp-preview | Public architectural documentation, selected technical examples, contracts, fixtures and evidence references |
+
+## Direct technical references
+
+| Resource | Review focus |
+| --- | --- |
+| [AMP Design Guide v0.3](https://github.com/EvermootLLC/amp-preview/blob/main/AMP-Design-Guide-v0.3-Preview.md) | Proposed architecture and operational design |
+| [ARK](https://github.com/EvermootLLC/amp-preview/tree/main/ark) | Context and observer-specific knowledge |
+| [MYNDSET](https://github.com/EvermootLLC/amp-preview/tree/main/myndset) | Behavioral identity and learning |
+| [POE](https://github.com/EvermootLLC/amp-preview/tree/main/poe) | Causal reasoning and planning |
+| [Mechanics Dictionary preview](https://github.com/EvermootLLC/amp-preview/tree/main/mechanics) | Selected proposed interaction vocabulary |
+| [GAIMS](https://github.com/EvermootLLC/amp-preview/tree/main/gaims) | Intended development infrastructure |
+| [MYNDGAMES](https://github.com/EvermootLLC/amp-preview/tree/main/myndgames) | Host integration |
+| [Technical audit](https://github.com/EvermootLLC/amp-preview/blob/main/docs/technical-audit.md) | Selected source excerpts and assertions |
+| [Evidence and provenance](https://github.com/EvermootLLC/amp-preview/blob/main/docs/evidence.md) | Verification boundaries |
+| [Bridge request](https://github.com/EvermootLLC/amp-preview/blob/main/integrations/bridge-scene/request.json) | Integration input fixture |
+| [Goal-directed request](https://github.com/EvermootLLC/amp-preview/blob/main/poe/fixtures/goal-directed.v0.1.0.json) | Planning input fixture |
+
+## Suggested review paths
+
+| Path | Approximate reading time | Materials |
+| --- | --- | --- |
+| Executive | 5 minutes | Founder, pitch deck, Observatory |
+| Architectural | 20 minutes | Core technology overviews, Design Guide, mechanics and GAIMS |
+| Technical due diligence | 60+ minutes | Audit, evidence guide, contracts, fixtures and available upstream verification |
+
+Times are suggested reading budgets, not measured durations.
 
 ## Suggested review workflow
 

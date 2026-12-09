@@ -6,15 +6,31 @@
 
 **The Evermoot Intelligence Ecosystem | Technical Preview**
 
-AMP unifies three complementary systems for intelligent, adaptive games and interactive applications: **ARK provides context, MYNDSET provides character, and POE provides causality.**
+AMP is Evermoot's agentic AI architecture for interactive simulation experiences. It combines structured contextual intelligence, individualized behavioral identity and predictive causal reasoning to support meaningful interactions within persistent simulated realities.
 
-[Technical audit: how MYNDSET learns from gameplay](docs/technical-audit.md) · TypeScript learning logic, Rust integration excerpts, and a public decision contract.
+**ARK provides context, MYNDSET provides character, and POE provides causality.**
+
+## Explore Evermoot
+
+- [Founder | Kris Jones](https://evermoot.com/kris-jones)
+- [Investor pitch deck](https://evermootllc.github.io/investor-deck/)
+- [Colonai mock prototype](https://colonai.gaims.ai/)
+- [AMP Observatory](https://evermootllc.github.io/investor-deck/colonai-hud/)
 
 ## Try the AMP Observatory
 
 **[Open the live Observatory HUD](https://evermootllc.github.io/investor-deck/colonai-hud/)** to explore Everhome, a simulated colony. Select a settler, change a MYNDSET trait or coin balance, and compare their Tool budget vote, the council tally, and the outcomes POE predicts. Open a council dispute to see how support breaks down by race, culture, and faith.
 
-[View the Evermoot investor pitch deck](https://evermootllc.github.io/investor-deck/) · [Play the Colonai mock prototype](https://colonai.gaims.ai/)
+## Investor and technical review
+
+| Document | Purpose |
+| --- | --- |
+| [Investor Review Brief](Evermoot-Investor-Review-Brief.md) | Standalone starting point for independent human and LLM-assisted due diligence |
+| [AMP Design Guide v0.3 Preview](AMP-Design-Guide-v0.3-Preview.md) | Selective architectural design and proposed operational mechanisms |
+| [Technical audit](docs/technical-audit.md) | Selected TypeScript and Rust excerpts and expected integration assertions |
+| [Evidence and provenance](docs/evidence.md) | Pinned upstream revision, public fixtures and verification limits |
+
+This repository is a selective technical preview. It does not distribute the full proprietary implementation or establish production readiness. Distinguish design proposals, authored examples, input fixtures, source excerpts and independently reproduced results.
 
 ## Core technologies
 
@@ -51,6 +67,12 @@ POE explores hypothetical causal outcomes and branching narratives informed by A
 
 [Explore POE →](poe/)
 
+## Interaction and development infrastructure
+
+- [Mechanics Dictionary](mechanics/): proposed semantic interaction vocabulary and representative protocols.
+- [GAIMS](gaims/): intended development, authoring and orchestration infrastructure.
+- [MYNDGAMES](myndgames/): documented host integration and receipt reconciliation.
+
 ## How AMP works
 
 The host supplies confirmed events, rules, and the facts an actor can observe. ARK organizes this context; MYNDSET supplies the actor’s preferences; POE explores possible consequences. The host validates a proposed action and records what actually happened.
@@ -61,9 +83,23 @@ In the [bridge request](integrations/bridge-scene/request.json), a courier knows
 
 The [gate request](poe/fixtures/goal-directed.v0.1.0.json) shows how a designer can specify operations and a goal without writing the entire plan. With no stock on hand and two units required to build, the planner can compose two gathering actions followed by construction. The fixture contains the inputs; running the private engine produces the decision trace.
 
-## Supporting infrastructure
+```mermaid
+flowchart LR
+ C[ARK context] --> D[Decision evaluation]
+ I[MYNDSET character] --> D
+ P[POE causal reasoning] --> D
+ M[Enabled mechanics] --> D
+ D --> H[Host validation and execution]
+ H --> E[Confirmed events]
+ E --> C
+ E --> I
+```
 
-[MYNDGAMES](myndgames/) connects AMP to the host and reconciles action receipts. The [evidence guide](docs/evidence.md) identifies the source revision, the included fixtures, and the checks that require an upstream build.
+The diagram illustrates the intended feedback loop; the public bridge fixture covers selected portions.
+
+## Technical evidence
+
+The [technical audit](docs/technical-audit.md) documents selected upstream implementation excerpts and expected assertions for observer isolation, bounded learning, recommendation replay and receipt recovery. The [evidence guide](docs/evidence.md) identifies the pinned revision and checks requiring an upstream build. The two public JSON requests are inputs, not recorded execution traces. No production performance or behavioral benchmark is asserted here.
 
 ## Scenarios
 
