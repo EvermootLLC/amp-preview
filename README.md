@@ -128,7 +128,9 @@ As Eda boards a ferry, Mara spots Ilen’s signet. Mara owes Ilen a debt. The bo
 
 **What happens in the example?** The game host confirms that Mara reaches Sen. Sen asks Eda privately, and Eda chooses to share the location. Sen takes a healer’s kit and sets out for the tollhouse. The recorded events end at departure, so Ilen’s treatment is still an open outcome.
 
-### Lord of the Kings
+### Lord of the Kings | Kings War
+
+[Read the full Burning Forest conceptual walkthrough](scenarios/lord-of-the-kings/burning-forest.md).
 
 Three factions inhabit a shared world: Humans, Elves, and Orcs. Humans and Orcs are at war, while the Elves remain neutral. A Human leader seeks Elven support. Knowing that the Elves regard a nearby forest as sacred, the leader considers destroying it and falsely attributing responsibility to the Orcs.
 
