@@ -10,6 +10,21 @@ AMP is Evermoot's agentic AI architecture for interactive simulation experiences
 
 **ARK provides context, MYNDSET provides character, and POE provides causality.**
 
+## Generative AI within AMP
+
+AMP provides structured intelligence through which large language models (LLMs) can participate in persistent, consequential simulated realities. ARK supplies authorized context, MYNDSET supplies behavioral identity, and POE evaluates possible consequences. LLMs can interpret natural language, propose supported actions, assist semantic reasoning and generate character-consistent dialogue or narrative. Generated text is not authoritative world state.
+
+The [Design Guide](AMP-Design-Guide-v0.3-Preview.md) proposes four reasoning routes:
+
+| Level | Route | Intended use |
+| --- | --- | --- |
+| 1 | Traditional AI | Routine rules and established behavior |
+| 2 | Probabilistic judgment | Lightweight contextual choices; proposed Jev integration |
+| 3 | AMP reasoning | Structured decision evaluation and causal planning |
+| 4 | LLM generation | Complex semantic interpretation, candidate generation and creative expression |
+
+These are selectable routes, not mandatory stages. Model independence and selective inference are design objectives; cost, latency and quality advantages require measurement. The host validates executable proposals and confirms actual effects. See [MYNDGAMES](myndgames/) for documented integration scope and [GAIMS](gaims/) for intended orchestration.
+
 ## Explore Evermoot
 
 - [Founder | Kris Jones](https://evermoot.com/kris-jones)

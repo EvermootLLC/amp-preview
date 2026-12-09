@@ -42,6 +42,12 @@ This diagram describes the intended feedback loop. The public bridge fixture cov
 
 Consider two participants offered the same opportunity to share scarce food. One may prioritize compassion and loyalty, while another prioritizes household security and savings. Both receive the same available actions and world constraints. Their preferences may differ, but the recipient independently decides whether to accept an offer and the host validates any transfer. This is an illustrative design example.
 
+## LLM-assisted character expression
+
+MYNDSET is intended to condition generative outputs with relevant behavioral identity, motivations, emotional state and context-dependent preferences. An LLM can express a participant's perspective through dialogue, interpret a request or propose an action consistent with the supplied profile. ARK provides situated knowledge and relationships; the profile alone does not grant knowledge or authority.
+
+For example, two synthetic participants can express different responses to the same request while retaining the same available facts and mechanics. Generated dialogue does not prove a trait, establish consent or independently change identity. Durable learning requires authorized, confirmed evidence and applicable policy. The disclosed policy projection tests do not establish LLM character consistency or empirical behavioral validity.
+
 ## Signal acquisition and adaptation
 
 The v0.3 profile records one entry per signal key: typed value, explanation, basis, confidence, method and update time. A Big Five value of zero is a low score; null means unknown. An explanation can describe the reasoning behind an inference, while confidence and evidence remain separate.

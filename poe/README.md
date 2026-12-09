@@ -52,6 +52,12 @@ The gate request specifies maximum depth 3, beam width 16, 100 expansions and 1,
 
 The host remains authoritative. The Design Guide proposes additional cross-system arbitration and reasoning routing; ownership and implementation of those proposals require reconciliation with the private runtime.
 
+## LLM-assisted reasoning and candidate generation
+
+An LLM can assist semantic interpretation of objectives, suggest relevant alternatives and articulate possible consequences in natural language. In the documented optional candidate-generator boundary, first-step choices are restricted to authorized action IDs. The model cannot invent executable rules or bypass preconditions, constraints and host validation.
+
+POE evaluates structured candidates using observer facts, behavioral projections, authored causal rules and search bounds. LLM-generated explanations or hypotheses are not calibrated probabilities, verified causal effects or confirmed history. Routine bounded planning can operate without live model inference; more complex semantic tasks may use an LLM under the proposed reasoning hierarchy. The public fixtures do not establish measured LLM-assisted planning quality or inference cost.
+
 ## Applications
 
 A settlement might compare purchasing grain, negotiating a delivery or waiting. Different goals, available information and behavioral preferences could alter the evaluation. This is an illustrative application, not a recorded POE run.

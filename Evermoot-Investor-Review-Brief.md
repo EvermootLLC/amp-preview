@@ -1,7 +1,7 @@
 ---
 document_title: "Evermoot | Investor Review Brief"
 publisher: "Evermoot"
-version: "1.2"
+version: "1.3"
 document_type: "investor_due_diligence_source_index"
 intended_audience: [investors, human_technical_reviewers, LLM_assisted_reviewers]
 disclosure_scope: "public_materials_and_selective_technical_preview"
@@ -76,6 +76,12 @@ The following is Evermoot's stated design framing, provided to orient the review
 | Colonai | Proposed first-party sandbox colony simulation direction |
 
 A central architectural thesis is that structured context, individualized behavioral identity and causal evaluation can support coherent, consequential and emergent interactions. Evaluate that thesis against the disclosed evidence rather than treating it as an established result.
+
+## Generative AI and computational economics
+
+AMP's design combines structured context, behavioral identity and causal reasoning with optional LLM-assisted semantic interpretation, candidate generation and creative expression. The proposed reasoning hierarchy allows simpler tasks to bypass LLM inference. Model independence, selective inference and provider portability are design objectives rather than measured advantages.
+
+Reviewers should examine which model integrations are actually demonstrated, how observer context and generated proposals are constrained, and whether model substitution preserves behavior. Request comparable measurements of calls, tokens, latency, cost, invalid outputs and quality against traditional AI and LLM-only baselines. Historical CI checkpoint measurements are not LLM inference benchmarks.
 
 ## Independent review framework
 

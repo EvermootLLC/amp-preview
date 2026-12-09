@@ -33,6 +33,12 @@ flowchart TD
  H <--> X[Authoritative application]
 ```
 
+## Model orchestration and inference management
+
+GAIMS is intended to configure model access and reasoning routes, supply authorized context, manage inference budgets and observe structured outputs. The proposed routing hierarchy spans traditional AI, lightweight probabilistic judgment (Jev where integrated), AMP reasoning and LLM generation. Model choice may depend on task complexity, uncertainty, latency and available budget.
+
+Intended observability includes model calls, token consumption, latency, cost, output validation and fallback behavior. Provider portability and local versus remote inference are design objectives, not verified production capabilities. Generated outputs must remain within the host's action and authorization boundaries. No inference savings or GAIMS runtime performance are asserted here.
+
 ## Integration direction and maturity
 
 Unity, Blender and Apple Foundation Models are intended integration directions, not verified production integrations in this preview. The MYNDGAMES documentation separately describes upstream Unity and Unreal scaffolding, Swift inference adapters and a reference LLM transport. This repository does not distribute production engine integrations or a GAIMS runtime.

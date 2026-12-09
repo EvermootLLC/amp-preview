@@ -104,6 +104,28 @@ The following is one authored possible history, not an execution trace.
 
 In this illustrative branch, the council investigates and later receives contradictory evidence. Other branches remain possible; the architecture must not guarantee discovery or intervention.
 
+### LLM-assisted interactions throughout the walkthrough
+
+The following describes intended generative contributions to the illustrative scenario, not recorded model outputs. The structured systems retain responsibility for context, identity, causal evaluation and confirmed effects.
+
+| Stage | LLM contribution | Structured boundary |
+| --- | --- | --- |
+| Strategic deliberation | Interpret objectives and suggest supported diplomatic alternatives | MYNDSET preferences, POE rules and authorized candidates |
+| Diplomatic communication | Express a participant's position in character-specific dialogue | ARK observer knowledge and enabled interaction mechanics |
+| Elven response | Interpret an incoming report and articulate a response | Independent identity and authorized facts; allegation remains a belief |
+| Council deliberation | Generate distinct arguments reflecting individual priorities | Eligibility, quorum and host-confirmed votes |
+| Investigation | Summarize authorized reports and articulate competing explanations | No invented evidence or automatic discovery |
+| Political consequences | Express reactions to confirmed changes | Host-confirmed relationships, commitments and institutional state |
+| Emergent narrative | Describe the evolving geopolitical situation | Distinguish confirmed events from hypothetical branches |
+
+For example, an Elven participant who values tradition and evidentiary caution might say: “The forest is sacred, but an accusation is not proof. I favor an inquiry before we commit our people to war.” Another participant might express a different priority. These are authored examples of intended character expression, not actual LLM responses or selected votes.
+
+### Reasoning routes and validation
+
+Routine simulation rules may use traditional AI; lightweight contextual judgments may use probabilistic evaluation (including proposed Jev integration); structured candidate evaluation may use AMP reasoning; complex interpretation and expressive dialogue may use LLM generation. These routes are optional and may be combined where appropriate.
+
+An LLM receives only authorized context and relevant behavioral conditioning. Its proposed action must map to an enabled mechanic and pass host validation. Its dialogue may be presented as expression, but claims within dialogue do not automatically become facts. POE forecasts remain hypothetical. No live model invocation, inference cost or model-quality result is claimed for this walkthrough.
+
 ## 7. Independent participation and institutional decisions
 
 The Human leader can propose a diplomatic action but cannot select the Elven response. Each eligible Elven participant receives an authorized context projection and evaluates available responses using their own identity and objectives. The host applies the world's council rules, eligibility, quorum and approval threshold. Silence is not consent. A confirmed decision may change formal faction relations only through authorized execution.
@@ -155,7 +177,7 @@ Hold other inputs constant. These comparisons are proposed tests, not observed r
 
 A future runtime demonstration should capture initial world revision, synthetic profiles, observer-specific context, enabled mechanics, candidate evaluations, selected intents, host receipts, confirmed state changes and subsequent decisions. Verify that hidden information does not leak, allegations remain distinct from facts, independent participants can refuse, unauthorized institutional decisions cannot commit, and hypothetical branches do not mutate history.
 
-Use the [execution trace capture contract](../../evidence/execution-traces/capture-contract.md). Report actual measurements and failures if executed; no probabilities, performance results or runtime success are asserted in this walkthrough.
+Use the [execution trace capture contract](../../evidence/execution-traces/capture-contract.md). For LLM-assisted runs, also record model/version, authorized context scope, reasoning route, model calls, tokens, latency, validation failures and cost where available. Report actual measurements and failures if executed; no probabilities, performance results or runtime success are asserted in this walkthrough.
 
 ---
 

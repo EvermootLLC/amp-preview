@@ -91,6 +91,12 @@ What happened, when it happened, and when an agent learned about it are distinct
 5. **Evaluate decisions:** MYNDSET supplies behavioral preferences; POE explores possible actions and consequences.
 6. **Reconcile outcomes:** The host validates actions and confirms actual events, which inform subsequent ARK projections.
 
+## Context provisioning for LLMs
+
+In the intended LLM-assisted path, ARK supplies revision-scoped, observer-specific context: authorized facts, beliefs, relationships, relevant events and available knowledge. A model can interpret this context and generate situated responses without receiving unrestricted world state. Unknown facts remain unknown; reports and beliefs are not automatically objective truth.
+
+Generated claims, memories or descriptions do not become confirmed events. Proposed actions pass through supported mechanics and host validation. Context minimization, authorization and protection against hidden-fact leakage require integration testing; this preview does not establish a production LLM context pipeline.
+
 ## Emergent social behavior
 
 Consider a settlement experiencing a food shortage.
