@@ -286,6 +286,14 @@ These are development objectives, not delivery commitments.
 
 **How is AMP intended to be commercialized?** First-party simulation experiences are the initial product wedge, with third-party licensing and development infrastructure as potential expansion paths.
 
+## Why Now?
+
+Advances in AI reasoning, generation and autonomous agents enable new possibilities for emergent simulation experiences. AMP provides the structured intelligence necessary to integrate these capabilities into persistent, coherent and evolving worlds.
+
+## Customers & Commercialization
+
+Our initial customers are sandbox simulation gamers who purchase first-party products featuring autonomous characters, dynamic worlds and emergent storytelling. We intend to expand through third-party licensing of our proprietary architecture and development infrastructure.
+
 ## Further reading
 
 [Founder | Kris Jones](https://evermoot.com/kris-jones) · [Colonai exploratory prototype](https://colonai.gaims.ai/)
