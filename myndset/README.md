@@ -6,6 +6,8 @@ MYNDSET models and evolves behavioral identity through structured profiles that 
 
 Within AMP, [ARK](../ark/) (Agentic Reality Kit) supplies situated context, knowledge and relationships; MYNDSET supplies behavioral identity; and [POE](../poe/) (Predictive Outcome Engine) evaluates possible outcomes and causal relationships.
 
+*Pre-seed technical preview: the capability status table distinguishes upstream implementation, historical test evidence and development objectives.*
+
 Behavioral identity is separate from personal identifiers and world-specific agent instances. A profile can inform different roles without making their knowledge, relationships or authority interchangeable.
 
 ## Core capabilities
@@ -51,6 +53,8 @@ The public [bridge request](../integrations/bridge-scene/request.json) contains 
 
 The [gate request](../poe/fixtures/goal-directed.v0.1.0.json) uses the same integration structure. The host remains authoritative over execution.
 
+Conditional preferences can be authored directly, proposed through semantic reasoning over profile attributes and context, or refined through experiential learning. Authored policies and projections are the existing operational foundation; semantic inference and reusable attribute-level learning extend that design. No universal trait-to-weight formula is assumed.
+
 ## Behavioral Interpretation
 
 MYNDSET provides a reciprocal interpretation source for events, dialogue, decisions and interactions.
@@ -82,31 +86,36 @@ MYNDSET is designed to enable personalized experiences through authorized behavi
 
 Applications should receive only relevant profile attributes, with access, modification and disclosure governed by applicable permissions. Portable behavioral identity can inform compatible experiences while keeping situated knowledge and relationships separate.
 
-Profiles may still constitute sensitive personal data without direct identifiers. Data minimization, consent, access controls, retention limits and protection against reidentification are design requirements.
+Human behavioral profiling is designed around informed, voluntary authorization, purpose-limited collection and controlled disclosure. Participants should be able to review, correct, export and withdraw authorization for their profiles. Behavioral attributes may remain sensitive personal data even without direct identifiers; data minimization, retention controls and protection against reidentification are part of the governance design.
 
 ## Experiential Learning
 
 *“You learn more about a person from an hour of play than you do in a year of conversation.”* (Attributed to Plato\*)
 
-**AMP generates contextual behavioral data from signals inferred through decision-making.**
+**AMP is designed to generate contextual behavioral data from signals inferred through decision-making.**
 
 Interactive experiences expose participants to competing values, motivations, incentives and priorities. A decision to defend an ally may reflect loyalty, duty, compassion or strategic self-interest. Available alternatives, incentives, risks and relationships help distinguish these interpretations.
 
+### Behavioral interpretation and reasoning
+
 ```mermaid
 flowchart TD
- C[ARK situated context] --> I[Behavioral interpretation]
- M[MYNDSET profile] --> I
- I --> R[Behavioral reasoning and expression]
- M --> P[Conditional policy projection]
- P --> R
- R --> E[POE causal evaluation]
- E --> H[Host validation and execution]
- R --> H
- H --> O[Confirmed observation]
- O --> L[Policy-governed signal inference]
- L --> M
- L --> A[Reusable attribute-level learning research]
- A -.-> I
+ C[ARK context] --> R[Interpretation and reasoning]
+ M[MYNDSET profile and policies] --> R
+ R --> E[Dialogue and expression]
+ R --> P[POE evaluation]
+ P --> H[Host validation and execution]
+```
+
+### Experiential learning
+
+```mermaid
+flowchart TD
+ O[Authorized contextual observation] --> S[Signal inference]
+ S --> P[Individual profile refinement]
+ S --> A[Reusable attribute-level learning]
+ P --> R[Subsequent interpretation and reasoning]
+ A --> R
 ```
 
 Human participants retain control of their choices. Autonomous participants may use behavioral projections to evaluate actions. Both can generate confirmed observations under distinct authorization and learning policies. Roleplay is not automatically evidence of durable personal identity.
@@ -128,7 +137,7 @@ A council proposes establishing a new settlement despite limited resources and u
 | Input interpretation | Opportunity to explore an unconventional solution | Risk to existing resources and stability |
 | Output dialogue | What if we establish a smaller experimental settlement? | We should secure existing settlements before committing resources. |
 
-Illustrative normalized preference projections (not complete contract payloads):
+The following weights are explicitly authored for this example to represent contrasting conditional preferences. They are not calculated from the displayed trait scores. Each weight is an independent preference value between 0 and 1; the weights do not form a probability distribution or need to sum to 1. These are projection excerpts, not complete contract payloads:
 
 ```json
 {
@@ -149,7 +158,7 @@ Illustrative normalized preference projections (not complete contract payloads):
 }
 ```
 
-Profile A favors proposing an experimental settlement; Profile B favors proposing consolidation. These are authored preference examples, not engine-selected actions. POE would evaluate feasibility and consequences, and the host would validate execution. Subsequent confirmed observations could provide evidence for refining the profiles or testing reusable behavioral hypotheses.
+Profile A favors proposing an experimental settlement; Profile B favors proposing consolidation. POE evaluates feasibility and consequences, and the host validates execution. The proposed actions here illustrate the authored preferences. Subsequent confirmed observations could provide evidence for refining the profiles or testing reusable behavioral hypotheses.
 
 ## Signal acquisition and adaptation
 
@@ -163,7 +172,7 @@ The coefficient is authored for the fixture; it is not an empirical personality 
 
 | Capability | Status | Evidence or next milestone |
 | --- | --- | --- |
-| Structured behavioral profiles | Implemented; historical CI | Versioned identity contract, typed signals and validation |
+| Structured behavioral profiles | Implemented upstream; historical CI | Versioned identity contract, typed signals and validation |
 | Conditional decision policies | Fixture-tested historically | Policy projection tests and expected weights |
 | Behavioral projections | Fixture-tested historically | Public bridge and gate inputs; historical policy tests |
 | Bounded profile refinement and replay rejection | Fixture-tested historically | Synthetic 50 to 51 update and duplicate rejection |
@@ -173,19 +182,34 @@ The coefficient is authored for the fixture; it is not an empirical personality 
 | Privatized personalization | Design principle | Selective disclosure and privacy control verification |
 | Empirical behavioral validity | Outstanding | Controlled validation and held-out evaluation |
 
-Historical CI records were retrieved, not independently rerun. Raw bridge output has not been retrieved. The public preview does not establish end-to-end identity-driven decision differentiation or production readiness.
+Historical CI records were retrieved rather than independently rerun; raw bridge output was not retrieved.
 
 ## Research and validation
 
 **Research hypothesis:** Contextual decisions within interactive experiences can provide informative behavioral signals when interpreted alongside available knowledge, alternatives, incentives, motivations and consequences.
 
-The proposed validation plan is to:
+### Comparative evaluation
 
-1. Hold context, authority and available actions constant while varying profile attributes and conditional policies; capture actual projections, interpretations and action proposals.
-2. Record confirmed decisions, reasoning where available, outcomes, inferred signals and profile values before and after learning.
-3. Compare revised profiles against unchanged baselines on held-out scenarios, measuring predictive utility and consistency across comparable circumstances.
-4. Evaluate cross-experience generalization, uncertainty calibration and roleplay confounds using appropriately authorized observations.
-5. Verify selective disclosure, consent enforcement, retention and replay protection before making privacy or deployment claims.
+| Configuration | Inputs |
+| --- | --- |
+| Context only | Shared circumstances without behavioral identity |
+| Prompt-only persona | Same profile attributes expressed as natural-language instructions |
+| Structured MYNDSET | Structured profile and conditional policies |
+| Integrated AMP | MYNDSET, ARK context and POE causal evaluation |
+| Experientially refined AMP | Integrated AMP with profiles refined from prior observations |
+
+Use matched scenarios, available actions, model versions and inference budgets where applicable. Compare both equal-budget performance and quality-cost tradeoffs.
+
+| Evaluation | Proposed success criterion |
+| --- | --- |
+| Behavioral consistency and differentiation | Structured MYNDSET improves consistency across equivalent scenarios and distinguishes contrasting profiles relative to the prompt-only baseline. |
+| Contextual sensitivity and semantic fidelity | Interpretations and dialogue remain identity-consistent while responding appropriately to changed circumstances, outperforming the prompt-only baseline on blinded assessments. |
+| Causal coherence | Integrated AMP reduces invalid proposals and improves outcome reasoning relative to structured MYNDSET alone. |
+| Experiential learning | Refined profiles improve held-out prediction or preference alignment relative to unchanged profiles, using confirmed observations and before/after values. |
+| Efficiency and portability | Measure token cost, latency and quality across compatible experiences and models; identify a favorable quality-cost tradeoff and stable profile behavior. |
+| Governance | Unauthorized disclosure, updates and replayed observations are rejected in targeted tests. |
+
+Numerical acceptance thresholds, sample sizes and scoring rubrics will be set after pilot measurements and preregistered before formal evaluation. If structured profiles do not improve on prompt-only personas, that result informs the architecture and its development priorities.
 
 A profile models tendencies; it is not a diagnosis or guarantee of behavior.
 
