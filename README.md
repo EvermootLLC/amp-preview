@@ -67,7 +67,7 @@ ARK models world state, entities, relationships, factions, cultures, simulation 
 
 **Character · How agents act, and why.**
 
-MYNDSET models behavioral identity for humans and AI agents through traits, values, motivations, observations, and context-dependent decision policies. Its action preferences represent modeled tendencies, not guaranteed behavior or calibrated outcome probabilities.
+MYNDSET models and evolves behavioral identity for humans and AI agents through traits, values, motivations, observations, and context-dependent decision policies. Its three core capabilities are behavioral modeling, behavioral reasoning, and experiential learning. Identity informs decisions, and observed decisions provide contextual evidence for refining identity. Its action preferences represent modeled tendencies, not guaranteed behavior or calibrated outcome probabilities.
 
 [Explore MYNDSET →](myndset/)
 
@@ -81,6 +81,30 @@ MYNDSET models behavioral identity for humans and AI agents through traits, valu
 POE explores hypothetical causal outcomes and branching narratives informed by ARK's world context and MYNDSET's behavioral projections. Its current modules include multi-step scenarios, stochastic sampling, and offline forecast evaluation. Authored probabilities are assumptions unless independently validated.
 
 [Explore POE →](poe/)
+
+## Experiential Learning
+
+*“You learn more about a person from an hour of play than you do in a year of conversation.”* (Attributed to Plato\*)
+
+**AMP generates contextual behavioral data from signals inferred through decision-making.**
+
+Interactive experiences expose participants to competing values, motivations, incentives and priorities. ARK supplies the circumstances, available knowledge and relationships surrounding a decision. MYNDSET interprets confirmed observations to infer behavioral signals and refine identity models under applicable learning policies. POE evaluates potential consequences and causal relationships; the host confirms actual actions and outcomes.
+
+```mermaid
+flowchart LR
+ C[ARK context] --> D[Participant decision]
+ I[MYNDSET identity] --> D
+ P[POE causal evaluation] --> D
+ D --> H[Host-confirmed observation]
+ H --> L[Policy-governed signal inference]
+ L --> I
+```
+
+This feedback loop is intended to support adaptive gameplay, persistent behavioral profiles across compatible experiences, individualized autonomous agents and behavioral research. Human profile learning requires authorization and must distinguish roleplay from evidence of personal identity. Empirical inference accuracy and cross-experience generalization remain validation objectives.
+
+[Explore MYNDSET's experiential learning architecture →](myndset/#experiential-learning)
+
+\*Quotation commonly attributed to Plato; original attribution unverified.
 
 ## Interaction and development infrastructure
 
