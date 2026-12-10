@@ -56,7 +56,7 @@ ARK models world state, entities, relationships, factions, cultures, simulation 
 
 **Character · How agents act, and why.**
 
-MYNDSET models and evolves behavioral identity for humans and AI agents through traits, values, motivations, observations, and context-dependent decision policies. Its three core capabilities are behavioral modeling, behavioral reasoning, and experiential learning. Identity informs decisions, and observed decisions provide contextual evidence for refining identity.
+MYNDSET models and evolves behavioral identity for humans and AI agents through traits, values, motivations, observations, and context-dependent decision policies. Its four core capabilities are behavioral modeling, behavioral interpretation, behavioral reasoning, and experiential learning. Profiles provide an interpretation source for events and dialogue, inform responses and decisions, and evolve through contextual behavioral evidence.
 
 [Explore MYNDSET →](myndset/)
 
@@ -70,6 +70,14 @@ MYNDSET models and evolves behavioral identity for humans and AI agents through 
 POE explores hypothetical causal outcomes and branching narratives informed by ARK's world context and MYNDSET's behavioral projections. Its current modules include multi-step scenarios, stochastic sampling, and offline forecast evaluation.
 
 [Explore POE →](poe/)
+
+### Profile-centric intelligence and privatized personalization
+
+MYNDSET uses behavioral profiles as a reciprocal interpretation source for inputs and outputs: events, dialogue and interactions are interpreted through profile attributes, while responses, narratives and decisions are informed by those same attributes.
+
+The intended learning architecture focuses on relationships between profile values, context and observed behavior. For example, evidence may inform how a profile with high Openness and a Creator archetype tends to respond to a novel opportunity, without requiring a named individual as the learning target. Such relationships are hypotheses that can inform compatible human and autonomous profiles.
+
+Privatized Personalization is the design principle of separating personal identifiers from behavioral identity and disclosing only authorized, relevant profile attributes to an experience. Individual profile refinement remains distinct from reusable attribute-level learning. Privacy protections and empirical generalization require validation.
 
 ## Experiential Learning
 
