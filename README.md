@@ -69,6 +69,8 @@ MYNDSET models and evolves behavioral identity for humans and AI agents through 
 
 [Explore MYNDSET →](myndset/)
 
+**Sample profile:** [Kris Jones | MYNDSET](myndset/samples/Kris-Jones-MYNDSET.md) — 69 behavioral signals and 28 abstract conditional decision policies for LLM-based contextual interpretation.
+
 ### POE | Predictive Outcome Engine
 <p align="center">
   <img src="assets/branding/poe.png" alt="POE banner" width="100%">
