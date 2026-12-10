@@ -6,9 +6,42 @@
 
 **The Evermoot Intelligence Ecosystem | Technical Preview**
 
-AMP is Evermoot's agentic AI architecture for interactive simulation experiences. It combines structured contextual intelligence, individualized behavioral identity and predictive causal reasoning to support meaningful interactions within persistent simulated realities.
+**Agentic architecture for emergent simulation experiences.**
 
-**ARK provides context, MYNDSET provides character, and POE provides causality.**
+Traditional simulations are constrained by pre-authored content, scripted behavior and predetermined possibilities. Generative AI introduces dynamic expression and reasoning but lacks the structured intelligence required for persistent worlds, consistent behavioral identity and coherent causal outcomes.
+
+AMP provides an architectural foundation for intelligent, adaptive and emergent simulation experiences.
+
+**Context. Character. Causality.**
+
+- **ARK:** Models realities, relationships, institutions, knowledge and history.
+- **MYNDSET:** Models and evolves human and artificial behavioral identities.
+- **POE:** Evaluates potential outcomes, causal relationships and multi-step strategies.
+
+Together, these systems support context-aware, identity-informed reasoning and experiential learning within persistent simulated realities.
+
+## Start here
+
+| Path | Explore |
+| --- | --- |
+| Observe | [AMP Observatory](https://evermootllc.github.io/investor-deck/colonai-hud/) — inspect simulated worlds and social structures. |
+| Understand | [The signet at the ferry](#the-signet-at-the-ferry) and [core technologies](#core-technologies). |
+| Integrate | [Minimal integration example](#minimal-integration-example), [MYNDGAMES](myndgames/) and [technical audit](docs/technical-audit.md). |
+| Model | [World databases](#world-databases) and [Lord of the Kings](#lord-of-the-kings--kings-war). |
+| Invest | [Investor deck](https://evermootllc.github.io/investor-deck/) and [Investor Review Brief](Evermoot-Investor-Review-Brief.md). |
+
+## Development status
+
+AMP is a pre-seed proprietary architecture under development. This repository is a selective technical preview, not a downloadable SDK or production release.
+
+| Evidence level | Current scope |
+| --- | --- |
+| Historical upstream tests | Typed identity signals, conditional policies, bounded learning, observer isolation and bridge recovery; not independently rerun here. |
+| Public inputs and specifications | Bridge and gate requests, integration contracts, strategic planning and behavioral differentiation specifications. |
+| Exploratory prototypes | Observatory and Colonai; not evidence of production engine performance. |
+| Designed or planned | Broader multi-party interactions, sustained emergent societies, GAIMS orchestration and empirically validated behavioral inference. |
+
+See the [capability status matrix](docs/capabilities.md) for individual verification boundaries.
 
 ## Generative AI within AMP
 
@@ -32,9 +65,9 @@ These are selectable routes, not mandatory stages. Model independence and select
 - [Colonai mock prototype](https://colonai.gaims.ai/)
 - [AMP Observatory](https://evermootllc.github.io/investor-deck/colonai-hud/)
 
-## Try the AMP Observatory
+## AMP Observatory
 
-**[Open the live Observatory HUD](https://evermootllc.github.io/investor-deck/colonai-hud/)** to explore Everhome, a simulated colony. Select a settler, change a MYNDSET trait or coin balance, and compare their Tool budget vote, the council tally, and the outcomes POE predicts. Open a council dispute to see how support breaks down by race, culture, and faith.
+**[Open the Observatory](https://evermootllc.github.io/investor-deck/colonai-hud/)** to inspect simulated worlds, individual identities, social structures, relationships and outcomes. The Observatory is intended as an observation interface; it is an exploratory demonstration rather than an independently validated runtime benchmark.
 
 ## Investor and technical review
 
@@ -118,6 +151,40 @@ The host supplies confirmed events, rules, and the facts an actor can observe. A
 
 In the [bridge request](integrations/bridge-scene/request.json), a courier knows the crossing is unsafe and favors warning the caravan. POE can evaluate what the warning would achieve. Only the host can confirm it was delivered.
 
+## Minimal integration example
+
+The [actual bridge request](integrations/bridge-scene/request.json) shows the input contract. A host supplies observer-scoped facts, an identity projection, action rules, objectives and search bounds. The private engine evaluates the request; the host validates any recommendation and confirms execution.
+
+Selected fields from the public request (abridged, not a complete executable request):
+
+```json
+{
+  "context": {
+    "facts": {"unsafe": true, "warned": false},
+    "known_keys": ["unsafe", "warned"]
+  },
+  "identity": {
+    "projection": {"action_weights": {"warn": 1}}
+  }
+}
+```
+
+### Illustrative decision trace
+
+| Stage | Interpretation of the public fixture |
+| --- | --- |
+| Context | The actor knows the crossing is unsafe and the caravan has not been warned. |
+| Identity | The supplied projection favors warning. |
+| Available action | The warn-caravan rule permits warning when unsafe is true. |
+| Objective | Set warned to true. |
+| Predicted effect | Applying the authored rule would set warned to true. |
+| Execution | Requires host confirmation; the input alone does not establish execution. |
+| Learning | The separate upstream bridge test asserts a synthetic signal update from 50 to 51 and rejection of duplicate observation delivery. |
+
+This is an editorial interpretation of the input and documented test assertions, **not a captured engine response or runtime trace**. The raw trace has not been retrieved. See [evidence and provenance](docs/evidence.md) for the pinned revision and test boundaries.
+
+To inspect the input locally: `python3 -m json.tool integrations/bridge-scene/request.json`. This checks JSON syntax only. No public callable SDK or endpoint is supplied.
+
 ## POE decision intelligence
 
 The [gate request](poe/fixtures/goal-directed.v0.1.0.json) shows how a designer can specify operations and a goal without writing the entire plan. With no stock on hand and two units required to build, the planner can compose two gathering actions followed by construction. The fixture contains the inputs; running the private engine produces the decision trace.
@@ -147,16 +214,6 @@ The [technical audit](docs/technical-audit.md) documents selected upstream imple
 
 ## Scenarios
 
-### Everhome walkthrough: Sela’s firewood purchase
-
-Sela Wren bought firewood after work. What price would make her buy a ration or keep her coins instead?
-
-1. In the [live HUD](https://evermootllc.github.io/investor-deck/colonai-hud/), expand **Economy**. Under **Wages & purchases**, tap **Replay Sela’s firewood purchase**. The recorded transaction shows her hunger, need for warmth, and preferred coin reserve. Her MYNDSET traits and values help set that reserve.
-2. Leave **Ration price** fixed and raise **Firewood price** one coin at a time. Watch **Choice** and **Balance** in the **Recorded** and **Replay** columns. Even while Sela still chooses firewood, each extra coin leaves her with less. Once it costs more than she has, she must buy a ration or save.
-3. Follow **Tool vote** as you move the slider. If her remaining balance crosses her voting threshold, Sela switches between **Buy tools** and **Save coin**. Watch her seat move in the **Buy : save** tally, then compare the POE percentages for **New tools**, **Savings**, and **Idle shop**. A different purchase can leave her on the same side of the vote. In that case, the tally and forecast stay the same.
-
-The replay uses the original transaction and holds the other settlers’ votes fixed, so you can trace any shift in the forecast back to Sela.
-
 ### The signet at the ferry
 
 As Eda boards a ferry, Mara spots Ilen’s signet. Mara owes Ilen a debt. The boat is about to leave. Who should she tell?
@@ -181,11 +238,24 @@ The scenario illustrates how competing incentives, cultural values, asymmetric k
 
 **Status:** Conceptual design scenario illustrating AMP's broader strategic reasoning objectives, not a recorded runtime execution or empirically validated forecast.
 
+### Everhome | Economy and council behavior
+
+The earlier firewood replay illustrates how a purchase can affect a settler's remaining balance and council preferences while other votes remain fixed. This is a bounded illustrative replay, not a general behavioral benchmark. The Observatory interface is evolving.
+
 ### Emergent Civilization | Children of the Ember
 
 [Read the Emergent Civilization walkthrough](scenarios/Emergent_Civilization.md). Four illustrative civilizations emerge from shared Dwarven and Orcish ancestry under different geographical, historical and economic circumstances. The scenario explores LLM-assisted generation of persistent cultures, faiths, naming conventions and institutions within host-validated world rules.
 
 **Status:** Conceptual design, not recorded runtime execution.
+
+## Development milestones
+
+- Publish sanitized, recorded decision traces and their provenance from the private implementation.
+- Demonstrate contextual behavioral signal acquisition and bounded identity updates, including subsequent decision comparisons.
+- Expand host integration examples and reproducible verification instructions.
+- Validate strategic reasoning, sustained social simulations and inference accuracy before making production claims.
+
+These are development objectives, not delivery commitments.
 
 ## World Databases
 
@@ -199,6 +269,12 @@ These six workbooks show how designers can give AMP the facts, relationships, an
 | [Earth](world-databases/Earth/AMP-Earth-Ontology.xlsx) | A researcher has checked a country’s regional classification, but the editor has yet to receive it. AMP can track who knows the result as the editor decides whether to publish or wait. |
 | [Roman Empire, AD 69](world-databases/Roman%20Empire/AMP-Roman-Empire-AD69.xlsx) | A market-stall petition reaches the wrong office in Cologne. A clerk can consult a dated register to determine which authority can hear it. |
 | [Star Wars](world-databases/Star%20Wars/AMP-Star-Wars.xlsx) | When an empire forms, the host defines where its offices have authority. Residents learn of the new government at different times through announcements and local reports. |
+
+Third-party fictional settings are used as illustrative ontology examples. Their respective intellectual property belongs to its owners; no affiliation, endorsement or license to those properties is implied.
+
+## Preview and intellectual property
+
+The full AMP implementation remains proprietary. Publication of this preview does not itself grant an open-source license or rights to third-party material. Formal licensing terms are not established by this README.
 
 ---
 
