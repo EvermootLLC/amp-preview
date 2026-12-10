@@ -8,6 +8,8 @@
 
 **Agentic architecture for emergent simulation experiences.**
 
+*Pre-seed technical preview. Read-only documentation and exploratory demonstrations; no public SDK or installation required.*
+
 Traditional simulations are constrained by pre-authored content, scripted behavior and predetermined possibilities. Generative AI introduces dynamic expression and reasoning but lacks the structured intelligence required for persistent worlds, consistent behavioral identity and coherent causal outcomes.
 
 AMP provides an architectural foundation for intelligent, adaptive and emergent simulation experiences.
@@ -24,11 +26,15 @@ Together, these systems support context-aware, identity-informed reasoning and e
 
 | Path | Explore |
 | --- | --- |
-| Observe | [AMP Observatory](https://evermootllc.github.io/investor-deck/colonai-hud/); inspect simulated worlds, individual identities, relationships and social structures. |
+| Observe | [AMP Observatory](#observing-simulated-worlds); inspect simulated worlds, individual identities, relationships and social structures. |
 | Understand | [The signet at the ferry](#the-signet-at-the-ferry) and [core technologies](#core-technologies). |
 | Integration | [Inspect the integration contract](#integration) and [MYNDGAMES](myndgames/). |
 | Model | [World databases](#world-databases) and [Lord of the Kings](#lord-of-the-kings--kings-war). |
 | Invest | [Investor deck](https://evermootllc.github.io/investor-deck/) and [Investor Review Brief](Evermoot-Investor-Review-Brief.md). |
+
+### Observing simulated worlds
+
+In the [AMP Observatory](https://evermootllc.github.io/investor-deck/colonai-hud/), select a world and inspect its social structures. In Everhome, explore population composition, individual settlers and council disputes to see how relationships, culture and faith intersect. Follow recorded events and their associated outcomes to examine context, character and causality together. The Observatory is intended for observation rather than directing participant decisions.
 
 ## Core technologies
 
@@ -67,7 +73,7 @@ POE explores hypothetical causal outcomes and branching narratives informed by A
 
 ## Experiential Learning
 
-*“You learn more about a person from an hour of play than you do in a year of conversation.”*
+*“You learn more about a person from an hour of play than you do in a year of conversation.”* (Plato\*)
 
 **AMP generates contextual behavioral data from signals inferred through decision-making.**
 
@@ -87,21 +93,8 @@ This feedback loop is intended to support adaptive gameplay, persistent behavior
 
 [Explore MYNDSET's experiential learning architecture →](myndset/#experiential-learning)
 
+\*The quotation is commonly attributed to Plato, but its authorship is unverified. Its inclusion intentionally illustrates ARK's distinction between objective reality and subjective belief: an attribution can be widely accepted without being established as fact.
 
-## Generative AI within AMP
-
-AMP provides structured intelligence through which large language models (LLMs) can participate in persistent, consequential simulated realities. ARK supplies authorized context, MYNDSET supplies behavioral identity, and POE evaluates possible consequences. LLMs can interpret natural language, propose supported actions, assist semantic reasoning and generate character-consistent dialogue or narrative. Generated text is not authoritative world state.
-
-The [Design Guide](AMP-Design-Guide-v0.3-Preview.md) proposes four reasoning routes:
-
-| Level | Route | Intended use |
-| --- | --- | --- |
-| 1 | Traditional AI | Routine rules and established behavior |
-| 2 | Probabilistic judgment | Lightweight contextual choices |
-| 3 | AMP reasoning | Structured decision evaluation and causal planning |
-| 4 | LLM generation | Complex semantic interpretation, candidate generation and creative expression |
-
-These are selectable routes, not mandatory stages. The host validates executable proposals and confirms actual effects.
 
 ## Interaction and development infrastructure
 
@@ -159,6 +152,21 @@ flowchart LR
  E --> I
 ```
 
+
+## Generative AI within AMP
+
+AMP provides structured intelligence through which large language models (LLMs) can participate in persistent, consequential simulated realities. ARK supplies authorized context, MYNDSET supplies behavioral identity, and POE evaluates possible consequences. LLMs can interpret natural language, propose supported actions, assist semantic reasoning and generate character-consistent dialogue or narrative. Generated text is not authoritative world state.
+
+The [Design Guide](AMP-Design-Guide-v0.3-Preview.md) proposes four reasoning routes:
+
+| Level | Route | Intended use |
+| --- | --- | --- |
+| 1 | Traditional AI | Routine rules and established behavior |
+| 2 | Probabilistic judgment | Lightweight contextual choices |
+| 3 | AMP reasoning | Structured decision evaluation and causal planning |
+| 4 | LLM generation | Complex semantic interpretation, candidate generation and creative expression |
+
+These are selectable routes, not mandatory stages. The host validates executable proposals and confirms actual effects.
 
 ## Scenarios
 
