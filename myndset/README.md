@@ -2,7 +2,41 @@
 
 **Character | Individualized behavioral intelligence.**
 
-MYNDSET represents how human and autonomous participants tend to interpret circumstances, evaluate choices and behave. Its design separates behavioral identity from the world-specific agent instance maintained by [ARK](../ark/). A profile can inform different roles without making their knowledge, relationships or circumstances interchangeable.
+MYNDSET is a behavioral intelligence system designed to model and evolve human and autonomous identities, informing how participants interpret circumstances, evaluate choices and behave. Its design separates behavioral identity from the world-specific agent instance maintained by [ARK](../ark/). A profile can inform different roles without making their knowledge, relationships or circumstances interchangeable.
+
+## Core capabilities
+
+| Capability | Purpose |
+| --- | --- |
+| Behavioral Modeling | Represent individualized behavioral identity through structured profiles. |
+| Behavioral Reasoning | Inform contextual interpretation, judgment and decision-making through identity. |
+| Experiential Learning | Infer contextual behavioral signals from observed decisions and interactions to refine identity models. |
+
+Identity informs decisions, and decisions provide evidence for refining identity.
+
+## Experiential Learning
+
+*“You learn more about a person from an hour of play than you do in a year of conversation.”* (Attributed to Plato*)
+
+AMP generates contextual behavioral data from signals inferred through decision-making.
+
+Interactive experiences provide circumstances in which participants encounter competing values, motivations, incentives and priorities. ARK establishes the participant's available knowledge, relationships, role and circumstances. MYNDSET interprets confirmed observations under applicable learning policies. POE evaluates possible consequences and causal relationships, while the host confirms actual actions and outcomes.
+
+A decision to defend an ally, for example, may reflect loyalty, duty, compassion or strategic self-interest. The available alternatives, incentives, risks and relationships provide evidence for distinguishing these interpretations. No single choice establishes a durable trait.
+
+```mermaid
+flowchart LR
+ C[ARK context] --> D[Participant decision]
+ I[MYNDSET identity] --> D
+ P[POE causal evaluation] --> D
+ D --> H[Host-confirmed observation]
+ H --> L[Policy-governed signal inference]
+ L --> I
+```
+
+The intended learning loop supports adaptive experiences, persistent behavioral profiles across compatible experiences, individualized autonomous agents and behavioral research. Human profile learning requires authorization and must distinguish roleplay from evidence of personal identity. These applications are design objectives; empirical inference accuracy and cross-experience generalization require validation.
+
+\*Quotation commonly attributed to Plato; original attribution unverified.
 
 ## Behavioral architecture
 
@@ -49,6 +83,8 @@ MYNDSET is intended to condition generative outputs with relevant behavioral ide
 For example, two synthetic participants can express different responses to the same request while retaining the same available facts and mechanics. Generated dialogue does not prove a trait, establish consent or independently change identity. Durable learning requires authorized, confirmed evidence and applicable policy. The disclosed policy projection tests do not establish LLM character consistency or empirical behavioral validity.
 
 ## Signal acquisition and adaptation
+
+The following mechanisms support the experiential learning design described above.
 
 The v0.3 profile records one entry per signal key: typed value, explanation, basis, confidence, method and update time. A Big Five value of zero is a low score; null means unknown. An explanation can describe the reasoning behind an inference, while confidence and evidence remain separate.
 
