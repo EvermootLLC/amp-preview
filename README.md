@@ -10,9 +10,9 @@
 
 *Pre-seed technical preview. Read-only documentation and exploratory demonstrations; no public SDK or installation required.*
 
-Traditional simulations are constrained by pre-authored content, scripted behavior and predetermined possibilities. Generative AI introduces dynamic expression and reasoning but lacks the structured intelligence required for persistent worlds, consistent behavioral identity and coherent causal outcomes.
+Agentic systems need persistent context, consistent behavioral identity and coherent causal reasoning across interactions. Language models provide semantic reasoning and generative expression, while applications need structured state, explicit behavioral preferences and authoritative execution that persist independently of any individual model response.
 
-AMP provides an architectural foundation for intelligent, adaptive and emergent simulation experiences.
+AMP provides a reusable intelligence architecture that externalizes context, character and causality from the language model. Simulation games are the initial commercial application: their persistent worlds, competing interests and consequential decisions provide a foundation for developing and evaluating the architecture. The same architectural principles can inform other interactive agentic environments.
 
 **Context. Character. Causality.**
 
@@ -20,7 +20,16 @@ AMP provides an architectural foundation for intelligent, adaptive and emergent 
 - **MYNDSET:** Models and evolves human and artificial behavioral identities.
 - **POE:** Evaluates potential outcomes, causal relationships and multi-step strategies.
 
-Together, these systems support context-aware, identity-informed reasoning and experiential learning within persistent simulated realities.
+Together, these systems support context-aware, identity-informed reasoning and experiential learning within persistent simulated realities. AMP is designed to work across traditional AI, probabilistic judgment, structured planning and generative models, with the host application retaining authority over execution.
+
+| Architectural boundary | Purpose |
+| --- | --- |
+| Objective reality and subjective belief | Preserve observer-specific knowledge within a shared world. |
+| Behavioral identity and situated identity | Reuse profiles without transferring world-specific knowledge, roles or authority. |
+| Preferences and permissions | Inform behavior without granting executable authority. |
+| Hypothetical and confirmed outcomes | Keep predictions separate from authoritative history. |
+| Generated expression and execution | Validate proposed actions through host-defined rules. |
+| Observations and learning | Refine identity through authorized, contextual evidence. |
 
 ## Start here
 
@@ -77,13 +86,13 @@ MYNDSET uses behavioral profiles as a reciprocal interpretation source for input
 
 The intended learning architecture focuses on relationships between profile values, context and observed behavior. For example, evidence may inform how a profile with high Openness and a Creator archetype tends to respond to a novel opportunity, without requiring a named individual as the learning target. Such relationships are hypotheses that can inform compatible human and autonomous profiles.
 
-Privatized Personalization is the design principle of separating personal identifiers from behavioral identity and disclosing only authorized, relevant profile attributes to an experience. Individual profile refinement remains distinct from reusable attribute-level learning. Privacy protections and empirical generalization require validation.
+Privatized Personalization is the design principle of separating personal identifiers from behavioral identity and disclosing only authorized, relevant profile attributes to an experience. Individual profile refinement remains distinct from reusable attribute-level learning. This separates reusable behavioral intelligence from personally identifying information; the governance design includes authorization, selective disclosure and provenance.
 
 ## Experiential Learning
 
 *“You learn more about a person from an hour of play than you do in a year of conversation.”* (Plato\*)
 
-**AMP generates contextual behavioral data from signals inferred through decision-making.**
+**AMP is designed to generate contextual behavioral data from signals inferred through decision-making.**
 
 Interactive experiences expose participants to competing values, motivations, incentives and priorities. ARK supplies the circumstances, available knowledge and relationships surrounding a decision. MYNDSET interprets confirmed observations to infer behavioral signals and refine identity models under applicable learning policies. POE evaluates potential consequences and causal relationships; the host confirms actual actions and outcomes.
 
@@ -225,6 +234,14 @@ These six workbooks show how designers can give AMP the facts, relationships, an
 
 Third-party fictional settings are used as illustrative ontology examples. Their respective intellectual property belongs to its owners; no affiliation, endorsement or license to those properties is implied.
 
+## Infrastructure opportunity
+
+AMP combines structured state and observer-specific context, portable behavioral identity, bounded causal planning and host-confirmed execution within a common architecture. Its differentiation thesis is the integration of these responsibilities and the feedback between interactive experiences and behavioral intelligence.
+
+First-party simulation experiences provide the initial commercial and technical proving ground. Compatible third-party applications could subsequently use the same architecture and development infrastructure. Potential applications include autonomous characters, interactive storytelling, adaptive AI experiences and organizational simulations.
+
+The proposed reasoning routes allow routine operations to use rules or bounded reasoning and reserve generative inference for tasks requiring semantic interpretation or expression. Comparative evaluation will measure quality, token consumption, latency and cost against conventional and prompt-only approaches.
+
 ## Development status
 
 AMP is a pre-seed proprietary architecture under development. This repository is a selective technical preview, not a downloadable SDK or production release. No public callable endpoint is supplied.
@@ -254,6 +271,20 @@ The [technical audit](docs/technical-audit.md) documents selected upstream imple
 - Validate strategic reasoning, sustained social simulations and inference accuracy before making production claims.
 
 These are development objectives, not delivery commitments.
+
+## Questions this document answers
+
+**Is AMP a game engine or an AI model?** AMP is an agentic intelligence architecture intended to integrate with authoritative host applications. It is not a rendering engine or a foundation model. Games are its initial commercial application.
+
+**Why separate context, character and causality?** ARK supplies what exists and what an observer knows; MYNDSET supplies how a participant tends to interpret, reason and express itself; POE evaluates possible consequences. These responsibilities can evolve independently while sharing explicit integration contracts.
+
+**What does AMP offer beyond prompt-based agents?** Structured, persistent state and identity, observer-scoped context, explicit action preferences, bounded planning and host-confirmed execution provide inspectable architectural boundaries. Comparative superiority and inference savings are development hypotheses, not measured results.
+
+**What can be inspected today?** The preview includes architecture documentation, actual request fixtures, selected implementation excerpts and historical CI evidence for observer isolation, policy projections, bounded learning, replay and receipt recovery. It does not distribute the private runtime or a public callable endpoint.
+
+**How could the architecture become more valuable over time?** Authorized contextual observations can refine individual profiles and support research into reusable relationships between behavioral attributes, circumstances and behavior. First-party experiences provide a potential source of such evidence; cross-experience generalization remains a research objective.
+
+**How is AMP intended to be commercialized?** First-party simulation experiences are the initial product wedge, with third-party licensing and development infrastructure as potential expansion paths.
 
 ## Further reading
 
