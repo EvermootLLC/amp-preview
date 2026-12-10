@@ -10,6 +10,16 @@ Within AMP, [ARK](../ark/) (Agentic Reality Kit) supplies situated context, know
 
 Behavioral identity is separate from personal identifiers and world-specific agent instances. A profile can inform different roles without making their knowledge, relationships or authority interchangeable.
 
+## Document metadata
+
+| Field | Value |
+| --- | --- |
+| Document revision | 0.4 (documentation revision, not a runtime release) |
+| Updated | 2026-12-09 |
+| Identity contract | v0.3 |
+| Development stage | Pre-seed technical preview |
+| Pinned upstream evidence revision | `49510866aeff4b2ec2020366b0af77a9b2b25b2e` |
+
 ## Core capabilities
 
 | Capability | Purpose |
@@ -33,7 +43,7 @@ Conditional decision policies connect descriptive behavioral identity to situate
 | Cognition | Interpretation, judgment and decision tendencies |
 | Emotional state | Dynamic influences on behavior |
 
-The v0.3 profile records one entry per signal key: typed value, explanation, basis, confidence, method and update time. A Big Five value of zero is a low score; null means unknown. Evidence and confidence remain separate from the explanation.
+**Implemented upstream; historical CI:** The v0.3 profile records one entry per signal key: typed value, explanation, basis, confidence, method and update time. A Big Five value of zero is a low score; null means unknown. Evidence and confidence remain separate from the explanation.
 
 ## Conditional decision policies
 
@@ -41,7 +51,7 @@ A situated participant receives authorized ARK context. MYNDSET supplies a behav
 
 The same identity can favor different actions as circumstances change; different identities can favor different actions in the same circumstances. A profile does not grant knowledge or authority. Action weights express preferences, not probabilities of success.
 
-The public [bridge request](../integrations/bridge-scene/request.json) contains an actual projection excerpt:
+**Historical fixture evidence:** The public [bridge request](../integrations/bridge-scene/request.json) contains an actual projection excerpt:
 
 ```json
 {
@@ -57,7 +67,7 @@ Conditional preferences can be authored directly, proposed through semantic reas
 
 ## Behavioral Interpretation
 
-MYNDSET provides a reciprocal interpretation source for events, dialogue, decisions and interactions.
+**Architectural design:** MYNDSET provides a reciprocal interpretation source for events, dialogue, decisions and interactions.
 
 | Direction | Utility |
 | --- | --- |
@@ -69,7 +79,7 @@ Generative models can use relevant identity attributes to express a participant'
 
 ## Profile-Centric Learning
 
-The reusable learning objective focuses on relationships between profile attributes, contextual circumstances and observed behavior rather than named individuals.
+**Research objective:** The reusable learning objective focuses on relationships between profile attributes, contextual circumstances and observed behavior rather than named individuals.
 
 For example, evidence may inform a hypothesis about how profiles characterized by high Openness and a Creator archetype respond to novel opportunities. Such relationships can inform subsequent input interpretation and output generation for compatible profiles.
 
@@ -82,11 +92,17 @@ Neither operation requires personal identifiers as reasoning inputs. Behavioral 
 
 ## Privatized Personalization
 
-MYNDSET is designed to enable personalized experiences through authorized behavioral profiles without requiring applications to know the personal identity of participants.
+**Design principle:** MYNDSET is designed to enable personalized experiences through authorized behavioral profiles without requiring applications to know the personal identity of participants.
 
 Applications should receive only relevant profile attributes, with access, modification and disclosure governed by applicable permissions. Portable behavioral identity can inform compatible experiences while keeping situated knowledge and relationships separate.
 
 Human behavioral profiling is designed around informed, voluntary authorization, purpose-limited collection and controlled disclosure. Participants should be able to review, correct, export and withdraw authorization for their profiles. Behavioral attributes may remain sensitive personal data even without direct identifiers; data minimization, retention controls and protection against reidentification are part of the governance design.
+
+### Behavioral data provenance and withdrawal
+
+The proposed governance policy distinguishes individual profiles, source observations and reusable behavioral relationships. Withdrawal should revoke authorized access and stop further processing based on the withdrawn authorization, subject to applicable legal obligations. Profile and observation deletion should be supported under applicable retention requirements.
+
+Retention of learned relationships depends on provenance, authorization, identifiability and applicable data-protection requirements. Deleting a profile does not automatically remove its influence from previously learned relationships. Provenance tracking, recomputation or unlearning may be needed. These are governance design objectives.
 
 ## Experiential Learning
 
@@ -107,6 +123,8 @@ flowchart TD
  P --> H[Host validation and execution]
 ```
 
+ARK context and MYNDSET profile attributes and policies jointly inform interpretation and reasoning. Dialogue and expression can be generated from that reasoning; proposed actions are evaluated by POE and validated by the host before execution.
+
 ### Experiential learning
 
 ```mermaid
@@ -117,6 +135,8 @@ flowchart TD
  P --> R[Subsequent interpretation and reasoning]
  A --> R
 ```
+
+Authorized contextual observations feed signal inference, which can refine individual profiles and support research into reusable attribute-level relationships. Both forms of learning can inform subsequent interpretation and reasoning.
 
 Human participants retain control of their choices. Autonomous participants may use behavioral projections to evaluate actions. Both can generate confirmed observations under distinct authorization and learning policies. Roleplay is not automatically evidence of durable personal identity.
 
@@ -166,7 +186,14 @@ The disclosed learning logic weights an authored update by role relevance, decis
 
 In the upstream bridge test, a synthetic courier's confirmed choice yields a bounded signal shift from 50 to 51. Redelivery of the same observation after restoring the identity is rejected. See the [actual assertions](../docs/evidence.md).
 
-The coefficient is authored for the fixture; it is not an empirical personality finding.
+The pinned upstream test includes these assertions:
+
+```ts
+const updated=apply(identity); assert.equal(updated.profile.signals[0].value,51);
+assert.throws(()=>apply(JSON.parse(JSON.stringify(updated))),/already consumed/);
+```
+
+The first assertion checks a synthetic update from 50 to 51; the second checks rejection of duplicate observation delivery after a JSON round trip. The coefficient is authored for the fixture; it is not an empirical personality finding.
 
 ## Capability status
 
@@ -182,7 +209,7 @@ The coefficient is authored for the fixture; it is not an empirical personality 
 | Privatized personalization | Design principle | Selective disclosure and privacy control verification |
 | Empirical behavioral validity | Outstanding | Controlled validation and held-out evaluation |
 
-Historical CI records were retrieved rather than independently rerun; raw bridge output was not retrieved.
+Historical CI records were retrieved rather than independently rerun; raw bridge output was not retrieved. This preview does not claim empirical personality validity, a verified general trait-to-weight mapping, a captured end-to-end identity differentiation demonstration, or production readiness.
 
 ## Research and validation
 
@@ -212,6 +239,68 @@ Use matched scenarios, available actions, model versions and inference budgets w
 Numerical acceptance thresholds, sample sizes and scoring rubrics will be set after pilot measurements and preregistered before formal evaluation. If structured profiles do not improve on prompt-only personas, that result informs the architecture and its development priorities.
 
 A profile models tendencies; it is not a diagnosis or guarantee of behavior.
+
+## Questions this document answers
+
+### What is MYNDSET and how are profiles used?
+
+MYNDSET is a behavioral intelligence architecture for contextual interpretation, reasoning, expression and experiential learning. A profile is structured, revisable behavioral identity that can inform both interpretation of incoming events and dialogue and generation of outgoing responses, narratives and decisions.
+
+### What does MYNDSET do today?
+
+The upstream implementation includes typed identity signals, profile validation, conditional policy projections and bounded learning logic. Historical tests cover policy weights, a synthetic 50-to-51 update and duplicate observation rejection. Earlier gameplay prototypes explore decision acquisition and scoring. The public preview supplies documentation and selected fixtures rather than an installable SDK.
+
+### How is it different from a prompt-only persona?
+
+MYNDSET represents identity as persistent structured data with explicit values, evidence, confidence and conditional policies. This enables task-specific projections, explicit profile modification and reuse across compatible reasoning systems. The proposed advantage is consistent, inspectable and portable identity, rather than a demonstrated superiority over prompt-only personas. The comparative evaluation includes both prompt-only and context-only baselines.
+
+### How does MYNDSET learn, and does it learn about specific people?
+
+Individual refinement updates an authorized profile using contextual observations. Reusable attribute-level learning investigates relationships between profile attributes, circumstances and behavior, such as how profiles with high Openness and a Creator archetype respond to novel opportunities. The reusable learning target is the attribute relationship, not a named individual. Both operations can inform subsequent interpretation and expression.
+
+### What is Privatized Personalization?
+
+It is the design principle of enabling individualized experiences through authorized behavioral attributes without requiring personal identifiers as reasoning inputs. Applications should receive only relevant attributes. Removing direct identifiers does not guarantee anonymity.
+
+### Can profiles be used across applications, and does MYNDSET require an LLM?
+
+The architecture is designed for profile portability across compatible applications, with situated knowledge, roles and authority kept separate. Structured profiles and conditional policies can inform traditional AI, probabilistic judgment, structured reasoning and generative models. An LLM is useful for semantic interpretation and expression but is not a requirement of the profile representation or authored policy projection.
+
+### How does MYNDSET work with ARK and POE?
+
+ARK supplies situated context, knowledge and relationships. MYNDSET supplies behavioral identity and preferences. POE evaluates possible outcomes and causal relationships. The host validates and confirms executable actions. A profile does not grant knowledge or authority.
+
+### What are the commercial applications?
+
+Intended applications include simulation games, autonomous characters, interactive storytelling, adaptive experiences, personalized AI interactions and behavioral research. Reusable behavioral identity can inform interpretation and expression across compatible products.
+
+### Is MYNDSET validated?
+
+Historical fixture tests support selected computational mechanisms. They do not establish empirical psychological accuracy, cross-experience generalization or superiority to prompt-only personas. The research and validation section defines the proposed comparative evaluation.
+
+### Is MYNDSET open source?
+
+This repository is a public technical preview containing documentation and selected fixtures. The full upstream implementation is private and proprietary; the preview does not distribute a public SDK or establish an open-source license for that implementation.
+
+### How does MYNDSET handle consent, privacy and withdrawal?
+
+The governance design calls for informed voluntary authorization, purpose-limited collection, selective disclosure, profile review and correction, portability and withdrawal. Withdrawal should revoke access and stop further processing under that authorization. Deletion of individual records and treatment of learned generalizations depend on provenance, applicable obligations and retention policy; deleting a profile does not automatically unlearn its contribution.
+
+## Glossary
+
+| Term | Definition |
+| --- | --- |
+| Profile | Structured representation of behavioral identity. |
+| Signal | Evidence-associated behavioral attribute or inferred tendency. |
+| Observation | Contextual record of an interaction, decision or confirmed outcome. |
+| Conditional decision policy | Context-dependent representation of behavioral preferences. |
+| Learning policy | Rules governing authorized evidence use and profile updates. |
+| Projection | Task-specific representation of relevant behavioral attributes or preferences. |
+| Interpretation | Evaluation of information through behavioral identity and situated context. |
+| Expression | Identity-informed responses, dialogue or behavior. |
+| Refinement | Evidence-informed modification of an individual profile. |
+| Generalization | Learning reusable relationships between behavioral attributes and contextual behavior. |
+| Privatized Personalization | Personalization through authorized behavioral attributes without requiring personal identifiers. |
 
 ## Technical integration and evidence
 
