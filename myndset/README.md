@@ -9,10 +9,37 @@ MYNDSET is a behavioral intelligence system designed to model and evolve human a
 | Capability | Purpose |
 | --- | --- |
 | Behavioral Modeling | Represent individualized behavioral identity through structured profiles. |
-| Behavioral Reasoning | Inform contextual interpretation, judgment and decision-making through identity. |
+| Behavioral Interpretation | Interpret events, dialogue and interactions through profile attributes. |
+| Behavioral Reasoning | Inform judgment, decision-making and expression through identity. |
 | Experiential Learning | Infer contextual behavioral signals from observed decisions and interactions to refine identity models. |
 
-Identity informs decisions, and decisions provide evidence for refining identity.
+Identity informs interpretation, decisions and expression; observed interactions provide evidence for refining identity and learning reusable behavioral relationships.
+
+## Behavioral Interpretation
+
+MYNDSET provides a structured behavioral interpretation layer for events, dialogue, decisions and interactions. Personality, archetypes, values, motivations and cognition inform how a participant may perceive, interpret and evaluate incoming information and how a response may be expressed.
+
+| Direction | Utility |
+| --- | --- |
+| Inputs | Interpret events, dialogue, intentions and circumstances through behavioral identity and authorized ARK context. |
+| Outputs | Inform dialogue, reasoning, decisions, narrative, communication style and adaptive experiences. |
+| Feedback | Use authorized observations to refine profile values and evaluate behavioral hypotheses. |
+
+The same event can produce different interpretations under different profiles without changing the underlying facts. A profile does not grant knowledge or authority.
+
+## Profile-Centric Learning
+
+MYNDSET separates behavioral identity from personal identity. The intended reusable learning layer focuses on relationships between profile attributes, contextual circumstances and observed behavior rather than named individuals.
+
+For example, an observation may inform a hypothesis about how a profile with high Openness and a Creator archetype responds to a novel opportunity. The hypothesis can inform subsequent interpretation and expression for compatible profiles, subject to context, uncertainty and validation. It is not a deterministic prediction.
+
+Individual profile refinement and reusable attribute-level learning are distinct operations. The former updates an authorized profile from relevant evidence; the latter seeks generalizable relationships across appropriately governed observations. Neither requires personal identifiers as reasoning inputs.
+
+## Privatized Personalization
+
+MYNDSET is designed to enable personalized experiences through authorized behavioral profiles without requiring applications to know the personal identity of participants. Applications should receive only the attributes relevant to the interaction, with access, modification and disclosure governed by applicable permissions.
+
+This supports portable behavioral identity, reciprocal input interpretation and output generation, and individualized human and autonomous experiences. Profiles may still constitute sensitive personal data even without direct identifiers. Data minimization, consent, access controls, retention limits and protection against reidentification are necessary design requirements, not established privacy guarantees.
 
 ## Experiential Learning
 
