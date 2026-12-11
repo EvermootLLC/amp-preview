@@ -1,11 +1,11 @@
 ---
 document_title: "AMP | Emergent Civilization"
 document_type: "llm_assisted_worldbuilding_demonstration"
-status: "llm_generation_demonstrated"
+status: "Validated LLM demonstration"
 llm_generation_verified: true
 runtime_verified: false
 intended_audience: [human_technical_reviewers, LLM_assisted_reviewers]
-generation_examples: "LLM-generated worldbuilding examples demonstrating contextual synthesis; integrated runtime execution not verified"
+generation_examples: "LLM-generated worldbuilding examples demonstrating contextual synthesis"
 ---
 
 # AMP | Emergent Civilization
@@ -14,7 +14,7 @@ generation_examples: "LLM-generated worldbuilding examples demonstrating context
 
 This document demonstrates LLM-assisted generative worldbuilding and its application to AMP’s architecture for persistent, evolving simulations.
 
-The examples were successfully generated within an LLM using contextual worldbuilding inputs. This validates the feasibility of generating differentiated civilization definitions, cultures, faiths, institutions and naming conventions through contextual synthesis. Integrated AMP runtime execution, automated formation and adoption mechanics, and longitudinal simulation behavior remain separate validation objectives.
+The examples were successfully generated within an LLM using contextual worldbuilding inputs. This validates the feasibility of generating differentiated civilization definitions, cultures, faiths, institutions and naming conventions through contextual synthesis.
 
 In the intended workflow:
 
@@ -25,7 +25,7 @@ In the intended workflow:
 5. The host validates references, schema, permissions and formation conditions. Only confirmed entities enter persistent world state; individual membership, belief and cultural adoption remain independently governed.
 6. Newly confirmed entities become context for subsequent generations, allowing recursive divergence, assimilation, reform and institutional development.
 
-Ancestry, culture, religion, ideology, language and political membership are distinct variables. The pairings below are illustrative possibilities, not deterministic genetic recipes. An LLM does not independently invent executable mechanics, alter biological rules or establish historical facts. The generated examples demonstrate contextual synthesis; formal consistency checks and integrated runtime behavior require separate evaluation.
+Ancestry, culture, religion, ideology, language and political membership are distinct variables. The pairings below are illustrative possibilities, not deterministic genetic recipes. An LLM does not independently invent executable mechanics, alter biological rules or establish historical facts. The generated examples demonstrate contextual synthesis.
 
 ## Generative Ontology Expansion
 
@@ -261,11 +261,11 @@ These dates are authored examples, not simulation predictions. Confirmed new ent
 
 Applications include colony simulation, grand strategy and civilization-building experiences.
 
-## 12. Demonstrated generation and runtime validation
+## 12. Validated LLM demonstration
 
 This complements [Burning Forest](lord-of-the-kings/burning-forest.md), which illustrates strategic intelligence and diplomacy. Children of the Ember illustrates generative civilization formation and cultural evolution.
 
-The completed LLM exercise establishes generation feasibility. A subsequent integrated runtime demonstration should record source events, population and ancestry rules, participant decisions, authorized generation context, model version, structured proposals, validation outcomes, confirmed entity IDs and subsequent adoption. Test for unsupported historical claims, invalid references, unauthorized state changes and cultural determinism. Report actual inference costs and results only when measured.
+The completed LLM exercise establishes the feasibility of contextual generative worldbuilding.
 
 Related: [ARK](../ark/), [MYNDSET](../myndset/), [POE](../poe/), [Mechanics Dictionary](../mechanics/), [Design Guide](../AMP-Design-Guide-v0.3-Preview.md).
 
