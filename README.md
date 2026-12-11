@@ -1,8 +1,8 @@
-# The Evermoot Intelligence Ecosystem
+<h1 align="center">The Evermoot Intelligence Ecosystem</h1>
 
-**Technical Preview**
+<p align="center"><strong>Technical Preview</strong></p>
 
-**Agentic architecture for emergent simulation experiences.**
+<p align="center"><strong>Agentic architecture for<br>emergent sandbox simulations</strong></p>
 
 ## The Problem | The Intelligence Gap
 
