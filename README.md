@@ -22,23 +22,6 @@ Evermoot's primary focus is advancing and commercializing AMP through interactiv
 
 [Investor deck](https://evermootllc.github.io/investor-deck/) · [Investor Review Brief](Evermoot-Investor-Review-Brief.md) · [AMP Observatory](https://evermootllc.github.io/investor-deck/colonai-hud/)
 
-## Founder | Kris Jones
-
-**Founder & CEO, Evermoot**
-
-Kris Jones brings over 15 years of commercial game development experience, spanning 40+ releases and 100M+ downloads. His experience in sandbox simulation design, systemic gameplay and emergent storytelling informs the development of AMP.
-
-| Commercial game development | Sandbox simulation expertise |
-| --- | --- |
-| 40+ commercial releases; 100M+ downloads | Licensing experience involving Re-Logic and Rocketcat Games |
-| EA/Chillingo licensing | Recognition by Paradox Interactive for Crusader Kings III modding |
-| Commercial iOS development: [Trenches, Spell Sword and 1001 Attempts](https://www.engadget.com/2013-04-02-everplay-interactive-plans-a-solid-lineup-this-year.html) | Multiple top-ranked RimWorld modifications |
-| PC game development: [Cannibal Crossing (2022)](https://store.steampowered.com/app/1304090/Cannibal_Crossing/) | Systemic gameplay and emergent simulation design |
-
-AMP represents the convergence of this domain expertise with advances in agentic AI, behavioral intelligence and causal reasoning.
-
-[Explore the founder's professional background](https://evermoot.com/kris-jones)
-
 ## Core Technology
 
 <p align="center">
@@ -185,6 +168,23 @@ AMP is a proprietary architecture under development. The preview includes select
 Historical tests were not independently rerun for this publication. Public request fixtures are inputs, not recorded execution traces. End-to-end behavioral differentiation, empirical inference accuracy, forecast calibration, production scalability and inference economics remain validation objectives.
 
 **Development priorities:** publish sanitized execution traces; execute controlled behavioral differentiation benchmarks; measure inference quality, latency and cost; advance the Colonai vertical slice.
+
+## Founder | Kris Jones
+
+**Founder & CEO, Evermoot**
+
+Kris Jones brings over 15 years of commercial game development experience, spanning 40+ releases and 100M+ downloads. His experience in sandbox simulation design, systemic gameplay and emergent storytelling informs the development of AMP.
+
+| Commercial game development | Sandbox simulation expertise |
+| --- | --- |
+| 40+ commercial releases; 100M+ downloads | Licensing experience involving Re-Logic and Rocketcat Games |
+| EA/Chillingo licensing | Recognition by Paradox Interactive for Crusader Kings III modding |
+| Commercial iOS development: [Trenches, Spell Sword and 1001 Attempts](https://www.engadget.com/2013-04-02-everplay-interactive-plans-a-solid-lineup-this-year.html) | Multiple top-ranked RimWorld modifications |
+| PC game development: [Cannibal Crossing (2022)](https://store.steampowered.com/app/1304090/Cannibal_Crossing/) | Systemic gameplay and emergent simulation design |
+
+AMP represents the convergence of this domain expertise with advances in agentic AI, behavioral intelligence and causal reasoning.
+
+[Explore the founder's professional background](https://evermoot.com/kris-jones)
 
 ## Technical resources
 
