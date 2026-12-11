@@ -8,21 +8,23 @@
 
 **Agentic architecture for emergent simulation experiences.**
 
-AMP is Evermoot's core proprietary intelligence architecture, designed to enable autonomous agents to inhabit persistent realities, express individual behavioral identities and make consequential decisions.
+## The Problem | The Intelligence Gap
+
+Traditional sandbox simulation games are largely constrained by pre-authored content and scripted outcomes. Large language models introduce generative capabilities but the lack of structure leads to context rot, inconsistent behavior, and incoherent storytelling for meaningful simulation experiences.
+
+## Our Solution | AMP
+
+AMP is a proprietary intelligence framework that integrates structured world context, behavioral modeling, and anticipated causality to enable dynamic worldbuilding, autonomous characters, evolving societies, and personalized emergent storytelling.
+
+Its engine- and model-agnostic architecture is designed to support reusable intelligence, modular mechanics, and continuous improvement across interactive experiences.
 
 **Context. Character. Causality.**
 
-Evermoot's primary focus is the development and commercialization of AMP and its supporting infrastructure. **Colonai**, an AMP-powered sandbox colony simulation framework, is our initial commercial wedge into the simulation games market. Subsequent commercialization is intended to expand through additional first-party products and third-party licensing.
+Evermoot's primary focus is advancing and commercializing AMP through interactive simulation experiences. **Colonai**, an AMP-powered sandbox colony simulation framework, is our initial commercial wedge. Subsequent commercialization is intended to expand through additional first-party products and third-party licensing.
 
 *Pre-seed technical preview. Read-only documentation and exploratory demonstrations; no public SDK or installation required.*
 
 [Investor deck](https://evermootllc.github.io/investor-deck/) · [Investor Review Brief](Evermoot-Investor-Review-Brief.md) · [AMP Observatory](https://evermootllc.github.io/investor-deck/colonai-hud/)
-
-## Why Now?
-
-Advances in AI reasoning, generation and autonomous agents enable new possibilities for emergent simulation experiences. AMP provides the structured intelligence necessary to integrate these capabilities into persistent, coherent and evolving worlds.
-
-Language models provide semantic reasoning and generative expression. AMP externalizes persistent context, behavioral identity and causal reasoning, with the host application retaining authority over execution.
 
 ## Founder | Kris Jones
 
@@ -124,13 +126,34 @@ The intended learning architecture distinguishes individual profile refinement f
 
 | Component | Responsibility |
 | --- | --- |
-| [GAIMS](gaims/) | Intended authoring, orchestration, simulation management and observation infrastructure |
+| [GAIMS](gaims/) | Intended authoring, orchestration, production learning, simulation management and observation infrastructure |
 | [MYNDGAMES](myndgames/) | Documented host integration, action intents and receipt reconciliation |
 | [Mechanics Dictionary](mechanics/) | Proposed semantic interaction vocabulary and protocols |
 
 AMP is designed to support traditional AI, lightweight probabilistic judgment, structured reasoning and LLM generation. The host validates executable proposals and confirms actual effects.
 
 [Architecture and integration overview](docs/architecture-overview.md#integration) · [Design Guide](AMP-Design-Guide-v0.3-Preview.md)
+
+## Ecosystem | One Ecosystem. Endless Experiences.
+
+**Intelligence → Interaction → Insight**
+
+GAIMS is intended to power a reciprocal learning ecosystem connecting production and interactive experiences. Specialized agents learn from design, development, testing, deployment and operations, capturing reusable production knowledge, workflows and technical insights. That intelligence informs subsequent AMP-powered products.
+
+In turn, products generate insights from authorized contextual interactions, decisions, outcomes, testing and operational performance. These insights inform AMP's intelligence and GAIMS's production processes, improving the development and operation of subsequent experiences.
+
+```mermaid
+flowchart LR
+ G[GAIMS production] --> P[AMP-powered products]
+ P --> O[Interaction and operational insights]
+ O --> A[AMP intelligence refinement]
+ O --> G
+ A --> P
+ G --> K[Reusable production knowledge]
+ K --> G
+```
+
+The intended result is compounding capability across two complementary learning domains: **production intelligence** (how experiences are created and operated) and **experiential intelligence** (how participants behave and worlds evolve). Shared technology, modular mechanics and governed learning connect both domains across products.
 
 ## Customers & Commercialization
 
@@ -142,7 +165,7 @@ Colonai is an AMP-powered sandbox colony simulation framework intended to suppor
 | --- | --- |
 | First-party products | Develop and commercialize additional AMP-powered interactive experiences. |
 | Third-party licensing | License AMP and its supporting development infrastructure to compatible creators. |
-| Compounding intelligence | Develop reusable behavioral intelligence through authorized contextual observations across compatible experiences. |
+| Compounding intelligence | Develop reusable behavioral and production intelligence through authorized observations and shared workflows across compatible experiences. |
 
 ## Development status & technical evidence
 
