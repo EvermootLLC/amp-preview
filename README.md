@@ -4,6 +4,10 @@
 
 <p align="center"><strong>Agentic architecture for<br>emergent sandbox simulations</strong></p>
 
+> **Public Preview | Limited Disclosure**
+>
+> This repository provides a selective preview of Evermoot's proprietary AMP architecture, design principles, technical examples and exploratory demonstrations. Its scope is intentionally limited to protect proprietary technology and intellectual property. The full implementation, internal development materials and production workflows are not publicly disclosed. This preview is intended to communicate the technology and its potential, not to provide a comprehensive implementation audit. Public evidence should be evaluated within this disclosure scope; capabilities not disclosed here should not be assumed either implemented or absent.
+
 ## The Problem | The Intelligence Gap
 
 Traditional sandbox simulation games are largely constrained by pre-authored content and scripted outcomes. Large language models introduce generative capabilities but the lack of structure leads to context rot, inconsistent behavior, and incoherent storytelling for meaningful simulation experiences.
@@ -18,7 +22,7 @@ Its engine- and model-agnostic architecture is designed to support reusable inte
 
 Evermoot's primary focus is advancing and commercializing AMP through interactive simulation experiences. **Colonai**, an AMP-powered sandbox colony simulation framework, is our initial commercial wedge. Subsequent commercialization is intended to expand through additional first-party products and third-party licensing.
 
-*Pre-seed technical preview. Read-only documentation and exploratory demonstrations; no public SDK or installation required.*
+*Pre-seed. Read-only preview; no public SDK or installation required.*
 
 [Investor deck](https://evermootllc.github.io/investor-deck/) · [Investor Review Brief](Evermoot-Investor-Review-Brief.md) · [AMP Observatory](https://evermootllc.github.io/investor-deck/colonai-hud/)
 
