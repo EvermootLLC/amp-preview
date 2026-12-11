@@ -478,6 +478,24 @@ Four foundational populations plus six unordered pairings yield ten illustrative
 Every confirmed new civilization can become contextual input for subsequent cultural exchange, intermarriage, religious reform, political conflict and institutional formation. The intended result is a world whose content can evolve with its history rather than requiring every future collective identity to be pre-authored.
 
 
+## 16. Generative visual worldbuilding
+
+Generative AI can extend contextual worldbuilding into runtime art asset generation. Natural language descriptors and structured civilization attributes provide the basis for generating visual representations of newly formed populations, cultures and institutions.
+
+| Contextual inputs | Potential generated assets |
+| --- | --- |
+| Ancestry and physical appearance | Character portraits, population concepts and appearance variations |
+| Culture, traditions and environment | Clothing, architecture, settlements and decorative motifs |
+| Government, ideology and faith | Heraldry, banners, religious iconography and institutional symbols |
+| Economy, resources and craftsmanship | Tools, equipment, furnishings and material culture |
+| Historical events and cultural exchange | Evolving visual motifs, monuments and hybrid cultural styles |
+
+For example, the Ember Confederacy's volcanic environment, forge-clan government and communal craftsmanship could inform basalt architecture, metalwork, ceremonial clothing and heraldic imagery. Subsequent cultural divergence could produce related but visually distinct assets.
+
+The intended workflow derives generation prompts from ARK's confirmed civilization definitions and natural language descriptors, applies designer-defined art direction and asset constraints, and registers approved outputs against persistent entity identifiers. Generated assets can be cached and reused to preserve visual continuity and manage generation costs. Where supported by the host and generation provider, assets may be produced during gameplay or asynchronously as the world evolves.
+
+This extends recursive worldbuilding from semantic and narrative content into visual representation. Runtime asset generation is an intended extension of the architecture; the civilization text generation exercise does not itself establish an integrated art-generation pipeline.
+
 ---
 
 **evermoot | Rooted in Reality.**
