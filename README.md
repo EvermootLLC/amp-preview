@@ -89,7 +89,7 @@ Evaluates possible actions, competing objectives and hypothetical consequences u
 | [AMP Observatory](https://evermootllc.github.io/investor-deck/colonai-hud/) | Inspection of individual identities, relationships, social structures and events | Exploratory demonstration |
 | [The signet at the ferry](docs/architecture-overview.md#the-signet-at-the-ferry) | Individual knowledge, loyalty, discretion and consequences | Illustrative scenario |
 | [Lord of the Kings](scenarios/lord-of-the-kings/burning-forest.md) | Political strategy, asymmetric knowledge and competing interests | Conceptual scenario |
-| [Emergent Civilization](scenarios/Emergent_Civilization.md) | Cultural, institutional and societal emergence | Conceptual scenario |
+| [Emergent Civilization](scenarios/Emergent_Civilization.md) | Cultural, institutional and societal emergence | LLM-assisted generation demonstrated |
 | [World databases](world-databases/) | Structured world authoring across six representative settings | Authoring examples |
 
 Third-party fictional settings are illustrative ontology examples; no affiliation, endorsement or license is implied.
