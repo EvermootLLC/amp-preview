@@ -2,6 +2,8 @@
 
 These six workbooks show how designers can give AMP the facts, relationships, and rules behind a character’s decision.
 
+*Third-party franchises and fictional settings are referenced solely for illustrative purposes. No affiliation, endorsement or license is implied.*
+
 | Workbook | What it demonstrates for AMP |
 | --- | --- |
 | [Dungeons & Dragons](Dungeons%20%26%20Dragons/AMP-DnD-Ontology.xlsx) | Mara recognizes a signet as a ferry departs. Follow what she knows through ARK, how loyalty and discretion shape her choice in MYNDSET, and what telling the watch could set in motion in POE. |
