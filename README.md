@@ -209,4 +209,4 @@ The full AMP implementation remains proprietary. Publication of this preview doe
 
 ---
 
-**evermoot | Rooted in Reality.**
+**evermoot | rooted in reality**
