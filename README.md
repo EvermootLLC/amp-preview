@@ -47,8 +47,6 @@ AMP represents the convergence of this domain expertise with advances in agentic
 
 ### What is AMP?
 
-AMP is a proprietary intelligence framework that integrates structured world context, behavioral modeling, and anticipated causality to enable dynamic worldbuilding, autonomous characters, evolving societies, and personalized emergent storytelling.
-
 AMP is an acronym derived from its three interconnected systems: **ARK, MYNDSET, and POE** (Context, Character, and Causality).
 
 ### ARK | Agentic Reality Kit
