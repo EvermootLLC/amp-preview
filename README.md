@@ -83,7 +83,7 @@ Models and evolves human and artificial behavioral identities through traits, va
 
 **Causality · What could happen next, and why.**
 
-Evaluates possible actions, competing objectives and hypothetical consequences using observer-scoped context, behavioral preferences and authored causal rules.
+Serves as the Storyteller, orchestrating dynamic simulation experiences through causal reasoning, outcome prediction and narrative progression. Evaluates possible actions, competing objectives and consequences to shape emerging events and coherent storylines within the world's context, behavioral identities and host-defined rules.
 
 [Explore POE →](poe/)
 
