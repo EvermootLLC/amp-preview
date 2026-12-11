@@ -34,8 +34,8 @@ Kris Jones brings over 15 years of commercial game development experience, spann
 | --- | --- |
 | 40+ commercial releases; 100M+ downloads | Licensing experience involving Re-Logic and Rocketcat Games |
 | EA/Chillingo licensing | Recognition by Paradox Interactive for Crusader Kings III modding |
-| Advisory support to Supercell during its transition from Facebook to mobile | Multiple top-ranked RimWorld modifications |
-| Pre-release support to Imangi for Temple Run | Systemic gameplay and emergent simulation design |
+| Commercial iOS development: [Trenches, Spell Sword and 1001 Attempts](https://www.engadget.com/2013-04-02-everplay-interactive-plans-a-solid-lineup-this-year.html) | Multiple top-ranked RimWorld modifications |
+| PC game development: [Cannibal Crossing (2022)](https://store.steampowered.com/app/1304090/Cannibal_Crossing/) | Systemic gameplay and emergent simulation design |
 
 AMP represents the convergence of this domain expertise with advances in agentic AI, behavioral intelligence and causal reasoning.
 
