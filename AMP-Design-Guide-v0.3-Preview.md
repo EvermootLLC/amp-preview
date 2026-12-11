@@ -325,11 +325,11 @@ flowchart TD
 | Level | Approach | Typical use |
 | --- | --- | --- |
 | 1 | Traditional game AI | Routine deterministic rules and state machines |
-| 2 | Probabilistic judgment | Lightweight contextual choices; Jev where integrated |
+| 2 | Probabilistic judgment | Lightweight contextual choices and scoring |
 | 3 | AMP reasoning | Contextual planning and causal evaluation |
 | 4 | Generative AI | Dialogue, creative expression and complex semantic generation |
 
-Select the least costly suitable method based on uncertainty, consequence, latency and available budget. These levels are routing options, not mandatory sequential stages. Generated content cannot directly mutate authoritative state. Jev integration and performance remain to be verified.
+Select the least costly suitable method based on uncertainty, consequence, latency and available budget. These levels are routing options, not mandatory sequential stages. Generated content cannot directly mutate authoritative state.
 
 #### Agent decision architecture (proposed)
 
@@ -363,7 +363,7 @@ flowchart TD
  C --> A
 ```
 
-Jev is the proposed external probabilistic judgment engine for level 2 lightweight choices and scoring. Its integration and performance are unverified; AMP retains control and host validation. Reasoning level and simulation fidelity are independent.
+Level 2 supports lightweight probabilistic judgment for choices and scoring. AMP retains control and host validation. Reasoning level and simulation fidelity are independent.
 
 #### Memory lifecycle and bounded learning
 
@@ -988,7 +988,7 @@ This guide is a working design draft, not an authoritative specification or veri
 
 ## Appendix: terminology and revision mapping
 
-AMP is the architecture name; its formal expansion is pending confirmation. GAIA is the world-state module of ARK; GAIMS is the separate development infrastructure. Jev is a proposed probabilistic judgment integration. Host means the authoritative game or application runtime.
+AMP is the architecture name; its formal expansion is pending confirmation. GAIA is the world-state module of ARK; GAIMS is the separate development infrastructure. Host means the authoritative game or application runtime.
 
 | v0.2 section | v0.3 section |
 | --- | --- |
