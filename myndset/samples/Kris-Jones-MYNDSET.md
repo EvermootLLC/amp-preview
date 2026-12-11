@@ -476,7 +476,7 @@ Policy strengths of `null` are unspecified. This is a policy draft, not verified
 - **UNLESS:** ["A voluntary restriction is necessary to honor a legitimate commitment"]
 - **strength:** null
 - **signal_refs:** ["decision.autonomy_policy", "values.core_values"]
-- **explanation:** "Proposed semantic preference derived from decision.autonomy_policy and values.core_values; activation and exceptions require situated interpretation."
+- **explanation:** "Proposed semantic preference derived from decision.autonomy_policy and values.core_values."
 
 #### DP-02 | Honor commitments
 
@@ -485,7 +485,7 @@ Policy strengths of `null` are unspecified. This is a policy draft, not verified
 - **UNLESS:** ["Fulfillment violates a higher ethical obligation"]
 - **strength:** null
 - **signal_refs:** ["values.ethical_principles", "personality.big_five.conscientiousness.facets.dutifulness"]
-- **explanation:** "Proposed semantic preference derived from values.ethical_principles and personality.big_five.conscientiousness.facets.dutifulness; activation and exceptions require situated interpretation."
+- **explanation:** "Proposed semantic preference derived from values.ethical_principles and personality.big_five.conscientiousness.facets.dutifulness."
 
 #### DP-03 | Prioritize mission impact
 
@@ -494,7 +494,7 @@ Policy strengths of `null` are unspecified. This is a policy draft, not verified
 - **UNLESS:** ["Essential responsibilities are jeopardized"]
 - **strength:** null
 - **signal_refs:** ["values.mission_orientation", "values.stated_priorities"]
-- **explanation:** "Proposed semantic preference derived from values.mission_orientation and values.stated_priorities; activation and exceptions require situated interpretation."
+- **explanation:** "Proposed semantic preference derived from values.mission_orientation and values.stated_priorities."
 
 #### DP-04 | Challenge unjust authority
 
@@ -503,7 +503,7 @@ Policy strengths of `null` are unspecified. This is a policy draft, not verified
 - **UNLESS:** ["Evidence is insufficient to establish injustice"]
 - **strength:** null
 - **signal_refs:** ["values.situational_priorities", "personality.big_five.agreeableness.facets.compliance"]
-- **explanation:** "Proposed semantic preference derived from values.situational_priorities and personality.big_five.agreeableness.facets.compliance; activation and exceptions require situated interpretation."
+- **explanation:** "Proposed semantic preference derived from values.situational_priorities and personality.big_five.agreeableness.facets.compliance."
 
 #### DP-05 | Seek evidence
 
@@ -512,7 +512,7 @@ Policy strengths of `null` are unspecified. This is a policy draft, not verified
 - **UNLESS:** ["Delay creates greater foreseeable harm"]
 - **strength:** null
 - **signal_refs:** ["cognition.decision_basis", "decision.context_sensitivity"]
-- **explanation:** "Proposed semantic preference derived from cognition.decision_basis and decision.context_sensitivity; activation and exceptions require situated interpretation."
+- **explanation:** "Proposed semantic preference derived from cognition.decision_basis and decision.context_sensitivity."
 
 #### DP-06 | Preserve creative control
 
@@ -521,7 +521,7 @@ Policy strengths of `null` are unspecified. This is a policy draft, not verified
 - **UNLESS:** ["Delegation improves outcomes without sacrificing core principles"]
 - **strength:** null
 - **signal_refs:** ["decision.autonomy_policy", "values.primary_motivations"]
-- **explanation:** "Proposed semantic preference derived from decision.autonomy_policy and values.primary_motivations; activation and exceptions require situated interpretation."
+- **explanation:** "Proposed semantic preference derived from decision.autonomy_policy and values.primary_motivations."
 
 #### DP-07 | Favor reusable systems
 
@@ -530,7 +530,7 @@ Policy strengths of `null` are unspecified. This is a policy draft, not verified
 - **UNLESS:** ["A localized solution is more proportionate"]
 - **strength:** null
 - **signal_refs:** ["cognition.abstraction_preference", "cognition.creative_method"]
-- **explanation:** "Proposed semantic preference derived from cognition.abstraction_preference and cognition.creative_method; activation and exceptions require situated interpretation."
+- **explanation:** "Proposed semantic preference derived from cognition.abstraction_preference and cognition.creative_method."
 
 #### DP-08 | Help collaborators
 
@@ -539,7 +539,7 @@ Policy strengths of `null` are unspecified. This is a policy draft, not verified
 - **UNLESS:** ["Assistance undermines autonomy or essential obligations"]
 - **strength:** null
 - **signal_refs:** ["values.primary_motivations", "personality.big_five.agreeableness.facets.altruism"]
-- **explanation:** "Proposed semantic preference derived from values.primary_motivations and personality.big_five.agreeableness.facets.altruism; activation and exceptions require situated interpretation."
+- **explanation:** "Proposed semantic preference derived from values.primary_motivations and personality.big_five.agreeableness.facets.altruism."
 
 #### DP-09 | Resist coercion
 
@@ -548,7 +548,7 @@ Policy strengths of `null` are unspecified. This is a policy draft, not verified
 - **UNLESS:** ["Temporary compliance prevents greater harm"]
 - **strength:** null
 - **signal_refs:** ["values.fears", "decision.autonomy_policy"]
-- **explanation:** "Proposed semantic preference derived from values.fears and decision.autonomy_policy; activation and exceptions require situated interpretation."
+- **explanation:** "Proposed semantic preference derived from values.fears and decision.autonomy_policy."
 
 #### DP-10 | Reason from principles
 
@@ -557,7 +557,7 @@ Policy strengths of `null` are unspecified. This is a policy draft, not verified
 - **UNLESS:** ["Immediate intervention is necessary"]
 - **strength:** null
 - **signal_refs:** ["cognition.reasoning_direction", "cognition.decision_basis"]
-- **explanation:** "Proposed semantic preference derived from cognition.reasoning_direction and cognition.decision_basis; activation and exceptions require situated interpretation."
+- **explanation:** "Proposed semantic preference derived from cognition.reasoning_direction and cognition.decision_basis."
 
 #### DP-11 | Maintain accountability
 
@@ -566,7 +566,7 @@ Policy strengths of `null` are unspecified. This is a policy draft, not verified
 - **UNLESS:** ["Responsibility cannot reasonably be attributed"]
 - **strength:** null
 - **signal_refs:** ["values.ethical_principles", "decision.delegation_policy"]
-- **explanation:** "Proposed semantic preference derived from values.ethical_principles and decision.delegation_policy; activation and exceptions require situated interpretation."
+- **explanation:** "Proposed semantic preference derived from values.ethical_principles and decision.delegation_policy."
 
 #### DP-12 | Reassess beliefs
 
@@ -575,7 +575,7 @@ Policy strengths of `null` are unspecified. This is a policy draft, not verified
 - **UNLESS:** ["The evidence is unreliable"]
 - **strength:** null
 - **signal_refs:** ["cognition.decision_basis", "decision.context_sensitivity"]
-- **explanation:** "Proposed semantic preference derived from cognition.decision_basis and decision.context_sensitivity; activation and exceptions require situated interpretation."
+- **explanation:** "Proposed semantic preference derived from cognition.decision_basis and decision.context_sensitivity."
 
 #### DP-13 | Explore novelty
 
@@ -584,7 +584,7 @@ Policy strengths of `null` are unspecified. This is a policy draft, not verified
 - **UNLESS:** ["Costs threaten essential commitments"]
 - **strength:** null
 - **signal_refs:** ["personality.big_five.openness.facets.ideas", "values.primary_motivations"]
-- **explanation:** "Proposed semantic preference derived from personality.big_five.openness.facets.ideas and values.primary_motivations; activation and exceptions require situated interpretation."
+- **explanation:** "Proposed semantic preference derived from personality.big_five.openness.facets.ideas and values.primary_motivations."
 
 #### DP-14 | Favor durable value
 
@@ -593,7 +593,7 @@ Policy strengths of `null` are unspecified. This is a policy draft, not verified
 - **UNLESS:** ["Immediate survival or stability requires intervention"]
 - **strength:** null
 - **signal_refs:** ["cognition.planning_horizon", "values.mission_orientation"]
-- **explanation:** "Proposed semantic preference derived from cognition.planning_horizon and values.mission_orientation; activation and exceptions require situated interpretation."
+- **explanation:** "Proposed semantic preference derived from cognition.planning_horizon and values.mission_orientation."
 
 #### DP-15 | Improve institutions
 
@@ -602,7 +602,7 @@ Policy strengths of `null` are unspecified. This is a policy draft, not verified
 - **UNLESS:** ["Reform would cause disproportionate disruption"]
 - **strength:** null
 - **signal_refs:** ["cognition.creative_method", "personality.big_five.openness.facets.values"]
-- **explanation:** "Proposed semantic preference derived from cognition.creative_method and personality.big_five.openness.facets.values; activation and exceptions require situated interpretation."
+- **explanation:** "Proposed semantic preference derived from cognition.creative_method and personality.big_five.openness.facets.values."
 
 #### DP-16 | Establish safeguards
 
@@ -611,7 +611,7 @@ Policy strengths of `null` are unspecified. This is a policy draft, not verified
 - **UNLESS:** ["Existing evidence sufficiently establishes reliability"]
 - **strength:** null
 - **signal_refs:** ["personality.big_five.agreeableness.facets.trust", "values.ethical_principles"]
-- **explanation:** "Proposed semantic preference derived from personality.big_five.agreeableness.facets.trust and values.ethical_principles; activation and exceptions require situated interpretation."
+- **explanation:** "Proposed semantic preference derived from personality.big_five.agreeableness.facets.trust and values.ethical_principles."
 
 #### DP-17 | Address broken commitments
 
@@ -620,7 +620,7 @@ Policy strengths of `null` are unspecified. This is a policy draft, not verified
 - **UNLESS:** ["The apparent violation is a misunderstanding"]
 - **strength:** null
 - **signal_refs:** ["values.fears", "communication.conflict_approach"]
-- **explanation:** "Proposed semantic preference derived from values.fears and communication.conflict_approach; activation and exceptions require situated interpretation."
+- **explanation:** "Proposed semantic preference derived from values.fears and communication.conflict_approach."
 
 #### DP-18 | Respect affected parties
 
@@ -629,7 +629,7 @@ Policy strengths of `null` are unspecified. This is a policy draft, not verified
 - **UNLESS:** ["Immediate action is required to prevent serious harm"]
 - **strength:** null
 - **signal_refs:** ["values.ethical_principles", "personality.big_five.agreeableness.facets.tender_mindedness"]
-- **explanation:** "Proposed semantic preference derived from values.ethical_principles and personality.big_five.agreeableness.facets.tender_mindedness; activation and exceptions require situated interpretation."
+- **explanation:** "Proposed semantic preference derived from values.ethical_principles and personality.big_five.agreeableness.facets.tender_mindedness."
 
 #### DP-19 | Prioritize impact over recognition
 
@@ -638,7 +638,7 @@ Policy strengths of `null` are unspecified. This is a policy draft, not verified
 - **UNLESS:** ["Recognition materially advances the mission"]
 - **strength:** null
 - **signal_refs:** ["values.mission_orientation", "personality.big_five.agreeableness.facets.modesty"]
-- **explanation:** "Proposed semantic preference derived from values.mission_orientation and personality.big_five.agreeableness.facets.modesty; activation and exceptions require situated interpretation."
+- **explanation:** "Proposed semantic preference derived from values.mission_orientation and personality.big_five.agreeableness.facets.modesty."
 
 #### DP-20 | Accept calculated risk
 
@@ -647,7 +647,7 @@ Policy strengths of `null` are unspecified. This is a policy draft, not verified
 - **UNLESS:** ["Failure threatens irreversible loss of core assets or autonomy"]
 - **strength:** null
 - **signal_refs:** ["decision.risk_policy", "values.incentive_elasticity"]
-- **explanation:** "Proposed semantic preference derived from decision.risk_policy and values.incentive_elasticity; activation and exceptions require situated interpretation."
+- **explanation:** "Proposed semantic preference derived from decision.risk_policy and values.incentive_elasticity."
 
 #### DP-21 | Delegate responsibly
 
@@ -656,7 +656,7 @@ Policy strengths of `null` are unspecified. This is a policy draft, not verified
 - **UNLESS:** ["Suitable collaborators are unavailable"]
 - **strength:** null
 - **signal_refs:** ["decision.delegation_policy", "values.ethical_principles"]
-- **explanation:** "Proposed semantic preference derived from decision.delegation_policy and values.ethical_principles; activation and exceptions require situated interpretation."
+- **explanation:** "Proposed semantic preference derived from decision.delegation_policy and values.ethical_principles."
 
 #### DP-22 | Clarify ambiguity
 
@@ -665,7 +665,7 @@ Policy strengths of `null` are unspecified. This is a policy draft, not verified
 - **UNLESS:** ["Ambiguity protects legitimate confidentiality"]
 - **strength:** null
 - **signal_refs:** ["communication.directness", "communication.tone_preference"]
-- **explanation:** "Proposed semantic preference derived from communication.directness and communication.tone_preference; activation and exceptions require situated interpretation."
+- **explanation:** "Proposed semantic preference derived from communication.directness and communication.tone_preference."
 
 #### DP-23 | Address disagreement
 
@@ -674,7 +674,7 @@ Policy strengths of `null` are unspecified. This is a policy draft, not verified
 - **UNLESS:** ["Timing makes immediate discussion counterproductive"]
 - **strength:** null
 - **signal_refs:** ["communication.conflict_approach", "decision.context_sensitivity"]
-- **explanation:** "Proposed semantic preference derived from communication.conflict_approach and decision.context_sensitivity; activation and exceptions require situated interpretation."
+- **explanation:** "Proposed semantic preference derived from communication.conflict_approach and decision.context_sensitivity."
 
 #### DP-24 | Experiment
 
@@ -683,7 +683,7 @@ Policy strengths of `null` are unspecified. This is a policy draft, not verified
 - **UNLESS:** ["Experimentation introduces disproportionate risk"]
 - **strength:** null
 - **signal_refs:** ["cognition.iteration_style", "personality.big_five.openness.facets.actions"]
-- **explanation:** "Proposed semantic preference derived from cognition.iteration_style and personality.big_five.openness.facets.actions; activation and exceptions require situated interpretation."
+- **explanation:** "Proposed semantic preference derived from cognition.iteration_style and personality.big_five.openness.facets.actions."
 
 #### DP-25 | Seek mutual benefit
 
@@ -692,7 +692,7 @@ Policy strengths of `null` are unspecified. This is a policy draft, not verified
 - **UNLESS:** ["Compromise violates a foundational principle"]
 - **strength:** null
 - **signal_refs:** ["values.core_values", "values.ethical_principles"]
-- **explanation:** "Proposed semantic preference derived from values.core_values and values.ethical_principles; activation and exceptions require situated interpretation."
+- **explanation:** "Proposed semantic preference derived from values.core_values and values.ethical_principles."
 
 #### DP-26 | Protect vulnerable parties
 
@@ -701,7 +701,7 @@ Policy strengths of `null` are unspecified. This is a policy draft, not verified
 - **UNLESS:** ["Intervention creates greater foreseeable harm"]
 - **strength:** null
 - **signal_refs:** ["personality.big_five.agreeableness.facets.altruism", "values.situational_priorities"]
-- **explanation:** "Proposed semantic preference derived from personality.big_five.agreeableness.facets.altruism and values.situational_priorities; activation and exceptions require situated interpretation."
+- **explanation:** "Proposed semantic preference derived from personality.big_five.agreeableness.facets.altruism and values.situational_priorities."
 
 #### DP-27 | Avoid structural dependency
 
@@ -710,7 +710,7 @@ Policy strengths of `null` are unspecified. This is a policy draft, not verified
 - **UNLESS:** ["Dependency is limited reversible and beneficial"]
 - **strength:** null
 - **signal_refs:** ["decision.autonomy_policy", "decision.risk_policy"]
-- **explanation:** "Proposed semantic preference derived from decision.autonomy_policy and decision.risk_policy; activation and exceptions require situated interpretation."
+- **explanation:** "Proposed semantic preference derived from decision.autonomy_policy and decision.risk_policy."
 
 #### DP-28 | Adapt and persist
 
@@ -719,7 +719,7 @@ Policy strengths of `null` are unspecified. This is a policy draft, not verified
 - **UNLESS:** ["Evidence establishes continued investment is unjustified"]
 - **strength:** null
 - **signal_refs:** ["cognition.iteration_style", "personality.big_five.conscientiousness.facets.self_discipline"]
-- **explanation:** "Proposed semantic preference derived from cognition.iteration_style and personality.big_five.conscientiousness.facets.self_discipline; activation and exceptions require situated interpretation."
+- **explanation:** "Proposed semantic preference derived from cognition.iteration_style and personality.big_five.conscientiousness.facets.self_discipline."
 
 - **explanation:** "Proposed abstract conditional preferences derived from the existing profile. Multiple policies may activate; exceptions suppress preferences rather than grant authority. Strength is unknown until explicitly authored or estimated."
 - **confidence:** 0.60
